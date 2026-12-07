@@ -1,7 +1,7 @@
 {
   "metodologia": "fraccionament_v2",
-  "generat_a": "2026-11-30",
-  "total_alertes": 988,
+  "generat_a": "2026-12-07",
+  "total_alertes": 992,
   "alertes": [
     {
       "id": "FR-4646F16D30",
@@ -441,9 +441,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -536,9 +536,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -1629,9 +1629,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "80510000-2",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -1692,9 +1692,9 @@
           "tipo": "3. SUBMINISTRAMENTS",
           "procedimiento": "Menor",
           "cpv": "39224340-3",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -1708,9 +1708,9 @@
           "tipo": "3. SUBMINISTRAMENTS",
           "procedimiento": "Menor",
           "cpv": "39234000-1",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         }
@@ -1771,9 +1771,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -1945,9 +1945,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "80510000-2",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -4441,9 +4441,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -4835,9 +4835,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "71241000-9",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         }
@@ -5071,9 +5071,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "71240000-2",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -6839,9 +6839,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         }
@@ -7401,9 +7401,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "79400000-8",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -8777,9 +8777,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "31527200-8",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -10101,6 +10101,69 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "73220000-0",
+          "estat_font": "actiu_socrata",
+          "preservat_iguadata": false,
+          "primera_absencia_detectada": "",
+          "font_preservacio": "",
+          "primer_snapshot_iguadata": ""
+        }
+      ]
+    },
+    {
+      "id": "FR-D4A1327FC5",
+      "tipus_alerta": "fraccionament",
+      "risc": 80,
+      "nivell": "ALT",
+      "contractes_count": 2,
+      "empreses": [
+        "Q14 SERVEIS D'ARQUITECTURA SLP"
+      ],
+      "administradors_comuns": [],
+      "import_total": 20700.0,
+      "limit_legal": 15000,
+      "tipus_limit": "serveis",
+      "dies_entre_primer_i_ultim": 163,
+      "similitud_objecte": 0.639,
+      "cpv_compartit": true,
+      "data_inici": "2025-12-31",
+      "data_fi": "2026-06-12",
+      "motius": [
+        "Contractes menors amb la mateixa empresa adjudicatària",
+        "Objectes contractuals compatibles",
+        "Proximitat temporal inferior a 180 dies",
+        "Import acumulat superior al límit legal del contracte menor",
+        "Mateixa divisió CPV",
+        "Mateixa empresa adjudicatària",
+        "Objecte compatible o parcialment similar",
+        "Adjudicacions en menys de 180 dies"
+      ],
+      "contractes": [
+        {
+          "id": 630,
+          "codigo": "2025.2.0041238.000",
+          "descripcion": "2515_SERVEI D¿ HONORARIS REDACCIÓ PROJECTE EXECUTIU D¿URBANITZACIÓ ENTORN URBÀ IMMEDIAT ALS EDIFICIS DEL BARRI DE MONTSERRAT AL CARRER DE M.JOSEP FORN, 23-25-27 D¿IGUALADA, FINANÇAT PER LA UNIÓ EUROPEA - NEXT GENERATION",
+          "adjudicatario": "Q14 SERVEIS D'ARQUITECTURA SLP",
+          "importe": 13500.0,
+          "fecha": "2025-12-31",
+          "tipo": "5. SERVEIS",
+          "procedimiento": "Menor",
+          "cpv": "71240000-2",
+          "estat_font": "actiu_socrata",
+          "preservat_iguadata": false,
+          "primera_absencia_detectada": "",
+          "font_preservacio": "",
+          "primer_snapshot_iguadata": ""
+        },
+        {
+          "id": 7853,
+          "codigo": "49/2026 CMS",
+          "descripcion": "Serveis d'assistència tècnica per la direcció d'obra als treballs de \"millora d'urbanització de l'entorn immediat dels edificis emplaçats al carrer Mossèn Josep Forn, 23-25-27 del Barri de Montserrat d'Igualada\", finançat per la Unió Europea-Next Generation EU Programa 1-ERRP IGUALADA SUBÀMBIT MONTSERRAT.",
+          "adjudicatario": "Q14 SERVEIS D'ARQUITECTURA SLP",
+          "importe": 7200.0,
+          "fecha": "2026-06-12",
+          "tipo": "5. SERVEIS",
+          "procedimiento": "Menor",
+          "cpv": "71356200-0",
           "estat_font": "actiu_socrata",
           "preservat_iguadata": false,
           "primera_absencia_detectada": "",
@@ -11598,9 +11661,9 @@
           "tipo": "1. OBRES",
           "procedimiento": "Menor",
           "cpv": "42512300-1",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         }
@@ -13949,9 +14012,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -16175,9 +16238,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -21681,9 +21744,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         }
@@ -22220,9 +22283,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         }
@@ -23743,9 +23806,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -30651,9 +30714,9 @@
           "tipo": "3. SUBMINISTRAMENTS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         }
@@ -30759,9 +30822,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "45112710-5",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -32670,9 +32733,9 @@
           "tipo": "3. SUBMINISTRAMENTS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         }
@@ -34328,9 +34391,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         }
@@ -34622,9 +34685,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -34841,7 +34904,6 @@
         "PETROMIRALLES, S.L."
       ],
       "administradors_comuns": [
-        "ORGA GAMEZ EVA",
         "TORRENS FERRER JOSE MARIA",
         "TORRENS RIU JOSEP"
       ],
@@ -35178,9 +35240,9 @@
           "tipo": "1. OBRES",
           "procedimiento": "Menor",
           "cpv": "45111240-2",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         }
@@ -35418,6 +35480,46 @@
           "tipo": "1. OBRES",
           "procedimiento": "Menor",
           "cpv": "45443000-4",
+          "estat_font": "actiu_socrata",
+          "preservat_iguadata": false,
+          "primera_absencia_detectada": "",
+          "font_preservacio": "",
+          "primer_snapshot_iguadata": ""
+        }
+      ]
+    },
+    {
+      "id": "FR-4CB54A63B8",
+      "tipus_alerta": "contracte_proper_limit",
+      "risc": 55,
+      "nivell": "OBSERVACIO",
+      "contractes_count": 1,
+      "empreses": [
+        "EXCAVACIONS ANOIA SA"
+      ],
+      "administradors_comuns": [],
+      "import_total": 39617.76,
+      "limit_legal": 40000,
+      "tipus_limit": "obres",
+      "dies_entre_primer_i_ultim": 0,
+      "similitud_objecte": null,
+      "cpv_compartit": false,
+      "data_inici": "2026-10-23",
+      "data_fi": "2026-10-23",
+      "motius": [
+        "Contracte menor molt proper al limit legal"
+      ],
+      "contractes": [
+        {
+          "id": 7838,
+          "codigo": "71/2026 CMO",
+          "descripcion": "Contractació de les obres de la Memòria valorada per a les millores en la vorera sud de l'Avinguda Mestre Montaner entre Balmes i Comarca.",
+          "adjudicatario": "EXCAVACIONS ANOIA SA",
+          "importe": 39617.76,
+          "fecha": "2026-10-23",
+          "tipo": "1. OBRES",
+          "procedimiento": "Menor",
+          "cpv": "45233340-4",
           "estat_font": "actiu_socrata",
           "preservat_iguadata": false,
           "primera_absencia_detectada": "",
@@ -45766,9 +45868,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -46548,9 +46650,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -46564,9 +46666,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         }
@@ -47130,9 +47232,9 @@
           "tipo": "3. SUBMINISTRAMENTS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         }
@@ -48606,9 +48708,9 @@
           "tipo": "3. SUBMINISTRAMENTS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -50678,9 +50780,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -51795,9 +51897,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -54175,6 +54277,47 @@
       ]
     },
     {
+      "id": "FR-5B153C199F",
+      "tipus_alerta": "contracte_proper_limit",
+      "risc": 47,
+      "nivell": "OBSERVACIO",
+      "contractes_count": 1,
+      "empreses": [
+        "DONCEL OBRES I SERVEIS DE L'ANOIA, S.L."
+      ],
+      "administradors_comuns": [],
+      "import_total": 38200.0,
+      "limit_legal": 40000,
+      "tipus_limit": "obres",
+      "dies_entre_primer_i_ultim": 0,
+      "similitud_objecte": null,
+      "cpv_compartit": false,
+      "data_inici": "2026-10-23",
+      "data_fi": "2026-10-23",
+      "motius": [
+        "Contracte menor proper al limit legal",
+        "Imports rodons o ajustats al llindar"
+      ],
+      "contractes": [
+        {
+          "id": 7839,
+          "codigo": "72/2026 CMO",
+          "descripcion": "Contractació corresponent a les obres de millora de voreres del Carrer Sant Vicenç entre el Carrer Caputxins i el Passeig M. J. Verdaguer.",
+          "adjudicatario": "DONCEL OBRES I SERVEIS DE L'ANOIA, S.L.",
+          "importe": 38200.0,
+          "fecha": "2026-10-23",
+          "tipo": "1. OBRES",
+          "procedimiento": "Menor",
+          "cpv": "45233340-4",
+          "estat_font": "actiu_socrata",
+          "preservat_iguadata": false,
+          "primera_absencia_detectada": "",
+          "font_preservacio": "",
+          "primer_snapshot_iguadata": ""
+        }
+      ]
+    },
+    {
       "id": "FR-222E701E06",
       "tipus_alerta": "contracte_proper_limit",
       "risc": 47,
@@ -54801,9 +54944,9 @@
           "tipo": "1. OBRES",
           "procedimiento": "Menor",
           "cpv": "09331000-8",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         }
@@ -59938,9 +60081,9 @@
           "tipo": "3. SUBMINISTRAMENTS",
           "procedimiento": "Menor",
           "cpv": "",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },
@@ -61920,6 +62063,67 @@
           "importe": 600.0,
           "fecha": "2021-11-24",
           "tipo": "5. SERVEIS",
+          "procedimiento": "Menor",
+          "cpv": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-07",
+          "font_preservacio": "",
+          "primer_snapshot_iguadata": ""
+        }
+      ]
+    },
+    {
+      "id": "FR-CE1F8830F5",
+      "tipus_alerta": "fraccionament",
+      "risc": 40,
+      "nivell": "OBSERVACIO",
+      "contractes_count": 2,
+      "empreses": [
+        "LIBERTY SEGUROS COMPAÑIA SEGUROS Y REASEGUROS, SA"
+      ],
+      "administradors_comuns": [],
+      "import_total": 366.75,
+      "limit_legal": 15000,
+      "tipus_limit": "serveis",
+      "dies_entre_primer_i_ultim": 343,
+      "similitud_objecte": 0.632,
+      "cpv_compartit": false,
+      "data_inici": "2025-12-19",
+      "data_fi": "2026-11-27",
+      "motius": [
+        "Contractes menors amb la mateixa empresa adjudicatària",
+        "Objectes contractuals compatibles",
+        "Proximitat temporal dins la finestra anual",
+        "Mateixa empresa adjudicatària",
+        "Objecte compatible o parcialment similar",
+        "Adjudicacions dins la finestra anual"
+      ],
+      "contractes": [
+        {
+          "id": 695,
+          "codigo": "78/2025 CMS",
+          "descripcion": "Contractació d'una pòlissa d'assegurança per tot el material necessari pel muntatge del XL Saló de la Infància 2025-2026.",
+          "adjudicatario": "LIBERTY SEGUROS COMPAÑIA SEGUROS Y REASEGUROS, SA",
+          "importe": 170.54,
+          "fecha": "2025-12-19",
+          "tipo": "10. PRIVAT D'ADMINISTRACIO PUBLICA",
+          "procedimiento": "Menor",
+          "cpv": "",
+          "estat_font": "actiu_socrata",
+          "preservat_iguadata": false,
+          "primera_absencia_detectada": "",
+          "font_preservacio": "",
+          "primer_snapshot_iguadata": ""
+        },
+        {
+          "id": 7832,
+          "codigo": "81/2026 CMS",
+          "descripcion": "Contractació d'una pòlissa d'assegurança per tot el material necessari pel muntatge de XLI Saló de la Infància 2026-2027 que tindrà lloc a l'antic edifici de l'Escorxador durant els dies 27 de desembre de 2026 al 4 de gener de 2027, ambdós inclosos.",
+          "adjudicatario": "LIBERTY SEGUROS COMPAÑIA SEGUROS Y REASEGUROS, SA",
+          "importe": 196.21,
+          "fecha": "2026-11-27",
+          "tipo": "10. PRIVAT D'ADMINISTRACIO PUBLICA",
           "procedimiento": "Menor",
           "cpv": "",
           "estat_font": "actiu_socrata",

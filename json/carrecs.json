@@ -1,1835 +1,61 @@
 {
-  "BATLLE I ROIG ARQUITECTURA, SLP": [
+  "COMERCIAL PERALBA SA": [
     {
-      "nombre": "CAPITAL AUDITORS AND CONSULTANTS SL",
-      "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2026-11-27",
+      "nombre": "IGB AUDITORS CONSULTORS SL",
+      "cargo": "AUDIT.INDIV.",
+      "fecha_nombramiento": "2026-12-03",
       "tipo_entidad": "empresa"
     },
     {
-      "nombre": "LOPEZ BLANCO VANESA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2025-10-09",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BATLLE DURANY ENRIC",
-      "cargo": "PRESIDENTE",
-      "fecha_nombramiento": "2020-08-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BATLLE DURANY ENRIC",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2020-08-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ROIG DURAN JOAN",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2020-08-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BATLLE BLAY JOAN",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2020-08-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BATLLE I ROIG SLP",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2020-08-20",
+      "nombre": "PERALBA HOLD S.L",
+      "cargo": "SOCIO UNICO",
+      "fecha_nombramiento": "2025-09-11",
       "tipo_entidad": "empresa"
     },
     {
-      "nombre": "GIL MARGALEF ALBERT",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2020-08-20",
-      "tipo_entidad": "persona"
+      "nombre": "PERALBA HOLD SL",
+      "cargo": "ADM.UNICO",
+      "fecha_nombramiento": "2025-08-21",
+      "tipo_entidad": "empresa"
     },
     {
-      "nombre": "SANCHEZ FABRA IVAN",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2020-08-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SALVADO GINE HELENA",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2020-08-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PORCAR BADAL ABEL",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2020-08-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BATLLE DURANY ENRIC",
-      "cargo": "CONS.DEL.SOL",
-      "fecha_nombramiento": "2020-08-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ROIG DURAN JOAN",
-      "cargo": "VICEPRESIDEN",
-      "fecha_nombramiento": "2020-08-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BATLLE BLAY JOAN",
-      "cargo": "SECRETARIO",
-      "fecha_nombramiento": "2020-08-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BATLLE BLAY JOAN",
-      "cargo": "CONS.DEL.SOL",
-      "fecha_nombramiento": "2020-08-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BATLLE BLAY JOSEP",
+      "nombre": "PERALBA SOLA JOSEP ANTONI",
       "cargo": "REPR.143 RRM",
-      "fecha_nombramiento": "2020-08-20",
+      "fecha_nombramiento": "2025-08-21",
       "tipo_entidad": "persona"
     },
     {
-      "nombre": "GIL MARGALEF ALBERT",
-      "cargo": "CONS.DEL.SOL",
-      "fecha_nombramiento": "2020-08-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANCHEZ FABRA IVAN",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2016-12-28",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GIL MARGALEF ALBERT",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2016-12-28",
-      "tipo_entidad": "persona"
-    }
-  ],
-  "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL": [
-    {
-      "nombre": "PROL GONZALEZ JORGE AITOR",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2026-11-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RAMIREZ VEGA CINTHYA CAROLINA",
-      "cargo": "APOD.SOL/MAN",
-      "fecha_nombramiento": "2026-08-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RICK HAENSCHEN",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2026-06-02",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MARTINEZ GIL MARTA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2026-01-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PRICEWATERHOUSECOOPERS AUDITORES SL",
+      "nombre": "PLETA AUDITORES SLP",
       "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2026-01-13",
+      "fecha_nombramiento": "2024-01-26",
       "tipo_entidad": "empresa"
     },
     {
-      "nombre": "BASTE LOPEZ CARLOS",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2025-12-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ELIANA DE JESUS ESTEVES BESSADA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2025-10-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "LUIS MIGUEL DE SOUSA RODRIGUES",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2025-09-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANZO RODRIGUEZ MONICA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2025-09-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PATRICIA AUGUSTA CARRUJO FRANGANITO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2025-08-18",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SHEHADE GAMERO FATIMA JAMIL",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2024-05-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PLANA BURGMAIER RODRIGO JOAQUIN",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2024-05-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TOMASO MIGLIACCIO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2024-05-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "LUZDIVINA CONTRERAS SANCHEZ",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2024-03-25",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PASCUAL VANDRIESSCHE ADRIANA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2024-02-21",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BERZOSA LOSADA MIGUEL ANGEL",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2023-12-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SARNAGO URIAGUERECA JOSE LUIS",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2023-11-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PEÑARRUBIA CASTRO EDUARDO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2023-11-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PEREZ ANDRIOLI RAFAEL",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2023-07-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MORILLAS ROSAS MARIA DEL CARMEN",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2023-06-15",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SALVADOR RAMIREZ FRANCISCO JAVIER",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2023-05-17",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODON NAVARRO TERESA",
-      "cargo": "ADM.UNICO",
-      "fecha_nombramiento": "2023-03-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARRIDO JIMENEZ JOSE",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2022-03-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARCIA SERRANO JUAN",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2022-03-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PACIOS GONZALEZ CESAR",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2022-03-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGUEZ GARCIA EMILIANA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2022-03-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CASTILLO GILI TANIA",
-      "cargo": "APOD.SOL/MAN",
-      "fecha_nombramiento": "2021-04-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MORENO FERNANDEZ CAROLINA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2020-11-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARRALAGA ARBOS EMMA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2020-06-15",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BOTAS DIEZ MONICA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2020-06-15",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "JIMENEZ LOPEZ ANGEL JOSE",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2020-06-15",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PRICEWATERHOUSECOOPERS AUDITORES SL",
+      "nombre": "AUDITORIA I CONTROL AUDITORS SLP",
       "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2019-01-31",
+      "fecha_nombramiento": "2023-04-28",
       "tipo_entidad": "empresa"
     },
     {
-      "nombre": "PEREZ OLMO EDUARD",
+      "nombre": "PERALBA MIGUELA XAVIER",
       "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2019-01-31",
+      "fecha_nombramiento": "2021-03-31",
       "tipo_entidad": "persona"
     },
     {
-      "nombre": "BALLESTEROS GOMEZ RUTH",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2019-01-31",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FELIPE RISUEÑO JORGE",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2019-01-31",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ROURA SUÑER JOSEP",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2019-01-31",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BERTRAND JACQUES MARTIN",
-      "cargo": "ADM.UNICO",
-      "fecha_nombramiento": "2019-01-15",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FERNANDEZ BARREDA ESTELA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2018-11-14",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGUEZ MATOS ARIDANY",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2018-08-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SAGREDO GARCIA RODRIGO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2018-07-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "IRIGOYEN RECALDE JAVIER",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2018-05-17",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODON NAVARRO TERESA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2017-06-30",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FERNANDEZ SANTOS RICARDO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2017-03-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GUZMAN MEJIA JOSE FERNANDO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2017-03-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MARTINEZ BAZAGA ADRIAN",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2017-03-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BECERRA DEL COSSO ROBERTO JORGE",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2017-03-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DE NOVOA FERNANDEZ JACOBO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2017-03-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GONZALEZ COLILLA PEDRO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2017-03-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ORTEGA REVERTE MARIA CRISTINA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2017-03-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MARINO RUIZ ROBERTO CIRO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2017-03-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VERDEJO CASARES LAURA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2017-03-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CONESA GALLI LUIS",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2017-03-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VILLADEAMIGO SIMON ALEJANDRO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2017-03-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CASTAÑO SUBIRANA BEATRIZ",
-      "cargo": "APOD.SOL/MAN",
-      "fecha_nombramiento": "2017-03-14",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RUIZ CARRILLO ALMUDENA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2017-02-03",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "LOPEZ LATORRE JORGE",
-      "cargo": "APOD.SOL/MAN",
-      "fecha_nombramiento": "2017-01-18",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MEDINA FERNANDEZ REGATILLO MANUEL",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2014-06-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MARTIN SANTAMARIA FRANCISCO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2014-03-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RISUEÑO ALTIER JORGE FELIPE",
-      "cargo": "APOD.MANCOMU",
-      "fecha_nombramiento": "2014-01-21",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PLANAS SACRISTAN ALFONSO",
-      "cargo": "APOD.MANCOMU",
-      "fecha_nombramiento": "2014-01-21",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SOLER DEL RIO LLUIS",
-      "cargo": "APOD.MANCOMU",
-      "fecha_nombramiento": "2014-01-21",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DE PABLO GARCIA MARIA DEL CARMEN",
-      "cargo": "APOD.MANCOMU",
-      "fecha_nombramiento": "2014-01-21",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CARNACEA GUERRERO JOSE LUIS",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2013-08-12",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARCIA RODRIGUEZ ALVARO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2013-08-12",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CASAMAYOR TOLEDO ALICIA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2013-08-12",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GONZALEZ GOMEZ ANA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2013-08-12",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MARTIN PINO MANUEL",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2013-08-12",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MONTERO TEJADA MARIA ROSA",
-      "cargo": "APODERADO",
-      "fecha_nombramiento": "2012-10-11",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GASCON QUINTILLA CIRO LIRSO",
-      "cargo": "APODERADO",
-      "fecha_nombramiento": "2012-06-07",
-      "tipo_entidad": "persona"
-    }
-  ],
-  "TELEFONICA SOLUCIONES DE INFORMÁTICA Y COMUNICACIONES DE ESPAÑA, S.A. UNIPERSONAL": [
-    {
-      "nombre": "DEVESA LLOVO ISABEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-11-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "EGUSKIZA SANCHEZ GONZALO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-10-26",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANTAMARIA SASTRE JOSE MANUEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-10-26",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "REY BERTOLA MONICA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-10-14",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CAMACHO MILLAN ALVARO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-10-14",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FERNANDEZ ZABALA UANI",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-10-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DVORAK PEREZ ANTONIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-08-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARRIDO CARRILLO ANA PILAR",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-08-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGUEZ RODRIGUEZ ALBA",
-      "cargo": "Apo.Man.Soli",
-      "fecha_nombramiento": "2026-08-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FRAILE MARTIN LORENZO",
-      "cargo": "Apo.Man.Soli",
-      "fecha_nombramiento": "2026-08-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ESPINOSA GARCIA JUAN JOSE",
-      "cargo": "Apo.Man.Soli",
-      "fecha_nombramiento": "2026-08-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ALVAREZ MAZA ANGEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-08-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MARTIN MARINERO ROBERTO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-07-07",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGUEZ GONZALEZ DANIEL",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-07-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "HERRANZ CASAS BEATRIZ",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-06-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SEGOVIA ALONSO JOAQUIN",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-06-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ALONSO PEREZ MANUEL ANGEL",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-06-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FLORES MEDEROS JUAN JOSE",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-06-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RIVAS LAZARO SERGIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-06-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BERMUDEZ REDONDO SAGRARIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-06-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MONTERO RODIL JUAN",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-06-15",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ESTIVAL DIAZ CARLOS",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-06-10",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "REDONDO APARICIO JOSE-MIGUEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-06-10",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GONZALEZ CLEMENTE LORETO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-06-09",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARCIA CERVERA JORGE",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-06-09",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BDO AUDITORES SLP",
-      "cargo": "Auditor",
-      "fecha_nombramiento": "2026-04-23",
+      "nombre": "AUDITORIA I CONTROL AUDITORS SL",
+      "cargo": "AUDIT.CUENT.",
+      "fecha_nombramiento": "2015-05-22",
       "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "CANDILES JIMENEZ OSCAR",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-04-17",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VEGA FRANCES JAIME",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-03-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MARTINEZ RELOVA MARIA DEL CARMEN",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-03-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DIEZ LINACERO AMAYA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-03-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DOMINGUEZ JIMENEZ MARIA JOSE",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-03-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FERNANDEZ DE SEVILLA COUVIELLOS ALEJANDRA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-03-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PIERA QUINTANA KELIAN",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-03-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DEL CASTILLO BREA JESUS",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-03-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FERNANDEZ DE CORDOVA CERVERO ELENA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-03-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PEÑA BALBUENA SCARNESKY",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-03-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GAÑAN TERRON ADRIANA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-01-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VELO CARRASCO CARLOS",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-01-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PASCUAL LOPEZ GUILLERMO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2025-12-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ORDOÑEZ CAÑETE FRANCISCO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2025-12-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANCHEZ GOMEZ CESAR",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2025-08-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VAZQUEZ BLANCO MIGUEL ANGEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2025-08-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "JIMENEZ MOGOLLON ALVARO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2025-08-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "OCHOA GIL BORJA",
-      "cargo": "Apo.Man.Soli",
-      "fecha_nombramiento": "2025-05-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARZON ECHEVARRIA GONZALO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2025-04-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANCHEZ GALLEGO SERGIO ANDRES",
-      "cargo": "Adm. Solid.",
-      "fecha_nombramiento": "2025-04-09",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CABA RODRIGUEZ ALVARO BORJA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2025-02-28",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PEREZ MENDEZ CARLOS",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2025-02-26",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CASTRO NAVARRO JAVIER",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2025-02-26",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MARFIL MARQUEZ JUAN JOSE",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2025-02-25",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "OSTOS MOLIZ LEONOR",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2024-12-30",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ALVES GONZALEZ ANGEL",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2024-12-30",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TRAID URIEL MARIA ASUNCION",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2024-11-21",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MIRANDA RUIZ AFRICA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-10-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANCHEZ RAVINA BLANCA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2024-07-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PINEDA ALFARO MARTA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2024-06-21",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SALAMANCA MELERO JAVIER",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2024-06-21",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "LOURIDO SANTIAGO JOSE ANTONIO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2024-06-21",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TORIBIO TORREJON FRANCISCO JAVIER",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-03-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "LOPEZ GUTIERREZ JAVIER",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-03-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RIELLO RUBIO RUTH",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-02-26",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MARRUPE AZCARGORTA MAITE",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-02-26",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CASTAN DE ANDRES MARIA BELEN",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2023-12-14",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARCIA GARCIA-CARO GREGORIO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2023-12-14",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VELARDO PACHECO MANUEL",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2023-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANCHEZ PULIDO RAFAEL",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2023-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CASANUEVA DELGADO TOMAS JUAN",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2023-07-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FELIZ MURIAS JOSE LUIS",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2023-06-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CARO SUAREZ-GUANES BORJA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2023-05-18",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PASCUAL IZQUIERDO FRANCISCO JAVIER",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2023-03-07",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RABADAN VELASCO RAUL",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2023-03-07",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CASAS CABALLERO CLARA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2023-01-26",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TRIPERO OTER SANTIAGO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2023-01-26",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MENENDEZ MARTINEZ MARTA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2023-01-09",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PEREZ DE URIGUEN MUINELO JESUS",
-      "cargo": "Adm. Solid.",
-      "fecha_nombramiento": "2023-01-03",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MONTERO DE COZAR ALVAREZ ELENA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2022-12-07",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VELILLA ANTOLIN MARIA-PILAR",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2022-12-07",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ESCUELA GUTIERREZ MARIA CRISTINA GUTIERREZ",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2022-11-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RUIZ ANDUJAR ANA ISABEL",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2022-10-11",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GONZALEZ DE SAN ROMAN MARIA OKON KORRES",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2022-10-11",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GIL GOÑI ELENA MARIA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2022-10-11",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ORTES GOMEZ MARIA TERESA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2022-05-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "AGUILERA FERNANDEZ ARTURO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2022-04-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "COBO MUÑOZ JORGE",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2022-03-15",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GUTIERREZ HERNANDEZ GEMA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2021-11-30",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ROMERO PEREA JORGE CARLOS",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2021-07-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MOWBRAY JUNQUER JAVIER",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2021-07-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GAVILAN MARQUEZ ISABEL",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2021-07-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TOLEDANO ALBARSANZ NATALIA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2021-05-10",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "JUSTRIBO FERRER JESUS",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2021-04-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "COBO MARTINEZ JAVIER SANTIAGO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2021-04-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GINE PRADES JORGE",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2021-04-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "EXPOSITO MOÑINO RAFAEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2021-03-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BARREIRO PEREZ MARIA DEL MAR",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2021-03-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "NAVARRO SERRATO SALVADOR",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2021-03-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PINEDA VILLEGAS JOSE LUIS",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2021-03-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SICILIA GARCIA FRANCISCO JAVIER",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2021-03-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGUEZ HERNANDEZ SILVIA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2021-03-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ORIOL ENCISO NICOLAS",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2021-03-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MOZAS GONZALEZ BEGOÑA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-11-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VILLALBA SELVA JOSE LUIS",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-11-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CUCURULL FOLGUERA DAVID",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-11-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DONCEL JUAREZ MARIA ESPERANZA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-11-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CID VAQUERO JOSE ANTONIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-11-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "HUERTAS VEGA RAIMUNDO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-11-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RICHTER RICHTER MANUEL MARKUS",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-11-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GOICOECHEA LUIS MARIA BEGOÑA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-11-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RAMIREZ SANTAMARIA PAZ",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-11-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VAQUERO PEREZ-MEDEL MARIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-11-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ENCINAS CIFUENTES JAVIER",
-      "cargo": "Apo.Man.Soli",
-      "fecha_nombramiento": "2020-10-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGUEZ BEIRAN PAULA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2020-10-09",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CASAS ALJAMA JOSE MANUEL",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2020-07-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BENITO GARCIA JAVIER",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2020-07-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PINILLA ASENSIO OSCAR",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2020-07-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARCIA BARBOSA JULIAN",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2020-07-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GAYO RODRIGUEZ EMILIO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2020-07-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "LEDESMA THALHEIMER PABLO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-03-31",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CASTRO JIMENEZ ALICIA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-03-31",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MUÑOZ ORTEGA MARIA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-03-31",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SERRANO BALSEYRO EDUARDO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-03-30",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GUTIERREZ BOLIVAR RAUL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-02-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "LOPEZ GUILLEN MARIA FUENSANTA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-02-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "AGULLO ROCHA ELIZABETH",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-02-17",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FERNANDEZ LEON RAQUEL",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2020-01-16",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RAMIREZ CANO ROCIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-12-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGUEZ DE CARA JULIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-12-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGUEZ AYUSO JOSE MIGUEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-12-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GONZALEZ GOMEZ MANUEL DOMINGO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2019-11-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DELGADO MARTINEZ ISIDRO JAVIER",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2019-10-09",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARCIA BLANCO MONTSERRAT",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2019-10-09",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DURAN SINEIRO CAYETANA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2019-10-09",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "HERNANDEZ JIMENEZ ALBERTO CARMELO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2019-07-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VAQUERIZO GARCIA LUIS",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2019-06-26",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TORNERO MARTOS JULIO-ANGEL",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2019-06-26",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FERRI GONZALEZ CESAR",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-04-15",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "JIMENEZ CALVO AZUCENA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-02-18",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GUTIERREZ ALVARO JAVIER",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-02-18",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ALONSO SANCHEZ JAVIER",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-02-18",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TEJEDOR PEREZ CARLOS",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2018-12-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "HERRERO MORENO ANTONIO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2018-12-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PALOS ILLANES JERONIMO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2018-12-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "LLORET RIVERA ANGEL RAFAEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-10-16",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GOMEZ DEL MORAL PONCE PAULA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2018-08-10",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BLANCO FERNANDEZ JOSE-ANTONIO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2018-08-10",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CRUZ SEOANE ANA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2018-08-10",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SAN SEGUNDO CARRILLO CARLOS",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2018-07-17",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANCHEZ VILLACORTA FERNANDO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2018-07-16",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VALDES SANCHEZ VICTOR MANUEL",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2018-06-28",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SAMPERIZ ABAD DANIEL",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2018-06-28",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GONZALEZ DE LA ALEJA GREGORIO ANDRES",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2018-06-28",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CAMPOS SANCHEZ MARIA PILAR",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2018-06-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGUEZ TABOADA FERNANDO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANCHEZ MUÑOZ JOSE ANTONIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CRUZ GUZMAN ALCALA DAVID",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TRUJILLO PEREZ AURELIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "JIMENEZ BRAOJOS DAVID",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MUÑOZ ALFONSO JUAN JOSE",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CARREÑO SALGADO JOSE ANGEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "UTRERA GUERRERO JOSE",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANCHEZ RODRIGUEZ LEOPOLDO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PORTILLO GONZALEZ MARIA DEL MAR",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGUEZ VALDIVIA OSCAR",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RUIZ LAVILLA MARIA ROSARIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ESPINO SANTANA MARIO GONZALO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BORJA VIERA YERAY GUILLERMO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MIRELES ACOSTA MAHY CESAR",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARCIA SEDANO ROSA MARIA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DOMINGO ROZA AURELIO JOSE",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-05-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CERMEÑO RODRIGUEZ MARIA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-04-12",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ALONSO LUDEÑA MARIA DEL CARMEN",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-04-12",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANCHEZ GALLEGO SERGIO ANDRES",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2018-03-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CARRILLO PARRADO RITA MARIA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2018-03-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VILCHEZ PERALTA JERONIMO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2018-03-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MANZANO ZAMORA LUIS-MIGUEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-03-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARCIA NEVADO ADRIAN",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-03-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VIZCAINO TOSCANO JAVIER",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-03-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DIAZ RODRIGUEZ- ISLA TEUDISELO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2017-05-12",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGUEZ GARCIA-ANTON ESMERALDA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2017-04-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "HERNANDEZ FALCON ANGEL",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2017-04-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CHAPINAL URAIN PABLO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2017-03-07",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGUEZ FALCON CARMEN GLORIA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2016-11-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TOME ROCA NIEVES",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2016-11-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DEL CURA AYUSO RICARDO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2016-11-15",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "KPMG AUDITORES SL",
-      "cargo": "Auditor",
-      "fecha_nombramiento": "2016-10-28",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "FUENTES MARINA ALICIA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2016-10-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ORTEGA EXPOSITO AITOR-DEMETRIO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2016-10-03",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FAURA BALLET JOAQUIN",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2016-10-03",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MARIN LOPEZ MERCEDES",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2016-07-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BOUVARD NUÑO CAROLINA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2016-07-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "COCO PEREZ LUIS FELIPE",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2016-07-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANCHEZ GIL NICOLAS",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2016-06-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ARISTE CARRILLO DE ALBORNOZ EDUARDO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2016-06-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CIDONCHA PUEBLA JOAQUIN",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2016-05-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARCIA ARREGUI CARMEN",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2016-02-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FERNANDEZ DE HENESTROSA GIRONZA IGNACIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2015-03-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GILPEREZ LOPEZ JOSE LUIS",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2015-02-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GUILPEREZ LOPEZ JOSE LUIS",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2015-01-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "POLO ROJAS JUAN MIGUEL",
-      "cargo": "Apo.Man.Soli",
-      "fecha_nombramiento": "2014-11-12",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GODEFRIDUS JOHANNES FRANCISCUS",
-      "cargo": "Apo.Man.Soli",
-      "fecha_nombramiento": "2014-11-12",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CAMEAN CASTELLANO JUAN CARLOS",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2014-05-07",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GONZALEZ PUEDO JOSE",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2014-03-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MARIN GARCIA MIGUEL ANGEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2014-02-07",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "HERRERA SANTAMARIA FERNANDO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2014-01-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGUEZ CASTRO FRANCISCO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2013-06-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GONZALEZ RUIZ JOAQUIN",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2013-06-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TARTON RAMIREZ FEDERICO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2013-06-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MERCERO IGOA ROBERTO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2013-06-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "HERRERO MARTIN MANUEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2013-06-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FUERTES GUERRERO FRANCISCO JOSE",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2012-12-11",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GRALLERA GALLARDO JUAN",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2012-12-03",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FERNANDEZ GOMEZ FIDEL JESUS",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2012-08-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BARDO TORRES RICARDO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2012-08-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ARENCIBIA BORREGO DANIEL JOSE",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2012-05-31",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ROBLES BERJANO SEBASTIAN",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2009-12-15",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BLAZQUEZ ALONSO JOSE-LUIS",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2009-12-14",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "NAVAS CRIADO JAVIER",
-      "cargo": "Apo.Manc.",
-      "fecha_nombramiento": "2009-07-27",
-      "tipo_entidad": "persona"
     }
   ],
   "FCC MEDIO AMBIENTE": [
+    {
+      "nombre": "PERAITA AGUILAR LUIS ALFONSO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-12-03",
+      "tipo_entidad": "persona"
+    },
     {
       "nombre": "PULIDO DIAZ JOSE LUIS",
       "cargo": "Apo.Man.Soli",
@@ -4615,83 +2841,693 @@
       "tipo_entidad": "persona"
     }
   ],
-  "GRUAS SERRAT S.A.U.": [
+  "ACVIL APARCAMIENTOS, SL": [
     {
-      "nombre": "AUDIREPORT SL",
+      "nombre": "RISSO EDOUARD GEORGES PASCAL MARIE",
+      "cargo": "Consejero",
+      "fecha_nombramiento": "2026-12-02",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BAUTISTA ALVAREZ EMILIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-18",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LLORENTE ALVAREZ ANA",
+      "cargo": "Apo.Manc.",
+      "fecha_nombramiento": "2026-06-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CASTILLO LEKUONA PABLO",
+      "cargo": "Apo.Manc.",
+      "fecha_nombramiento": "2026-06-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BUSCA MARTIN SANZ ALVARO",
+      "cargo": "Apo.Manc.",
+      "fecha_nombramiento": "2026-06-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LOPEZ SANTIAGO SONIA",
+      "cargo": "Apo.Manc.",
+      "fecha_nombramiento": "2026-06-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PRIETO ALVAREZ CARMEN",
+      "cargo": "Apo.Manc.",
+      "fecha_nombramiento": "2026-06-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FRANCISCO JUAN SOTO RODRIGUEZ PEÑA",
+      "cargo": "SecreNoConsj",
+      "fecha_nombramiento": "2025-09-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FRANCISCO JUAN SOTO RODRIGUEZ PEÑA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2025-09-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DELOITTE AUDITORES SL",
+      "cargo": "Auditor",
+      "fecha_nombramiento": "2025-02-18",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "BORANDEL MIHAELA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2024-12-26",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PIZARROSO GIL JOSE",
+      "cargo": "Apo.Manc.",
+      "fecha_nombramiento": "2024-12-26",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LIMON HOSTENCH JAIME",
+      "cargo": "Apo.Manc.",
+      "fecha_nombramiento": "2024-12-26",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "EJARQUE MUÑOZ MONICA",
+      "cargo": "Apo.Manc.",
+      "fecha_nombramiento": "2024-12-26",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "INDIGO INFRA ESPAÑA SA",
+      "cargo": "Presidente",
+      "fecha_nombramiento": "2024-12-23",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "INDIGO INFRA ESPAÑA SA",
+      "cargo": "Consejero",
+      "fecha_nombramiento": "2024-12-23",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "FRAISSE SEBASTIEN HERVE FRANCOIS",
+      "cargo": "Consejero",
+      "fecha_nombramiento": "2024-12-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BUSCA MARTIN-SANZ ALVARO",
+      "cargo": "Representan",
+      "fecha_nombramiento": "2024-12-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FRAISSE SEBASTIEN HERVE FRANCOIS",
+      "cargo": "Con.Delegado",
+      "fecha_nombramiento": "2024-12-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RAMOS MARTIN FRANCISCO-JAVIER",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2024-06-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PEINADO PALACIOS IRENE",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2024-06-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MOLDOVAN MARIA CRISTINA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2023-03-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "COLLAR ALVAREZ JOSE ANTONIO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2021-10-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FIRST STATE INFRASTRUCTURE SPAIN SL",
+      "cargo": "Socio único",
+      "fecha_nombramiento": "2016-11-11",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "SHIELD INFRASTRUCTURE B.V",
+      "cargo": "Socio único",
+      "fecha_nombramiento": "2011-10-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MANUEL MONTES MARTIN",
+      "cargo": "Apo.Manc.",
+      "fecha_nombramiento": "2011-07-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "JORGE VEGA-PENICHET LOPEZ",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2009-11-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VICENTE SANTAMARIA DE PAREDES CASTILLO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2009-11-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RAIMUNDO FERNANDEZ-VILLAVERDE GUTIERREZ",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2009-11-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "IRENE LAUZURICA MARTINEZ",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2009-11-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "JUAN DEL CAMPO PASTOR",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2009-11-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CATALINA TERRENOS GANCEDO-RODRIGUEZ",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2009-11-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ACCIONA APARCAMIENTOS SLU",
+      "cargo": "Socio único",
+      "fecha_nombramiento": "2009-01-13",
+      "tipo_entidad": "empresa"
+    }
+  ],
+  "LAVOLA , 1981 S.A.U.": [
+    {
+      "nombre": "GRANT THORNTON SLP",
       "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2026-11-26",
+      "fecha_nombramiento": "2026-12-02",
       "tipo_entidad": "empresa"
     },
     {
-      "nombre": "AGUILAR CEREZO LUIS",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2026-06-01",
+      "nombre": "FRANCH ZABALA TEODORO",
+      "cargo": "PRESIDENTE",
+      "fecha_nombramiento": "2026-10-23",
       "tipo_entidad": "persona"
     },
     {
-      "nombre": "AGUILAR CEREZO ALVARO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2026-06-01",
+      "nombre": "FRANCH ZABALA TEODORO",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2026-10-23",
       "tipo_entidad": "persona"
     },
     {
-      "nombre": "SALLENT MAÑOSA XAVIER",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2026-04-21",
+      "nombre": "DEGES ARIMANY GEMMA",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2026-01-22",
       "tipo_entidad": "persona"
     },
     {
-      "nombre": "PALACIOS IZQUIERDO RICARDO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2023-06-15",
+      "nombre": "DEGES ARIMANY GEMMA",
+      "cargo": "SECRETARIO",
+      "fecha_nombramiento": "2026-01-22",
       "tipo_entidad": "persona"
     },
     {
-      "nombre": "AGUILAR EUROPA SL",
-      "cargo": "ADM.UNICO",
-      "fecha_nombramiento": "2023-05-23",
-      "tipo_entidad": "empresa"
+      "nombre": "ENDA THOMAS COLFER",
+      "cargo": "APOD.SOL/MAN",
+      "fecha_nombramiento": "2024-07-03",
+      "tipo_entidad": "persona"
     },
     {
-      "nombre": "AGUILAR PEREZ LUIS",
-      "cargo": "REPR.143 RRM",
-      "fecha_nombramiento": "2023-05-23",
+      "nombre": "POUS SOLER NURIA",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2024-06-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARCIA ZABALA PAULA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2024-02-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ANDRES QUIROGA MARIA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2022-08-12",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FULGUEIRAS ORTIZ YOLANDA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2019-10-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "XICOTA PERICAS DOMENEC",
+      "cargo": "AUDIT.CUENT.",
+      "fecha_nombramiento": "2018-01-12",
       "tipo_entidad": "persona"
     }
   ],
-  "EXLAND EXCAVACIONS I TRANSPORTS, SL": [
+  "BEGUDES IGUALADA, SA": [
     {
       "nombre": "BUSQUET ESTUDI JURIDIC SL",
       "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2026-11-25",
+      "fecha_nombramiento": "2026-12-02",
       "tipo_entidad": "empresa"
     },
     {
-      "nombre": "VILA VILA JOSEP MARIA",
-      "cargo": "ADM.SOLIDAR.",
-      "fecha_nombramiento": "2020-06-10",
+      "nombre": "BEDISMER SL",
+      "cargo": "PRESIDENTE",
+      "fecha_nombramiento": "2023-12-04",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "BEDISMER SL",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2023-12-04",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "BASSA ECHAURREN ROGER",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2023-12-04",
       "tipo_entidad": "persona"
     },
     {
-      "nombre": "VILA SERRA GUILLEM",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2020-06-10",
+      "nombre": "VILARRUBIAS GINE CARLOS",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2023-12-04",
       "tipo_entidad": "persona"
     },
     {
-      "nombre": "HERNANDO GUITART JOAN",
-      "cargo": "ADM.SOLIDAR.",
-      "fecha_nombramiento": "2013-11-22",
+      "nombre": "BEDISMER SL",
+      "cargo": "CONS.DEL.SOL",
+      "fecha_nombramiento": "2023-12-04",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "ISANTA LASIERRA GERARD",
+      "cargo": "REPR.143 RRM",
+      "fecha_nombramiento": "2023-12-04",
       "tipo_entidad": "persona"
     },
     {
-      "nombre": "EXTRACCION DE SALES POTASICAS",
-      "cargo": "AMPLIAR A",
-      "fecha_nombramiento": "2013-07-08",
+      "nombre": "BASSA ECHAURREN ROGER",
+      "cargo": "VICEPRESIDEN",
+      "fecha_nombramiento": "2023-12-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VILARRUBIAS GINE CARLOS",
+      "cargo": "SECRETARIO",
+      "fecha_nombramiento": "2023-12-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ISANTA BARCONS JOSE",
+      "cargo": "APODERADO",
+      "fecha_nombramiento": "2012-02-02",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ISANTA LASIERRA GERARD",
+      "cargo": "APODERADO",
+      "fecha_nombramiento": "2010-02-08",
       "tipo_entidad": "persona"
     }
   ],
+  "TÜV SÜD IBERIA SA UNIPERSONAL": [
+    {
+      "nombre": "PRICEWATERHOUSECOOPERS AUDITORES SL",
+      "cargo": "AUDIT.CUENT.",
+      "fecha_nombramiento": "2026-12-02",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "GIAMPAOLO ALOISI",
+      "cargo": "APOD.SOL/MAN",
+      "fecha_nombramiento": "2024-05-17",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GIAMPAOLO ALOISI",
+      "cargo": "PRESIDENTE",
+      "fecha_nombramiento": "2023-06-01",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GIAMPAOLO ALOISI",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2023-06-01",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CASTRO GARCIA MARIA DE LAS NIEVES",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2023-03-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ARNAU RODRIGUEZ JOSE MARIA",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2023-03-14",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARCIA ESCUDERO RAMOS MIGUEL",
+      "cargo": "APOD.SOL/MAN",
+      "fecha_nombramiento": "2021-03-02",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ARNAU RODRIGUEZ JOSE MARIA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2021-03-02",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "KPMG AUDITORES SL",
+      "cargo": "AUDIT.INDIV.",
+      "fecha_nombramiento": "2021-01-29",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "SANGUINO GOMEZ RAUL",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2020-10-01",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANGUINO GOMEZ RAUL",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2020-10-01",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "KPMG AUDITORES SL",
+      "cargo": "AUDIT.CUENT.",
+      "fecha_nombramiento": "2020-06-15",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "GEORG ABEGG",
+      "cargo": "SECR.NO CONS",
+      "fecha_nombramiento": "2019-11-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GOMEZ CABELLOS MARIA ISABEL",
+      "cargo": "APOD.SOL/MAN",
+      "fecha_nombramiento": "2017-02-15",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MICHAEL VALENTE",
+      "cargo": "PRESIDENTE",
+      "fecha_nombramiento": "2015-03-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MICHAEL VALENTE",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2015-03-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BERNHARD KERSCHER",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2015-03-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "JURGEN HERBERT IMMER",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2015-03-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "OLIVELLA GIRALT FRANCISCO",
+      "cargo": "SECR.NO CONS",
+      "fecha_nombramiento": "2015-03-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PEREZ SERRANO GARCIA DE VINUESA LUIS MARIA",
+      "cargo": "APOD.SOL/MAN",
+      "fecha_nombramiento": "2015-03-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GOMEZ CABELLOS MARIA ISABEL",
+      "cargo": "APOD.MANCOMU",
+      "fecha_nombramiento": "2015-03-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VANESA EDITH MORATO",
+      "cargo": "APOD.MANCOMU",
+      "fecha_nombramiento": "2015-03-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MICHAEL VALENTE",
+      "cargo": "CONS. DELEG.",
+      "fecha_nombramiento": "2014-03-18",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BERNHARD KERSCHER",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2013-04-26",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LABER RAINER ANTON",
+      "cargo": "Adm. Unico",
+      "fecha_nombramiento": "2012-10-31",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FLORIAN HILT",
+      "cargo": "APODERADO",
+      "fecha_nombramiento": "2012-05-25",
+      "tipo_entidad": "persona"
+    }
+  ],
+  "MONTFERRI HERMANOS, SOCIEDAD LIMITADA": [
+    {
+      "nombre": "HEFMONT SL",
+      "cargo": "ADM.UNICO",
+      "fecha_nombramiento": "2026-12-02",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "MONTFERRI BERNADET VICENTE",
+      "cargo": "REPR.143 RRM",
+      "fecha_nombramiento": "2026-12-02",
+      "tipo_entidad": "persona"
+    }
+  ],
+  "CSC SERVEIS INSTRUMENTALS, S. A.": [
+    {
+      "nombre": "RSM SPAIN AUDITORES SLP",
+      "cargo": "AUDIT.CUENT.",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "RODRIGUEZ NIETO ANTONIO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2025-11-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MARIA I SANCHEZ FRANCESC JOSE",
+      "cargo": "DTOR.GENERAL",
+      "fecha_nombramiento": "2025-05-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GUAITA ESTERUELAS SANDRA",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2025-01-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MAYORAL ANTIGAS JOSEP",
+      "cargo": "PRESIDENTE",
+      "fecha_nombramiento": "2024-03-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MAYORAL ANTIGAS JOSEP",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2024-03-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BACHS FERRER JORDI",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2024-03-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CUNILLERA GRAÑO RAMON",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2019-08-07",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARCIA NAVARRO JOSE AUGUSTO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2017-06-28",
+      "tipo_entidad": "persona"
+    }
+  ],
+  "INDUSTRIAL DE ELEVACIÓN, S.A.": [
+    {
+      "nombre": "DELTA AUDITORES SOCIEDAD LIMITADA",
+      "cargo": "Aud.C.Con.",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "DELTA AUDITORES SOCIEDAD LIMITADA",
+      "cargo": "Auditor",
+      "fecha_nombramiento": "2026-07-23",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "AYERBE MIGUEL MARIA LUISA",
+      "cargo": "Consejero",
+      "fecha_nombramiento": "2026-05-07",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PALOMARES MARCEN FERNANDO",
+      "cargo": "Consejero",
+      "fecha_nombramiento": "2025-06-02",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PALOMARES AYERBE AMAYA",
+      "cargo": "Presidente",
+      "fecha_nombramiento": "2024-02-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PALOMARES AYERBE AMAYA",
+      "cargo": "Consejero",
+      "fecha_nombramiento": "2024-02-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PALOMARES AYERBE ARANZAZU",
+      "cargo": "Consejero",
+      "fecha_nombramiento": "2024-02-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PALOMARES AYERBE ARTURO",
+      "cargo": "Consejero",
+      "fecha_nombramiento": "2024-02-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PALOMARES AYERBE DAVID",
+      "cargo": "Consejero",
+      "fecha_nombramiento": "2024-02-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PALOMARES AYERBE ESTEFANIA",
+      "cargo": "Consejero",
+      "fecha_nombramiento": "2024-02-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PALOMARES AYERBE ESTEFANIA",
+      "cargo": "Secretario",
+      "fecha_nombramiento": "2024-02-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PALOMARES AYERBE ESTEFANIA",
+      "cargo": "Cons.Del.Sol",
+      "fecha_nombramiento": "2024-02-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PALOMARES AYERBE AMAYA",
+      "cargo": "Cons.Del.Sol",
+      "fecha_nombramiento": "2024-02-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PALOMARES AYERBE ARANZAZU",
+      "cargo": "Cons.Del.Sol",
+      "fecha_nombramiento": "2024-02-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PALOMARES AYERBE ARTURO",
+      "cargo": "Cons.Del.Sol",
+      "fecha_nombramiento": "2024-02-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PALOMARES AYERBE DAVID",
+      "cargo": "Cons.Del.Sol",
+      "fecha_nombramiento": "2024-02-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ROZA GONZALEZ JOSE EMILIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2016-06-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DIAZ FERNANDEZ SANTOS",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2016-06-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CUARTERO Y ASOCIADOS AUDITORES SL",
+      "cargo": "Auditor",
+      "fecha_nombramiento": "2014-08-12",
+      "tipo_entidad": "empresa"
+    }
+  ],
   "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL": [
+    {
+      "nombre": "PEREZ ANDRIOLI RAFAEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
     {
       "nombre": "HAENSCHEN RICK",
       "cargo": "Apoderado",
@@ -4792,12 +3628,6 @@
       "nombre": "LAPIEDRA TOMAS CLARA MARIA",
       "cargo": "Apoderado",
       "fecha_nombramiento": "2023-11-07",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PEREZ ANDRIOLI RAFAEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2023-07-06",
       "tipo_entidad": "persona"
     },
     {
@@ -5032,6 +3862,2436 @@
       "nombre": "AUBRY PATRICK",
       "cargo": "Representan",
       "fecha_nombramiento": "2009-04-16",
+      "tipo_entidad": "persona"
+    }
+  ],
+  "SOCIEDAD DE TASACIÓN, S.L.": [
+    {
+      "nombre": "MARTINEZ GUTIERREZ SERGIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ROMERA MIRAMON SUSANA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BEATRIZ IBERNON SANCHEZ",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "IBAÑEZ VADILLO MARIA CRUZ",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "HERRANZ PEREZ CRISTINA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DIAZ RODRIGUEZ GUSTAVO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DE JORGE VEGAS ALBERTO-FEDERICO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CULLELL PAGESPETIT SANDRA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CAMARASA ARGERICH ENRIC",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGUEZ JIMENEZ JUAN",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GALLEGO GOMEZ IRACHE",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "JIMENEZ RUBIO CESAR",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LAZARO CABALLERO ENRIQUE",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LOPERA PONCE MARIA LUISA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CERBAN CRUZADO MANUEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MOLINERO RODRIGUEZ JESUS ANTONIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DELAMO JACINTO DEL CASTILLO JAVIER",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FISAC RAMON LIDIA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LOPEZ VILLAR JESUS",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANZ SERRANO PILAR",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ESCURIOLA LLORENS PALOMA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BURGOS LOPEZ JOSE",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ALONSO MARTINEZ MARIA ELENA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "JANE CAMPLLONCH MIREYA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GRANT THORNTON SL",
+      "cargo": "Auditor",
+      "fecha_nombramiento": "2026-09-22",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "GARCIA ALVAREZ ALEJANDRA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-07-16",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MORER DE LLORENS IGNACIO",
+      "cargo": "Presidente",
+      "fecha_nombramiento": "2026-05-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MORER DE LLORENS IGNACIO",
+      "cargo": "Consejero",
+      "fecha_nombramiento": "2026-05-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGO GONZALEZ WURTH MARCELO",
+      "cargo": "Consejero",
+      "fecha_nombramiento": "2026-05-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGO GONZALEZ WURTH MARCELO",
+      "cargo": "Vicesecret.",
+      "fecha_nombramiento": "2026-05-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARCIA GOMEZ ENRIQUE",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-03-09",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GONZALEZ MELLADO SONIA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-01-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ESTEVAS-GUILMAIN ESCUDERO IGNACIO",
+      "cargo": "Vicepresid.",
+      "fecha_nombramiento": "2025-11-18",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ESTEVAS-GUILMAIN ESCUDERO IGNACIO",
+      "cargo": "Consejero",
+      "fecha_nombramiento": "2025-11-18",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RUBIO TEJEDOR MARIA JULIA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2025-10-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "NAVARRO LLORENTE ABEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2025-08-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MAGRO CARO MARIA-TERESA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2025-03-28",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARRIDO PUIG ROM",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2025-03-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MIRO ESTRADA LAURA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2025-02-17",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GONZALEZ MORO DAVID",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2025-02-17",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PEREZ-RIBAS GUERERO MARC",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2024-11-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LOPEZ PONCE MARIA LUISA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2024-11-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CASTILLO SANCHEZ JUAN CARLOS",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2024-06-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RIGOLA DIAZ ALBERT",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2023-11-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GRANT THORNTON SLP",
+      "cargo": "Auditor",
+      "fecha_nombramiento": "2023-11-23",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "CABAÑAS CASTELLANOS JACOBO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2023-02-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FLORES DUQUE MARIA-PAZ",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2023-02-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANCHEZ NAVARRO MARIA-JESUS",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2022-09-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MARTIN DELGADO MIGUEL-ANGEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2022-09-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANCHEZ HUMANES ALBERTO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2022-06-28",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SILVA SANCHEZ JUAN ANTONIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2022-04-01",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FERNANDEZ HURTADO ELENA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2021-12-07",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LOIS DIAZ JOSE LUIS",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2021-06-18",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MARTINEZ CISNEROS JORGE-JUAN",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2021-04-12",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "COLLADO GOMEZ MARIA DOLORES",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2021-04-12",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CASTELLANO DELGADO JOSE MANUEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-11-25",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RUEDA VILALTA ALBERT",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-12-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "TALLARDA BAÑOS FRANCISCO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-12-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SERRAHIMA BARTOLOME MARIA ELENA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-12-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "NIETO BRAVO MARIA DE LAS MERCEDES",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-10-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "OCHOA DE OLZA SOLER MARIA BELEN",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-10-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CAAMAÑO DOMINGUEZ VANESSA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-10-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GONZALEZ GAGGERO PRIETO CARREÑO MARIA LORETO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-10-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ANTILLACH ORTIZ IRENE",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-10-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "TORRES COLL ANA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-10-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MONTENEGRO RUBIO AZABARA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-07-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RUBIO TEJEDOR MARIA JULIA",
+      "cargo": "SecreNoConsj",
+      "fecha_nombramiento": "2019-04-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CASTILLO BLASCO PAULA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-02-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CALLE ALMIRA RAUL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2017-11-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGO GONZALEZ WURTH MARCELO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2017-09-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SAVE SOLANO ANTONIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2017-05-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PANADERO ORTEGA FRANCISCO JACOBO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2017-05-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FORNIELES GARCIA PAULA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2017-05-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BERMEJO CASTAÑO SILVIA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2016-12-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "KPMG AUDITORES SL",
+      "cargo": "Auditor",
+      "fecha_nombramiento": "2016-11-23",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "GOMEZ BARGUEÑO MARIA NIEVES",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2016-07-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SERANO HERNANDEZ JUAN-PEDRO",
+      "cargo": "Vicesecret.",
+      "fecha_nombramiento": "2016-04-15",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BERNABE CARRION RAFAEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2015-06-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SERANO HERNANDEZ JUAN-PEDRO",
+      "cargo": "Consejero",
+      "fecha_nombramiento": "2014-04-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ROSICH VARGAS LUIS ANTONIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2013-10-18",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FERNANDEZ CALVO GUSTAVO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2013-10-18",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MACIA TOMAS ALICIA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2013-05-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "TEIXIDOR DE LA CONCHA ELOISA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2009-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DOMENECH BERENGUER CARLOS FRANCISCO",
+      "cargo": "Consejero",
+      "fecha_nombramiento": "2009-05-18",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "AMOR LOPEZ MORA LEONARDO",
+      "cargo": "SecSu.ConAdm",
+      "fecha_nombramiento": "2009-05-18",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGUEZ FREIRE MARIA ELENA",
+      "cargo": "Apo.Man.Soli",
+      "fecha_nombramiento": "2009-04-02",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANTIAGO GOMEZ NARCISO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2009-03-10",
+      "tipo_entidad": "persona"
+    }
+  ],
+  "BATLLE I ROIG ARQUITECTURA, SLP": [
+    {
+      "nombre": "CAPITAL AUDITORS AND CONSULTANTS SL",
+      "cargo": "AUDIT.CUENT.",
+      "fecha_nombramiento": "2026-11-27",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "LOPEZ BLANCO VANESA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2025-10-09",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BATLLE DURANY ENRIC",
+      "cargo": "PRESIDENTE",
+      "fecha_nombramiento": "2020-08-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BATLLE DURANY ENRIC",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2020-08-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ROIG DURAN JOAN",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2020-08-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BATLLE BLAY JOAN",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2020-08-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BATLLE I ROIG SLP",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2020-08-20",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "GIL MARGALEF ALBERT",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2020-08-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANCHEZ FABRA IVAN",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2020-08-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SALVADO GINE HELENA",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2020-08-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PORCAR BADAL ABEL",
+      "cargo": "CONSEJERO",
+      "fecha_nombramiento": "2020-08-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BATLLE DURANY ENRIC",
+      "cargo": "CONS.DEL.SOL",
+      "fecha_nombramiento": "2020-08-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ROIG DURAN JOAN",
+      "cargo": "VICEPRESIDEN",
+      "fecha_nombramiento": "2020-08-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BATLLE BLAY JOAN",
+      "cargo": "SECRETARIO",
+      "fecha_nombramiento": "2020-08-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BATLLE BLAY JOAN",
+      "cargo": "CONS.DEL.SOL",
+      "fecha_nombramiento": "2020-08-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BATLLE BLAY JOSEP",
+      "cargo": "REPR.143 RRM",
+      "fecha_nombramiento": "2020-08-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GIL MARGALEF ALBERT",
+      "cargo": "CONS.DEL.SOL",
+      "fecha_nombramiento": "2020-08-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANCHEZ FABRA IVAN",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2016-12-28",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GIL MARGALEF ALBERT",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2016-12-28",
+      "tipo_entidad": "persona"
+    }
+  ],
+  "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL": [
+    {
+      "nombre": "PROL GONZALEZ JORGE AITOR",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2026-11-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RAMIREZ VEGA CINTHYA CAROLINA",
+      "cargo": "APOD.SOL/MAN",
+      "fecha_nombramiento": "2026-08-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RICK HAENSCHEN",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2026-06-02",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MARTINEZ GIL MARTA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2026-01-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PRICEWATERHOUSECOOPERS AUDITORES SL",
+      "cargo": "AUDIT.CUENT.",
+      "fecha_nombramiento": "2026-01-13",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "BASTE LOPEZ CARLOS",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2025-12-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ELIANA DE JESUS ESTEVES BESSADA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2025-10-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LUIS MIGUEL DE SOUSA RODRIGUES",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2025-09-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANZO RODRIGUEZ MONICA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2025-09-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PATRICIA AUGUSTA CARRUJO FRANGANITO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2025-08-18",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SHEHADE GAMERO FATIMA JAMIL",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2024-05-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PLANA BURGMAIER RODRIGO JOAQUIN",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2024-05-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "TOMASO MIGLIACCIO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2024-05-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LUZDIVINA CONTRERAS SANCHEZ",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2024-03-25",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PASCUAL VANDRIESSCHE ADRIANA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2024-02-21",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BERZOSA LOSADA MIGUEL ANGEL",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2023-12-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SARNAGO URIAGUERECA JOSE LUIS",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2023-11-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PEÑARRUBIA CASTRO EDUARDO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2023-11-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PEREZ ANDRIOLI RAFAEL",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2023-07-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MORILLAS ROSAS MARIA DEL CARMEN",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2023-06-15",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SALVADOR RAMIREZ FRANCISCO JAVIER",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2023-05-17",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODON NAVARRO TERESA",
+      "cargo": "ADM.UNICO",
+      "fecha_nombramiento": "2023-03-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARRIDO JIMENEZ JOSE",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2022-03-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARCIA SERRANO JUAN",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2022-03-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PACIOS GONZALEZ CESAR",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2022-03-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGUEZ GARCIA EMILIANA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2022-03-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CASTILLO GILI TANIA",
+      "cargo": "APOD.SOL/MAN",
+      "fecha_nombramiento": "2021-04-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MORENO FERNANDEZ CAROLINA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2020-11-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARRALAGA ARBOS EMMA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2020-06-15",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BOTAS DIEZ MONICA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2020-06-15",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "JIMENEZ LOPEZ ANGEL JOSE",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2020-06-15",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PRICEWATERHOUSECOOPERS AUDITORES SL",
+      "cargo": "AUDIT.CUENT.",
+      "fecha_nombramiento": "2019-01-31",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "PEREZ OLMO EDUARD",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2019-01-31",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BALLESTEROS GOMEZ RUTH",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2019-01-31",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FELIPE RISUEÑO JORGE",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2019-01-31",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ROURA SUÑER JOSEP",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2019-01-31",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BERTRAND JACQUES MARTIN",
+      "cargo": "ADM.UNICO",
+      "fecha_nombramiento": "2019-01-15",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FERNANDEZ BARREDA ESTELA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2018-11-14",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGUEZ MATOS ARIDANY",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2018-08-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SAGREDO GARCIA RODRIGO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2018-07-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "IRIGOYEN RECALDE JAVIER",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2018-05-17",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODON NAVARRO TERESA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2017-06-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FERNANDEZ SANTOS RICARDO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2017-03-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GUZMAN MEJIA JOSE FERNANDO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2017-03-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MARTINEZ BAZAGA ADRIAN",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2017-03-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BECERRA DEL COSSO ROBERTO JORGE",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2017-03-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DE NOVOA FERNANDEZ JACOBO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2017-03-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GONZALEZ COLILLA PEDRO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2017-03-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ORTEGA REVERTE MARIA CRISTINA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2017-03-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MARINO RUIZ ROBERTO CIRO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2017-03-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VERDEJO CASARES LAURA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2017-03-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CONESA GALLI LUIS",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2017-03-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VILLADEAMIGO SIMON ALEJANDRO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2017-03-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CASTAÑO SUBIRANA BEATRIZ",
+      "cargo": "APOD.SOL/MAN",
+      "fecha_nombramiento": "2017-03-14",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RUIZ CARRILLO ALMUDENA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2017-02-03",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LOPEZ LATORRE JORGE",
+      "cargo": "APOD.SOL/MAN",
+      "fecha_nombramiento": "2017-01-18",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MEDINA FERNANDEZ REGATILLO MANUEL",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2014-06-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MARTIN SANTAMARIA FRANCISCO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2014-03-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RISUEÑO ALTIER JORGE FELIPE",
+      "cargo": "APOD.MANCOMU",
+      "fecha_nombramiento": "2014-01-21",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PLANAS SACRISTAN ALFONSO",
+      "cargo": "APOD.MANCOMU",
+      "fecha_nombramiento": "2014-01-21",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SOLER DEL RIO LLUIS",
+      "cargo": "APOD.MANCOMU",
+      "fecha_nombramiento": "2014-01-21",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DE PABLO GARCIA MARIA DEL CARMEN",
+      "cargo": "APOD.MANCOMU",
+      "fecha_nombramiento": "2014-01-21",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CARNACEA GUERRERO JOSE LUIS",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2013-08-12",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARCIA RODRIGUEZ ALVARO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2013-08-12",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CASAMAYOR TOLEDO ALICIA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2013-08-12",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GONZALEZ GOMEZ ANA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2013-08-12",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MARTIN PINO MANUEL",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2013-08-12",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MONTERO TEJADA MARIA ROSA",
+      "cargo": "APODERADO",
+      "fecha_nombramiento": "2012-10-11",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GASCON QUINTILLA CIRO LIRSO",
+      "cargo": "APODERADO",
+      "fecha_nombramiento": "2012-06-07",
+      "tipo_entidad": "persona"
+    }
+  ],
+  "TELEFONICA SOLUCIONES DE INFORMÁTICA Y COMUNICACIONES DE ESPAÑA, S.A. UNIPERSONAL": [
+    {
+      "nombre": "DEVESA LLOVO ISABEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-11-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "EGUSKIZA SANCHEZ GONZALO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-10-26",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANTAMARIA SASTRE JOSE MANUEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-10-26",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "REY BERTOLA MONICA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-10-14",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CAMACHO MILLAN ALVARO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-10-14",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FERNANDEZ ZABALA UANI",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-10-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DVORAK PEREZ ANTONIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-08-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARRIDO CARRILLO ANA PILAR",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-08-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGUEZ RODRIGUEZ ALBA",
+      "cargo": "Apo.Man.Soli",
+      "fecha_nombramiento": "2026-08-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FRAILE MARTIN LORENZO",
+      "cargo": "Apo.Man.Soli",
+      "fecha_nombramiento": "2026-08-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ESPINOSA GARCIA JUAN JOSE",
+      "cargo": "Apo.Man.Soli",
+      "fecha_nombramiento": "2026-08-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ALVAREZ MAZA ANGEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-08-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MARTIN MARINERO ROBERTO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-07-07",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGUEZ GONZALEZ DANIEL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-07-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "HERRANZ CASAS BEATRIZ",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-06-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SEGOVIA ALONSO JOAQUIN",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-06-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ALONSO PEREZ MANUEL ANGEL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-06-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FLORES MEDEROS JUAN JOSE",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-06-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RIVAS LAZARO SERGIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-06-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BERMUDEZ REDONDO SAGRARIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-06-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MONTERO RODIL JUAN",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-06-15",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ESTIVAL DIAZ CARLOS",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-06-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "REDONDO APARICIO JOSE-MIGUEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-06-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GONZALEZ CLEMENTE LORETO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-06-09",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARCIA CERVERA JORGE",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-06-09",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BDO AUDITORES SLP",
+      "cargo": "Auditor",
+      "fecha_nombramiento": "2026-04-23",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "CANDILES JIMENEZ OSCAR",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-04-17",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VEGA FRANCES JAIME",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-03-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MARTINEZ RELOVA MARIA DEL CARMEN",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-03-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DIEZ LINACERO AMAYA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-03-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DOMINGUEZ JIMENEZ MARIA JOSE",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-03-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FERNANDEZ DE SEVILLA COUVIELLOS ALEJANDRA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-03-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PIERA QUINTANA KELIAN",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-03-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DEL CASTILLO BREA JESUS",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-03-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FERNANDEZ DE CORDOVA CERVERO ELENA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-03-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PEÑA BALBUENA SCARNESKY",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2026-03-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GAÑAN TERRON ADRIANA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-01-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VELO CARRASCO CARLOS",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2026-01-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PASCUAL LOPEZ GUILLERMO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2025-12-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ORDOÑEZ CAÑETE FRANCISCO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2025-12-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANCHEZ GOMEZ CESAR",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2025-08-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VAZQUEZ BLANCO MIGUEL ANGEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2025-08-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "JIMENEZ MOGOLLON ALVARO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2025-08-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "OCHOA GIL BORJA",
+      "cargo": "Apo.Man.Soli",
+      "fecha_nombramiento": "2025-05-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARZON ECHEVARRIA GONZALO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2025-04-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANCHEZ GALLEGO SERGIO ANDRES",
+      "cargo": "Adm. Solid.",
+      "fecha_nombramiento": "2025-04-09",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CABA RODRIGUEZ ALVARO BORJA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2025-02-28",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PEREZ MENDEZ CARLOS",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2025-02-26",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CASTRO NAVARRO JAVIER",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2025-02-26",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MARFIL MARQUEZ JUAN JOSE",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2025-02-25",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "OSTOS MOLIZ LEONOR",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2024-12-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ALVES GONZALEZ ANGEL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2024-12-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "TRAID URIEL MARIA ASUNCION",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2024-11-21",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MIRANDA RUIZ AFRICA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2024-10-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANCHEZ RAVINA BLANCA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2024-07-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PINEDA ALFARO MARTA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2024-06-21",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SALAMANCA MELERO JAVIER",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2024-06-21",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LOURIDO SANTIAGO JOSE ANTONIO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2024-06-21",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "TORIBIO TORREJON FRANCISCO JAVIER",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2024-03-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LOPEZ GUTIERREZ JAVIER",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2024-03-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RIELLO RUBIO RUTH",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2024-02-26",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MARRUPE AZCARGORTA MAITE",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2024-02-26",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CASTAN DE ANDRES MARIA BELEN",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2023-12-14",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARCIA GARCIA-CARO GREGORIO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2023-12-14",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VELARDO PACHECO MANUEL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2023-11-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANCHEZ PULIDO RAFAEL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2023-11-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CASANUEVA DELGADO TOMAS JUAN",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2023-07-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FELIZ MURIAS JOSE LUIS",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2023-06-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CARO SUAREZ-GUANES BORJA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2023-05-18",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PASCUAL IZQUIERDO FRANCISCO JAVIER",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2023-03-07",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RABADAN VELASCO RAUL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2023-03-07",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CASAS CABALLERO CLARA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2023-01-26",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "TRIPERO OTER SANTIAGO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2023-01-26",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MENENDEZ MARTINEZ MARTA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2023-01-09",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PEREZ DE URIGUEN MUINELO JESUS",
+      "cargo": "Adm. Solid.",
+      "fecha_nombramiento": "2023-01-03",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MONTERO DE COZAR ALVAREZ ELENA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2022-12-07",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VELILLA ANTOLIN MARIA-PILAR",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2022-12-07",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ESCUELA GUTIERREZ MARIA CRISTINA GUTIERREZ",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2022-11-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RUIZ ANDUJAR ANA ISABEL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2022-10-11",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GONZALEZ DE SAN ROMAN MARIA OKON KORRES",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2022-10-11",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GIL GOÑI ELENA MARIA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2022-10-11",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ORTES GOMEZ MARIA TERESA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2022-05-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "AGUILERA FERNANDEZ ARTURO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2022-04-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "COBO MUÑOZ JORGE",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2022-03-15",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GUTIERREZ HERNANDEZ GEMA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2021-11-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ROMERO PEREA JORGE CARLOS",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2021-07-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MOWBRAY JUNQUER JAVIER",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2021-07-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GAVILAN MARQUEZ ISABEL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2021-07-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "TOLEDANO ALBARSANZ NATALIA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2021-05-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "JUSTRIBO FERRER JESUS",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2021-04-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "COBO MARTINEZ JAVIER SANTIAGO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2021-04-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GINE PRADES JORGE",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2021-04-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "EXPOSITO MOÑINO RAFAEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2021-03-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BARREIRO PEREZ MARIA DEL MAR",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2021-03-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "NAVARRO SERRATO SALVADOR",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2021-03-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PINEDA VILLEGAS JOSE LUIS",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2021-03-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SICILIA GARCIA FRANCISCO JAVIER",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2021-03-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGUEZ HERNANDEZ SILVIA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2021-03-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ORIOL ENCISO NICOLAS",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2021-03-08",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MOZAS GONZALEZ BEGOÑA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-11-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VILLALBA SELVA JOSE LUIS",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-11-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CUCURULL FOLGUERA DAVID",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-11-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DONCEL JUAREZ MARIA ESPERANZA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-11-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CID VAQUERO JOSE ANTONIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-11-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "HUERTAS VEGA RAIMUNDO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-11-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RICHTER RICHTER MANUEL MARKUS",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-11-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GOICOECHEA LUIS MARIA BEGOÑA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-11-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RAMIREZ SANTAMARIA PAZ",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-11-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VAQUERO PEREZ-MEDEL MARIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-11-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ENCINAS CIFUENTES JAVIER",
+      "cargo": "Apo.Man.Soli",
+      "fecha_nombramiento": "2020-10-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGUEZ BEIRAN PAULA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2020-10-09",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CASAS ALJAMA JOSE MANUEL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2020-07-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BENITO GARCIA JAVIER",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2020-07-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PINILLA ASENSIO OSCAR",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2020-07-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARCIA BARBOSA JULIAN",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2020-07-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GAYO RODRIGUEZ EMILIO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2020-07-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LEDESMA THALHEIMER PABLO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-03-31",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CASTRO JIMENEZ ALICIA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-03-31",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MUÑOZ ORTEGA MARIA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-03-31",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SERRANO BALSEYRO EDUARDO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-03-30",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GUTIERREZ BOLIVAR RAUL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-02-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LOPEZ GUILLEN MARIA FUENSANTA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-02-19",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "AGULLO ROCHA ELIZABETH",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-02-17",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FERNANDEZ LEON RAQUEL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2020-01-16",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RAMIREZ CANO ROCIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-12-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGUEZ DE CARA JULIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-12-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGUEZ AYUSO JOSE MIGUEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-12-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GONZALEZ GOMEZ MANUEL DOMINGO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2019-11-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DELGADO MARTINEZ ISIDRO JAVIER",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2019-10-09",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARCIA BLANCO MONTSERRAT",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2019-10-09",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DURAN SINEIRO CAYETANA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2019-10-09",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "HERNANDEZ JIMENEZ ALBERTO CARMELO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2019-07-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VAQUERIZO GARCIA LUIS",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2019-06-26",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "TORNERO MARTOS JULIO-ANGEL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2019-06-26",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FERRI GONZALEZ CESAR",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-04-15",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "JIMENEZ CALVO AZUCENA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-02-18",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GUTIERREZ ALVARO JAVIER",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-02-18",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ALONSO SANCHEZ JAVIER",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-02-18",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "TEJEDOR PEREZ CARLOS",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2018-12-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "HERRERO MORENO ANTONIO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2018-12-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PALOS ILLANES JERONIMO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2018-12-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "LLORET RIVERA ANGEL RAFAEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-10-16",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GOMEZ DEL MORAL PONCE PAULA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2018-08-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BLANCO FERNANDEZ JOSE-ANTONIO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2018-08-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CRUZ SEOANE ANA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2018-08-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SAN SEGUNDO CARRILLO CARLOS",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2018-07-17",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANCHEZ VILLACORTA FERNANDO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2018-07-16",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VALDES SANCHEZ VICTOR MANUEL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2018-06-28",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SAMPERIZ ABAD DANIEL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2018-06-28",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GONZALEZ DE LA ALEJA GREGORIO ANDRES",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2018-06-28",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CAMPOS SANCHEZ MARIA PILAR",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2018-06-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGUEZ TABOADA FERNANDO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANCHEZ MUÑOZ JOSE ANTONIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CRUZ GUZMAN ALCALA DAVID",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "TRUJILLO PEREZ AURELIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "JIMENEZ BRAOJOS DAVID",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MUÑOZ ALFONSO JUAN JOSE",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CARREÑO SALGADO JOSE ANGEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "UTRERA GUERRERO JOSE",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANCHEZ RODRIGUEZ LEOPOLDO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PORTILLO GONZALEZ MARIA DEL MAR",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGUEZ VALDIVIA OSCAR",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RUIZ LAVILLA MARIA ROSARIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ESPINO SANTANA MARIO GONZALO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BORJA VIERA YERAY GUILLERMO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MIRELES ACOSTA MAHY CESAR",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARCIA SEDANO ROSA MARIA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DOMINGO ROZA AURELIO JOSE",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-05-29",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CERMEÑO RODRIGUEZ MARIA",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-04-12",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ALONSO LUDEÑA MARIA DEL CARMEN",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-04-12",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANCHEZ GALLEGO SERGIO ANDRES",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2018-03-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CARRILLO PARRADO RITA MARIA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2018-03-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VILCHEZ PERALTA JERONIMO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2018-03-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MANZANO ZAMORA LUIS-MIGUEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-03-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARCIA NEVADO ADRIAN",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-03-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VIZCAINO TOSCANO JAVIER",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2018-03-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DIAZ RODRIGUEZ- ISLA TEUDISELO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2017-05-12",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGUEZ GARCIA-ANTON ESMERALDA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2017-04-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "HERNANDEZ FALCON ANGEL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2017-04-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CHAPINAL URAIN PABLO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2017-03-07",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGUEZ FALCON CARMEN GLORIA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2016-11-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "TOME ROCA NIEVES",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2016-11-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DEL CURA AYUSO RICARDO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2016-11-15",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "KPMG AUDITORES SL",
+      "cargo": "Auditor",
+      "fecha_nombramiento": "2016-10-28",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "FUENTES MARINA ALICIA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2016-10-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ORTEGA EXPOSITO AITOR-DEMETRIO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2016-10-03",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FAURA BALLET JOAQUIN",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2016-10-03",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MARIN LOPEZ MERCEDES",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2016-07-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BOUVARD NUÑO CAROLINA",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2016-07-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "COCO PEREZ LUIS FELIPE",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2016-07-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANCHEZ GIL NICOLAS",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2016-06-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ARISTE CARRILLO DE ALBORNOZ EDUARDO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2016-06-20",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CIDONCHA PUEBLA JOAQUIN",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2016-05-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARCIA ARREGUI CARMEN",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2016-02-04",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FERNANDEZ DE HENESTROSA GIRONZA IGNACIO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2015-03-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GILPEREZ LOPEZ JOSE LUIS",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2015-02-23",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GUILPEREZ LOPEZ JOSE LUIS",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2015-01-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "POLO ROJAS JUAN MIGUEL",
+      "cargo": "Apo.Man.Soli",
+      "fecha_nombramiento": "2014-11-12",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GODEFRIDUS JOHANNES FRANCISCUS",
+      "cargo": "Apo.Man.Soli",
+      "fecha_nombramiento": "2014-11-12",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CAMEAN CASTELLANO JUAN CARLOS",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2014-05-07",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GONZALEZ PUEDO JOSE",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2014-03-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MARIN GARCIA MIGUEL ANGEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2014-02-07",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "HERRERA SANTAMARIA FERNANDO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2014-01-13",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "RODRIGUEZ CASTRO FRANCISCO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2013-06-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GONZALEZ RUIZ JOAQUIN",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2013-06-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "TARTON RAMIREZ FEDERICO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2013-06-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MERCERO IGOA ROBERTO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2013-06-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "HERRERO MARTIN MANUEL",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2013-06-27",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FUERTES GUERRERO FRANCISCO JOSE",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2012-12-11",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GRALLERA GALLARDO JUAN",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2012-12-03",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "FERNANDEZ GOMEZ FIDEL JESUS",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2012-08-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BARDO TORRES RICARDO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2012-08-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ARENCIBIA BORREGO DANIEL JOSE",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2012-05-31",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ROBLES BERJANO SEBASTIAN",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2009-12-15",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "BLAZQUEZ ALONSO JOSE-LUIS",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2009-12-14",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "NAVAS CRIADO JAVIER",
+      "cargo": "Apo.Manc.",
+      "fecha_nombramiento": "2009-07-27",
+      "tipo_entidad": "persona"
+    }
+  ],
+  "GRUAS SERRAT S.A.U.": [
+    {
+      "nombre": "AUDIREPORT SL",
+      "cargo": "AUDIT.CUENT.",
+      "fecha_nombramiento": "2026-11-26",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "AGUILAR CEREZO LUIS",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2026-06-01",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "AGUILAR CEREZO ALVARO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2026-06-01",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SALLENT MAÑOSA XAVIER",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2026-04-21",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PALACIOS IZQUIERDO RICARDO",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2023-06-15",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "AGUILAR EUROPA SL",
+      "cargo": "ADM.UNICO",
+      "fecha_nombramiento": "2023-05-23",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "AGUILAR PEREZ LUIS",
+      "cargo": "REPR.143 RRM",
+      "fecha_nombramiento": "2023-05-23",
+      "tipo_entidad": "persona"
+    }
+  ],
+  "EXLAND EXCAVACIONS I TRANSPORTS, SL": [
+    {
+      "nombre": "BUSQUET ESTUDI JURIDIC SL",
+      "cargo": "AUDIT.CUENT.",
+      "fecha_nombramiento": "2026-11-25",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "VILA VILA JOSEP MARIA",
+      "cargo": "ADM.SOLIDAR.",
+      "fecha_nombramiento": "2020-06-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "VILA SERRA GUILLEM",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2020-06-10",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "HERNANDO GUITART JOAN",
+      "cargo": "ADM.SOLIDAR.",
+      "fecha_nombramiento": "2013-11-22",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "EXTRACCION DE SALES POTASICAS",
+      "cargo": "AMPLIAR A",
+      "fecha_nombramiento": "2013-07-08",
       "tipo_entidad": "persona"
     }
   ],
@@ -9381,76 +10641,6 @@
       "tipo_entidad": "persona"
     }
   ],
-  "MIRALLESTRES": [
-    {
-      "nombre": "ORGA GAMEZ EVA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2026-11-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TORRENS FERRER JOSE MARIA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2026-11-03",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TORRENS RIU JOSEP",
-      "cargo": "ADM.SOLIDAR.",
-      "fecha_nombramiento": "2022-06-01",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CARTAGENA BISBAL JORDI",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2013-08-27",
-      "tipo_entidad": "persona"
-    }
-  ],
-  "PETROMIRALLES, S.L.": [
-    {
-      "nombre": "ORGA GAMEZ EVA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2026-11-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TORRENS FERRER JOSE MARIA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2026-11-03",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DELOITTE SL",
-      "cargo": "AUDIT.INDIV.",
-      "fecha_nombramiento": "2023-11-21",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "BLAZQUEZ PLANAS I ASSOCIATS SL",
-      "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2023-10-20",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "TORRENS RIU JOSEP",
-      "cargo": "ADM.SOLIDAR.",
-      "fecha_nombramiento": "2022-06-01",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DELOITTE SL",
-      "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2019-03-29",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "TORRENS RIU JOSEP",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2018-05-22",
-      "tipo_entidad": "persona"
-    }
-  ],
   "TRADESEGUR, S.A.": [
     {
       "nombre": "BARRERO VAZQUEZ BERTA",
@@ -9594,206 +10784,6 @@
       "nombre": "HISPAN AUDITORES SL",
       "cargo": "Auditor",
       "fecha_nombramiento": "2021-11-08",
-      "tipo_entidad": "empresa"
-    }
-  ],
-  "ACVIL APARCAMIENTOS, SL": [
-    {
-      "nombre": "BAUTISTA ALVAREZ EMILIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-11-18",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "LLORENTE ALVAREZ ANA",
-      "cargo": "Apo.Manc.",
-      "fecha_nombramiento": "2026-06-10",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CASTILLO LEKUONA PABLO",
-      "cargo": "Apo.Manc.",
-      "fecha_nombramiento": "2026-06-10",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BUSCA MARTIN SANZ ALVARO",
-      "cargo": "Apo.Manc.",
-      "fecha_nombramiento": "2026-06-10",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "LOPEZ SANTIAGO SONIA",
-      "cargo": "Apo.Manc.",
-      "fecha_nombramiento": "2026-06-10",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PRIETO ALVAREZ CARMEN",
-      "cargo": "Apo.Manc.",
-      "fecha_nombramiento": "2026-06-10",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FRANCISCO JUAN SOTO RODRIGUEZ PEÑA",
-      "cargo": "SecreNoConsj",
-      "fecha_nombramiento": "2025-09-10",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FRANCISCO JUAN SOTO RODRIGUEZ PEÑA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2025-09-10",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DELOITTE AUDITORES SL",
-      "cargo": "Auditor",
-      "fecha_nombramiento": "2025-02-18",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "BORANDEL MIHAELA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2024-12-26",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PIZARROSO GIL JOSE",
-      "cargo": "Apo.Manc.",
-      "fecha_nombramiento": "2024-12-26",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "LIMON HOSTENCH JAIME",
-      "cargo": "Apo.Manc.",
-      "fecha_nombramiento": "2024-12-26",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "EJARQUE MUÑOZ MONICA",
-      "cargo": "Apo.Manc.",
-      "fecha_nombramiento": "2024-12-26",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "INDIGO INFRA ESPAÑA SA",
-      "cargo": "Presidente",
-      "fecha_nombramiento": "2024-12-23",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "INDIGO INFRA ESPAÑA SA",
-      "cargo": "Consejero",
-      "fecha_nombramiento": "2024-12-23",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "FRAISSE SEBASTIEN HERVE FRANCOIS",
-      "cargo": "Consejero",
-      "fecha_nombramiento": "2024-12-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BIMSON THOMAS JEAN Y",
-      "cargo": "Consejero",
-      "fecha_nombramiento": "2024-12-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BUSCA MARTIN-SANZ ALVARO",
-      "cargo": "Representan",
-      "fecha_nombramiento": "2024-12-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FRAISSE SEBASTIEN HERVE FRANCOIS",
-      "cargo": "Con.Delegado",
-      "fecha_nombramiento": "2024-12-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RAMOS MARTIN FRANCISCO-JAVIER",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-06-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PEINADO PALACIOS IRENE",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-06-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MOLDOVAN MARIA CRISTINA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2023-03-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "COLLAR ALVAREZ JOSE ANTONIO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2021-10-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FIRST STATE INFRASTRUCTURE SPAIN SL",
-      "cargo": "Socio único",
-      "fecha_nombramiento": "2016-11-11",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "SHIELD INFRASTRUCTURE B.V",
-      "cargo": "Socio único",
-      "fecha_nombramiento": "2011-10-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MANUEL MONTES MARTIN",
-      "cargo": "Apo.Manc.",
-      "fecha_nombramiento": "2011-07-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "JORGE VEGA-PENICHET LOPEZ",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2009-11-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VICENTE SANTAMARIA DE PAREDES CASTILLO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2009-11-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RAIMUNDO FERNANDEZ-VILLAVERDE GUTIERREZ",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2009-11-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "IRENE LAUZURICA MARTINEZ",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2009-11-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "JUAN DEL CAMPO PASTOR",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2009-11-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CATALINA TERRENOS GANCEDO-RODRIGUEZ",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2009-11-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ACCIONA APARCAMIENTOS SLU",
-      "cargo": "Socio único",
-      "fecha_nombramiento": "2009-01-13",
       "tipo_entidad": "empresa"
     }
   ],
@@ -16881,6 +17871,58 @@
       "tipo_entidad": "persona"
     }
   ],
+  "MIRALLESTRES": [
+    {
+      "nombre": "TORRENS FERRER JOSE MARIA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2026-11-03",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "TORRENS RIU JOSEP",
+      "cargo": "ADM.SOLIDAR.",
+      "fecha_nombramiento": "2022-06-01",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "CARTAGENA BISBAL JORDI",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2013-08-27",
+      "tipo_entidad": "persona"
+    }
+  ],
+  "PETROMIRALLES, S.L.": [
+    {
+      "nombre": "TORRENS FERRER JOSE MARIA",
+      "cargo": "APODERAD.SOL",
+      "fecha_nombramiento": "2026-11-03",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DELOITTE SL",
+      "cargo": "AUDIT.INDIV.",
+      "fecha_nombramiento": "2023-11-21",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "BLAZQUEZ PLANAS I ASSOCIATS SL",
+      "cargo": "AUDIT.CUENT.",
+      "fecha_nombramiento": "2023-10-20",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "TORRENS RIU JOSEP",
+      "cargo": "ADM.SOLIDAR.",
+      "fecha_nombramiento": "2022-06-01",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "DELOITTE SL",
+      "cargo": "AUDIT.CUENT.",
+      "fecha_nombramiento": "2019-03-29",
+      "tipo_entidad": "empresa"
+    }
+  ],
   "MARCO TALLER CERRAJERIA, S.L.": [
     {
       "nombre": "GUARC PRADES SILVIA",
@@ -18144,74 +19186,6 @@
       "nombre": "ALVAREZ VEIRA EDUARDO",
       "cargo": "Apo.Manc.",
       "fecha_nombramiento": "2009-06-03",
-      "tipo_entidad": "persona"
-    }
-  ],
-  "LAVOLA , 1981 S.A.U.": [
-    {
-      "nombre": "FRANCH ZABALA TEODORO",
-      "cargo": "PRESIDENTE",
-      "fecha_nombramiento": "2026-10-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FRANCH ZABALA TEODORO",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2026-10-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DEGES ARIMANY GEMMA",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2026-01-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DEGES ARIMANY GEMMA",
-      "cargo": "SECRETARIO",
-      "fecha_nombramiento": "2026-01-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GRANT THORNTON SLP",
-      "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2026-01-22",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "ENDA THOMAS COLFER",
-      "cargo": "APOD.SOL/MAN",
-      "fecha_nombramiento": "2024-07-03",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "POUS SOLER NURIA",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2024-06-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARCIA ZABALA PAULA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2024-02-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ANDRES QUIROGA MARIA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2022-08-12",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FULGUEIRAS ORTIZ YOLANDA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2019-10-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "XICOTA PERICAS DOMENEC",
-      "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2018-01-12",
       "tipo_entidad": "persona"
     }
   ],
@@ -20046,488 +21020,6 @@
       "nombre": "PUIGDELLIVOL PRAT JOSEP",
       "cargo": "AUDIT.CUENT.",
       "fecha_nombramiento": "2011-05-19",
-      "tipo_entidad": "persona"
-    }
-  ],
-  "SOCIEDAD DE TASACIÓN, S.L.": [
-    {
-      "nombre": "GRANT THORNTON SL",
-      "cargo": "Auditor",
-      "fecha_nombramiento": "2026-09-22",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "GARCIA ALVAREZ ALEJANDRA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-07-16",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MORER DE LLORENS IGNACIO",
-      "cargo": "Presidente",
-      "fecha_nombramiento": "2026-05-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MORER DE LLORENS IGNACIO",
-      "cargo": "Consejero",
-      "fecha_nombramiento": "2026-05-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGO GONZALEZ WURTH MARCELO",
-      "cargo": "Consejero",
-      "fecha_nombramiento": "2026-05-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGO GONZALEZ WURTH MARCELO",
-      "cargo": "Vicesecret.",
-      "fecha_nombramiento": "2026-05-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DIAZ RODRIGUEZ GUSTAVO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-05-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BEATRIZ IBERNON SANCHEZ",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-05-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARCIA GOMEZ ENRIQUE",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2026-03-09",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GONZALEZ MELLADO SONIA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2026-01-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ESTEVAS-GUILMAIN ESCUDERO IGNACIO",
-      "cargo": "Vicepresid.",
-      "fecha_nombramiento": "2025-11-18",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ESTEVAS-GUILMAIN ESCUDERO IGNACIO",
-      "cargo": "Consejero",
-      "fecha_nombramiento": "2025-11-18",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RUBIO TEJEDOR MARIA JULIA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2025-10-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "NAVARRO LLORENTE ABEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2025-08-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MAGRO CARO MARIA-TERESA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2025-03-28",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ALONSO MARTINEZ MARIA ELENA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2025-03-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARRIDO PUIG ROM",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2025-03-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MIRO ESTRADA LAURA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2025-02-17",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GONZALEZ MORO DAVID",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2025-02-17",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MARTINEZ GUTIERREZ SERGIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ROMERA MIRAMON SUSANA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "IBAÑEZ VADILLO MARIA CRUZ",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "HERRANZ PEREZ CRISTINA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PEREZ-RIBAS GUERERO MARC",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DE JORGE VEGAS ALBERTO-FEDERICO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CULLELL PAGESPETIT SANDRA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CAMARASA ARGERICH ENRIC",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGUEZ JIMENEZ JUAN",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GALLEGO GOMEZ IRACHE",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "JIMENEZ RUBIO CESAR",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "LAZARO CABALLERO ENRIQUE",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "LOPEZ PONCE MARIA LUISA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CERBAN CRUZADO MANUEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MOLINERO RODRIGUEZ JESUS ANTONIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DELAMO JACINTO DEL CASTILLO JAVIER",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-11-08",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CASTILLO SANCHEZ JUAN CARLOS",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2024-06-19",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RIGOLA DIAZ ALBERT",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2023-11-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GRANT THORNTON SLP",
-      "cargo": "Auditor",
-      "fecha_nombramiento": "2023-11-23",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "CABAÑAS CASTELLANOS JACOBO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2023-02-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FLORES DUQUE MARIA-PAZ",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2023-02-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANCHEZ NAVARRO MARIA-JESUS",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2022-09-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MARTIN DELGADO MIGUEL-ANGEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2022-09-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANCHEZ HUMANES ALBERTO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2022-06-28",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SILVA SANCHEZ JUAN ANTONIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2022-04-01",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FERNANDEZ HURTADO ELENA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2021-12-07",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "LOIS DIAZ JOSE LUIS",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2021-06-18",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MARTINEZ CISNEROS JORGE-JUAN",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2021-04-12",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "COLLADO GOMEZ MARIA DOLORES",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2021-04-12",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CASTELLANO DELGADO JOSE MANUEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2020-11-25",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RUEDA VILALTA ALBERT",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-12-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TALLARDA BAÑOS FRANCISCO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-12-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SERRAHIMA BARTOLOME MARIA ELENA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-12-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "NIETO BRAVO MARIA DE LAS MERCEDES",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-10-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "OCHOA DE OLZA SOLER MARIA BELEN",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-10-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CAAMAÑO DOMINGUEZ VANESSA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-10-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GONZALEZ GAGGERO PRIETO CARREÑO MARIA LORETO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-10-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ANTILLACH ORTIZ IRENE",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-10-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TORRES COLL ANA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-10-24",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MONTENEGRO RUBIO AZABARA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2019-07-10",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RUBIO TEJEDOR MARIA JULIA",
-      "cargo": "SecreNoConsj",
-      "fecha_nombramiento": "2019-04-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CASTILLO BLASCO PAULA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2018-02-13",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CALLE ALMIRA RAUL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2017-11-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGO GONZALEZ WURTH MARCELO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2017-09-06",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SAVE SOLANO ANTONIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2017-05-30",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PANADERO ORTEGA FRANCISCO JACOBO",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2017-05-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FORNIELES GARCIA PAULA",
-      "cargo": "Apo.Sol.",
-      "fecha_nombramiento": "2017-05-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BERMEJO CASTAÑO SILVIA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2016-12-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "KPMG AUDITORES SL",
-      "cargo": "Auditor",
-      "fecha_nombramiento": "2016-11-23",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "GOMEZ BARGUEÑO MARIA NIEVES",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2016-07-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SERANO HERNANDEZ JUAN-PEDRO",
-      "cargo": "Vicesecret.",
-      "fecha_nombramiento": "2016-04-15",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BERNABE CARRION RAFAEL",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2015-06-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SERANO HERNANDEZ JUAN-PEDRO",
-      "cargo": "Consejero",
-      "fecha_nombramiento": "2014-04-29",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ROSICH VARGAS LUIS ANTONIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2013-10-18",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FERNANDEZ CALVO GUSTAVO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2013-10-18",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MACIA TOMAS ALICIA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2013-05-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "TEIXIDOR DE LA CONCHA ELOISA",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2009-11-30",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DOMENECH BERENGUER CARLOS FRANCISCO",
-      "cargo": "Consejero",
-      "fecha_nombramiento": "2009-05-18",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "AMOR LOPEZ MORA LEONARDO",
-      "cargo": "SecSu.ConAdm",
-      "fecha_nombramiento": "2009-05-18",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "RODRIGUEZ FREIRE MARIA ELENA",
-      "cargo": "Apo.Man.Soli",
-      "fecha_nombramiento": "2009-04-02",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANTIAGO GOMEZ NARCISO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2009-03-10",
       "tipo_entidad": "persona"
     }
   ],
@@ -24969,6 +25461,14 @@
       "tipo_entidad": "persona"
     }
   ],
+  "MUSICSALES BARCELONA 2018 SL": [
+    {
+      "nombre": "GUROK BARO SHA",
+      "cargo": "ADM.UNICO",
+      "fecha_nombramiento": "2026-08-13",
+      "tipo_entidad": "persona"
+    }
+  ],
   "PA IGUALADA, S.A.": [
     {
       "nombre": "AVANZA SERVICIOS PROFESIONALES DE AUDITORIA SLP",
@@ -26297,116 +26797,6 @@
       "cargo": "Aud.Supl.",
       "fecha_nombramiento": "2010-09-01",
       "tipo_entidad": "persona"
-    }
-  ],
-  "INDUSTRIAL DE ELEVACIÓN, S.A.": [
-    {
-      "nombre": "DELTA AUDITORES SOCIEDAD LIMITADA",
-      "cargo": "Auditor",
-      "fecha_nombramiento": "2026-07-23",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "AYERBE MIGUEL MARIA LUISA",
-      "cargo": "Consejero",
-      "fecha_nombramiento": "2026-05-07",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PALOMARES MARCEN FERNANDO",
-      "cargo": "Consejero",
-      "fecha_nombramiento": "2025-06-02",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PALOMARES AYERBE AMAYA",
-      "cargo": "Presidente",
-      "fecha_nombramiento": "2024-02-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PALOMARES AYERBE AMAYA",
-      "cargo": "Consejero",
-      "fecha_nombramiento": "2024-02-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PALOMARES AYERBE ARANZAZU",
-      "cargo": "Consejero",
-      "fecha_nombramiento": "2024-02-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PALOMARES AYERBE ARTURO",
-      "cargo": "Consejero",
-      "fecha_nombramiento": "2024-02-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PALOMARES AYERBE DAVID",
-      "cargo": "Consejero",
-      "fecha_nombramiento": "2024-02-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PALOMARES AYERBE ESTEFANIA",
-      "cargo": "Consejero",
-      "fecha_nombramiento": "2024-02-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PALOMARES AYERBE ESTEFANIA",
-      "cargo": "Secretario",
-      "fecha_nombramiento": "2024-02-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PALOMARES AYERBE ESTEFANIA",
-      "cargo": "Cons.Del.Sol",
-      "fecha_nombramiento": "2024-02-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PALOMARES AYERBE AMAYA",
-      "cargo": "Cons.Del.Sol",
-      "fecha_nombramiento": "2024-02-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PALOMARES AYERBE ARANZAZU",
-      "cargo": "Cons.Del.Sol",
-      "fecha_nombramiento": "2024-02-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PALOMARES AYERBE ARTURO",
-      "cargo": "Cons.Del.Sol",
-      "fecha_nombramiento": "2024-02-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PALOMARES AYERBE DAVID",
-      "cargo": "Cons.Del.Sol",
-      "fecha_nombramiento": "2024-02-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ROZA GONZALEZ JOSE EMILIO",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2016-06-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "DIAZ FERNANDEZ SANTOS",
-      "cargo": "Apoderado",
-      "fecha_nombramiento": "2016-06-22",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CUARTERO Y ASOCIADOS AUDITORES SL",
-      "cargo": "Auditor",
-      "fecha_nombramiento": "2014-08-12",
-      "tipo_entidad": "empresa"
     }
   ],
   "VITALY HEALTH SERVICES, S.L.": [
@@ -36457,164 +36847,6 @@
       "tipo_entidad": "persona"
     }
   ],
-  "TÜV SÜD IBERIA SA UNIPERSONAL": [
-    {
-      "nombre": "PRICEWATERHOUSECOOPERS AUDITORES SL",
-      "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2025-12-19",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "GIAMPAOLO ALOISI",
-      "cargo": "APOD.SOL/MAN",
-      "fecha_nombramiento": "2024-05-17",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GIAMPAOLO ALOISI",
-      "cargo": "PRESIDENTE",
-      "fecha_nombramiento": "2023-06-01",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GIAMPAOLO ALOISI",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2023-06-01",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CASTRO GARCIA MARIA DE LAS NIEVES",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2023-03-23",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ARNAU RODRIGUEZ JOSE MARIA",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2023-03-14",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARCIA ESCUDERO RAMOS MIGUEL",
-      "cargo": "APOD.SOL/MAN",
-      "fecha_nombramiento": "2021-03-02",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ARNAU RODRIGUEZ JOSE MARIA",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2021-03-02",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "KPMG AUDITORES SL",
-      "cargo": "AUDIT.INDIV.",
-      "fecha_nombramiento": "2021-01-29",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "SANGUINO GOMEZ RAUL",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2020-10-01",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "SANGUINO GOMEZ RAUL",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2020-10-01",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "KPMG AUDITORES SL",
-      "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2020-06-15",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "GEORG ABEGG",
-      "cargo": "SECR.NO CONS",
-      "fecha_nombramiento": "2019-11-05",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GOMEZ CABELLOS MARIA ISABEL",
-      "cargo": "APOD.SOL/MAN",
-      "fecha_nombramiento": "2017-02-15",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MICHAEL VALENTE",
-      "cargo": "PRESIDENTE",
-      "fecha_nombramiento": "2015-03-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MICHAEL VALENTE",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2015-03-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BERNHARD KERSCHER",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2015-03-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "JURGEN HERBERT IMMER",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2015-03-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "OLIVELLA GIRALT FRANCISCO",
-      "cargo": "SECR.NO CONS",
-      "fecha_nombramiento": "2015-03-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PEREZ SERRANO GARCIA DE VINUESA LUIS MARIA",
-      "cargo": "APOD.SOL/MAN",
-      "fecha_nombramiento": "2015-03-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GOMEZ CABELLOS MARIA ISABEL",
-      "cargo": "APOD.MANCOMU",
-      "fecha_nombramiento": "2015-03-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VANESA EDITH MORATO",
-      "cargo": "APOD.MANCOMU",
-      "fecha_nombramiento": "2015-03-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MICHAEL VALENTE",
-      "cargo": "CONS. DELEG.",
-      "fecha_nombramiento": "2014-03-18",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BERNHARD KERSCHER",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2013-04-26",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "LABER RAINER ANTON",
-      "cargo": "Adm. Unico",
-      "fecha_nombramiento": "2012-10-31",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "FLORIAN HILT",
-      "cargo": "APODERADO",
-      "fecha_nombramiento": "2012-05-25",
-      "tipo_entidad": "persona"
-    }
-  ],
   "SULO IBERICA, S.A": [
     {
       "nombre": "KOSKAS THIERRY",
@@ -37428,62 +37660,6 @@
       "nombre": "GARCIA PALLES YOLANDA",
       "cargo": "APODERAD.SOL",
       "fecha_nombramiento": "2025-03-20",
-      "tipo_entidad": "persona"
-    }
-  ],
-  "CSC SERVEIS INSTRUMENTALS, S. A.": [
-    {
-      "nombre": "RSM SPAIN AUDITORES SLP",
-      "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2025-11-18",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "RODRIGUEZ NIETO ANTONIO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2025-11-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MARIA I SANCHEZ FRANCESC JOSE",
-      "cargo": "DTOR.GENERAL",
-      "fecha_nombramiento": "2025-05-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GUAITA ESTERUELAS SANDRA",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2025-01-20",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MAYORAL ANTIGAS JOSEP",
-      "cargo": "PRESIDENTE",
-      "fecha_nombramiento": "2024-03-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "MAYORAL ANTIGAS JOSEP",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2024-03-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BACHS FERRER JORDI",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2024-03-27",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "CUNILLERA GRAÑO RAMON",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2019-08-07",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "GARCIA NAVARRO JOSE AUGUSTO",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2017-06-28",
       "tipo_entidad": "persona"
     }
   ],
@@ -38481,50 +38657,6 @@
       "tipo_entidad": "empresa"
     }
   ],
-  "COMERCIAL PERALBA SA": [
-    {
-      "nombre": "PERALBA HOLD S.L",
-      "cargo": "SOCIO UNICO",
-      "fecha_nombramiento": "2025-09-11",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "PERALBA HOLD SL",
-      "cargo": "ADM.UNICO",
-      "fecha_nombramiento": "2025-08-21",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "PERALBA SOLA JOSEP ANTONI",
-      "cargo": "REPR.143 RRM",
-      "fecha_nombramiento": "2025-08-21",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "PLETA AUDITORES SLP",
-      "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2024-01-26",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "AUDITORIA I CONTROL AUDITORS SLP",
-      "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2023-04-28",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "PERALBA MIGUELA XAVIER",
-      "cargo": "APODERAD.SOL",
-      "fecha_nombramiento": "2021-03-31",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "AUDITORIA I CONTROL AUDITORS SL",
-      "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2015-05-22",
-      "tipo_entidad": "empresa"
-    }
-  ],
   "ECOCOMPUTER, S.L.": [
     {
       "nombre": "DIEZ RODRIGUEZ CARMEN MARIA",
@@ -39418,6 +39550,62 @@
       "nombre": "TORREJON MENDEZ ALBERTO",
       "cargo": "ADM.UNICO",
       "fecha_nombramiento": "2018-11-16",
+      "tipo_entidad": "persona"
+    }
+  ],
+  "PRODUCCIONES MIC, S.L": [
+    {
+      "nombre": "EUDITA CENSORS JURIES SOCIEDAD LIMITADA PROFESIONA",
+      "cargo": "Auditor",
+      "fecha_nombramiento": "2025-04-24",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "ALTO DEL TORNO SL",
+      "cargo": "Socio único",
+      "fecha_nombramiento": "2024-11-21",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "SANTOS VICENTE FERNANDO",
+      "cargo": "Adm. Solid.",
+      "fecha_nombramiento": "2024-11-21",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "ALTO DEL TORNO SL",
+      "cargo": "Adm. Solid.",
+      "fecha_nombramiento": "2024-11-21",
+      "tipo_entidad": "empresa"
+    },
+    {
+      "nombre": "GARCIA-NIETO BONDIA MIGUEL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2024-11-21",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "MARTINEZ FERNANDEZ ANA-ISABEL",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2024-11-21",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "SANTOS VICENTE FERNANDO",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2020-10-06",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GARCIA PABLO ESTER",
+      "cargo": "Apoderado",
+      "fecha_nombramiento": "2019-07-24",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "PEREZ DE LA CALZADA JOSE PABLO",
+      "cargo": "Apo.Sol.",
+      "fecha_nombramiento": "2009-03-09",
       "tipo_entidad": "persona"
     }
   ],
@@ -45021,74 +45209,6 @@
       "tipo_entidad": "persona"
     }
   ],
-  "BEGUDES IGUALADA, SA": [
-    {
-      "nombre": "BEDISMER SL",
-      "cargo": "PRESIDENTE",
-      "fecha_nombramiento": "2023-12-04",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "BEDISMER SL",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2023-12-04",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "BASSA ECHAURREN ROGER",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2023-12-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VILARRUBIAS GINE CARLOS",
-      "cargo": "CONSEJERO",
-      "fecha_nombramiento": "2023-12-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BUSQUET ESTUDI JURIDIC SL",
-      "cargo": "AUDIT.CUENT.",
-      "fecha_nombramiento": "2023-12-04",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "BEDISMER SL",
-      "cargo": "CONS.DEL.SOL",
-      "fecha_nombramiento": "2023-12-04",
-      "tipo_entidad": "empresa"
-    },
-    {
-      "nombre": "ISANTA LASIERRA GERARD",
-      "cargo": "REPR.143 RRM",
-      "fecha_nombramiento": "2023-12-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "BASSA ECHAURREN ROGER",
-      "cargo": "VICEPRESIDEN",
-      "fecha_nombramiento": "2023-12-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "VILARRUBIAS GINE CARLOS",
-      "cargo": "SECRETARIO",
-      "fecha_nombramiento": "2023-12-04",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ISANTA BARCONS JOSE",
-      "cargo": "APODERADO",
-      "fecha_nombramiento": "2012-02-02",
-      "tipo_entidad": "persona"
-    },
-    {
-      "nombre": "ISANTA LASIERRA GERARD",
-      "cargo": "APODERADO",
-      "fecha_nombramiento": "2010-02-08",
-      "tipo_entidad": "persona"
-    }
-  ],
   "PUBLICACIONS ANOIA": [
     {
       "nombre": "PRAT JORBA MARIA PIA",
@@ -49651,6 +49771,20 @@
       "tipo_entidad": "persona"
     }
   ],
+  "MALIV ELECTRIC": [
+    {
+      "nombre": "GARRIDO VALL SERAFIN",
+      "cargo": "ADM.SOLIDAR.",
+      "fecha_nombramiento": "2019-12-05",
+      "tipo_entidad": "persona"
+    },
+    {
+      "nombre": "GAVIN MARIN ROBERTO",
+      "cargo": "ADM.SOLIDAR.",
+      "fecha_nombramiento": "2019-12-05",
+      "tipo_entidad": "persona"
+    }
+  ],
   "YOU TEACH, SL": [
     {
       "nombre": "ENFEDAQUE PEDROS ANDREU",
@@ -49742,6 +49876,14 @@
       "nombre": "ENFEDAQUE PEDROS ANDREU",
       "cargo": "ADM.UNICO",
       "fecha_nombramiento": "2019-10-16",
+      "tipo_entidad": "persona"
+    }
+  ],
+  "SCRUB DESIGNS, SL": [
+    {
+      "nombre": "ADRIA OLIVERAS DAVID",
+      "cargo": "ADM.UNICO",
+      "fecha_nombramiento": "2019-10-11",
       "tipo_entidad": "persona"
     }
   ],

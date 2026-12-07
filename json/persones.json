@@ -3445,6 +3445,19 @@
     ]
   },
   {
+    "nom": "PERAITA AGUILAR LUIS ALFONSO",
+    "total_adjudicat": 12523143.07,
+    "relacions": [
+      {
+        "empresa": "FCC MEDIO AMBIENTE",
+        "import_empresa": 12523143.07,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
     "nom": "PULIDO DIAZ JOSE LUIS",
     "total_adjudicat": 12523143.07,
     "relacions": [
@@ -8454,11 +8467,11 @@
   },
   {
     "nom": "CALSINA GASSO MIGUEL",
-    "total_adjudicat": 1740474.92,
+    "total_adjudicat": 1778325.75,
     "relacions": [
       {
         "empresa": "VERSATIL GREEN, SL",
-        "import_empresa": 1655148.85,
+        "import_empresa": 1692999.68,
         "carrecs": [
           "ADM.UNICO"
         ]
@@ -8482,6 +8495,32 @@
         "import_empresa": 14180.0,
         "carrecs": [
           "ADM.UNICO"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "TORRES MESAS MARGARITA",
+    "total_adjudicat": 1730732.88,
+    "relacions": [
+      {
+        "empresa": "INICIATIVES EVENTS, SL",
+        "import_empresa": 1730732.88,
+        "carrecs": [
+          "APODERAD.SOL"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "GARCIA PALLES YOLANDA",
+    "total_adjudicat": 1730732.88,
+    "relacions": [
+      {
+        "empresa": "INICIATIVES EVENTS, SL",
+        "import_empresa": 1730732.88,
+        "carrecs": [
+          "APODERAD.SOL"
         ]
       }
     ]
@@ -8643,38 +8682,12 @@
     ]
   },
   {
-    "nom": "TORRES MESAS MARGARITA",
-    "total_adjudicat": 1687732.88,
-    "relacions": [
-      {
-        "empresa": "INICIATIVES EVENTS, SL",
-        "import_empresa": 1687732.88,
-        "carrecs": [
-          "APODERAD.SOL"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "GARCIA PALLES YOLANDA",
-    "total_adjudicat": 1687732.88,
-    "relacions": [
-      {
-        "empresa": "INICIATIVES EVENTS, SL",
-        "import_empresa": 1687732.88,
-        "carrecs": [
-          "APODERAD.SOL"
-        ]
-      }
-    ]
-  },
-  {
     "nom": "GASSO SOUBEYRE ROSA",
-    "total_adjudicat": 1655148.85,
+    "total_adjudicat": 1692999.68,
     "relacions": [
       {
         "empresa": "VERSATIL GREEN, SL",
-        "import_empresa": 1655148.85,
+        "import_empresa": 1692999.68,
         "carrecs": [
           "APODERADO"
         ]
@@ -8811,11 +8824,11 @@
   },
   {
     "nom": "GUERRERO CORDERO JOSE MARIA",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -8824,11 +8837,11 @@
   },
   {
     "nom": "WANG XUEFENG",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Adm. Mancom.",
           "Apo.Sol."
@@ -8838,11 +8851,11 @@
   },
   {
     "nom": "SUN YIZHEN",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -8851,11 +8864,11 @@
   },
   {
     "nom": "PEREZ GAMIZ MARIA ANGELES",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -8864,11 +8877,11 @@
   },
   {
     "nom": "LARA MARCILLA ROSA",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -8877,11 +8890,11 @@
   },
   {
     "nom": "MENDEZ ESQUER MARIA ANGELES",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -8890,11 +8903,11 @@
   },
   {
     "nom": "ESCOBOSA GARCIA VERONICA",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -8903,11 +8916,11 @@
   },
   {
     "nom": "ZHANG MINGJIN",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -8916,11 +8929,11 @@
   },
   {
     "nom": "GARCIA NATES MIGUEL ANGEL",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -8929,11 +8942,11 @@
   },
   {
     "nom": "MURCIA RIESCO JULIAN",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -8942,11 +8955,11 @@
   },
   {
     "nom": "CORREDOR JORDAN SANDRA",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -8955,11 +8968,11 @@
   },
   {
     "nom": "DEVESA CUEVAS ISRAEL",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -8968,11 +8981,11 @@
   },
   {
     "nom": "GAYO MARTINEZ CARLOS",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -8981,11 +8994,11 @@
   },
   {
     "nom": "FRIAS CHICHARRO SARA",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Manc."
         ]
@@ -8994,11 +9007,11 @@
   },
   {
     "nom": "LANA HERNANDEZ FERNANDO",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Manc."
         ]
@@ -9007,11 +9020,11 @@
   },
   {
     "nom": "SANCHEZ DUEÑAS RUBEN MANUEL",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Manc."
         ]
@@ -9020,11 +9033,11 @@
   },
   {
     "nom": "CANTERO GARCIA JUAN CARLOS",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Manc."
         ]
@@ -9033,11 +9046,11 @@
   },
   {
     "nom": "PENA GARCIA ISAAC",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Manc."
         ]
@@ -9046,11 +9059,11 @@
   },
   {
     "nom": "GOMEZ GARCIA MARTA",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Manc."
         ]
@@ -9059,11 +9072,11 @@
   },
   {
     "nom": "MEDIAVILLA MARTIN MARIA ANGELES",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Manc."
         ]
@@ -9072,11 +9085,11 @@
   },
   {
     "nom": "WANG YONGLIN",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Manc."
         ]
@@ -9085,11 +9098,11 @@
   },
   {
     "nom": "LI JIANAN",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Manc."
         ]
@@ -9098,11 +9111,11 @@
   },
   {
     "nom": "LAMAS DIAZ JAVIER",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Manc."
         ]
@@ -9111,11 +9124,11 @@
   },
   {
     "nom": "GOMEZ BLANCO ROBERTO",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Manc.",
           "Adm. Mancom."
@@ -9125,11 +9138,11 @@
   },
   {
     "nom": "SOENGAS GARCIA ADOLFO",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Manc."
         ]
@@ -9138,11 +9151,11 @@
   },
   {
     "nom": "COBO ESPEJO JESUS",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -9151,11 +9164,11 @@
   },
   {
     "nom": "RAMOS GARCIA LUIS",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -9164,11 +9177,11 @@
   },
   {
     "nom": "ARENAS BRUALLA JOSE LUIS",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -9177,11 +9190,11 @@
   },
   {
     "nom": "DE MENA PEREZ JOSE MARIA",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -9190,11 +9203,11 @@
   },
   {
     "nom": "MARTINEZ VICO MIGUEL ANGEL",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -9203,11 +9216,11 @@
   },
   {
     "nom": "SOLE PEREZ MARC",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -9216,11 +9229,11 @@
   },
   {
     "nom": "LAMELA GOMEZ NATIVIDAD",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -9229,11 +9242,11 @@
   },
   {
     "nom": "ZARAGOZA GONZALEZ SILVIA",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -9242,11 +9255,11 @@
   },
   {
     "nom": "BALMASEDA RUIZ VALDEPEÑAS MONTSERRAT",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -9255,11 +9268,11 @@
   },
   {
     "nom": "PLAZA BARANDA JORGE",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -9268,11 +9281,11 @@
   },
   {
     "nom": "JIMENEZ NUÑEZ JAVIER",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -9281,11 +9294,11 @@
   },
   {
     "nom": "PIÑERO MARTIN INMACULADA",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -9294,11 +9307,11 @@
   },
   {
     "nom": "CARRERA CARRERO JOSE ANTONIO",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -9307,11 +9320,11 @@
   },
   {
     "nom": "TORRALBA VILLARROEL OLGA",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -9320,11 +9333,11 @@
   },
   {
     "nom": "ANDREU SABATER LUCIANO",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -9333,11 +9346,11 @@
   },
   {
     "nom": "MONCADA CALLEJA JOSE LUIS",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -9346,11 +9359,11 @@
   },
   {
     "nom": "IBAÑEZ CELADA ANTONIO",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -9359,11 +9372,11 @@
   },
   {
     "nom": "BOU RODRIGUEZ CRISTINA",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -9372,11 +9385,11 @@
   },
   {
     "nom": "DE LA LLAVE JAIME JOAQUIN BORJA",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -9385,11 +9398,11 @@
   },
   {
     "nom": "SANTACRUZ NAVARRO JOSE ANTONIO",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apo.Sol."
         ]
@@ -9398,11 +9411,11 @@
   },
   {
     "nom": "GARCIA NIEVES JOSE MARIA",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -9411,11 +9424,11 @@
   },
   {
     "nom": "CARDABA CALLEJO JAVIER",
-    "total_adjudicat": 1175873.62,
+    "total_adjudicat": 1193712.62,
     "relacions": [
       {
         "empresa": "AERONAVAL DE CONSTRUCCIONES E INSTALACIONES, SA",
-        "import_empresa": 1175873.62,
+        "import_empresa": 1193712.62,
         "carrecs": [
           "Apoderado"
         ]
@@ -19625,6 +19638,72 @@
     ]
   },
   {
+    "nom": "CHUECO SANTOS MARIA LUISA",
+    "total_adjudicat": 543221.25,
+    "relacions": [
+      {
+        "empresa": "XIMÉNEZ CATALUNYA S.L.",
+        "import_empresa": 543221.25,
+        "carrecs": [
+          "APODERAD.SOL"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "DEL REY BARBA ALBERTO",
+    "total_adjudicat": 543221.25,
+    "relacions": [
+      {
+        "empresa": "XIMÉNEZ CATALUNYA S.L.",
+        "import_empresa": 543221.25,
+        "carrecs": [
+          "APODERAD.SOL"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "JIMENEZ JIMENEZ MIGUEL MARIANO",
+    "total_adjudicat": 543221.25,
+    "relacions": [
+      {
+        "empresa": "XIMÉNEZ CATALUNYA S.L.",
+        "import_empresa": 543221.25,
+        "carrecs": [
+          "REPR.143 RRM",
+          "APODERADO"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "JIMENEZ ROSALES FRANCISCO LEANDRO",
+    "total_adjudicat": 543221.25,
+    "relacions": [
+      {
+        "empresa": "XIMÉNEZ CATALUNYA S.L.",
+        "import_empresa": 543221.25,
+        "carrecs": [
+          "APODERAD.SOL"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "JIMENEZ ROSALES FRANCISCO JOSE",
+    "total_adjudicat": 543221.25,
+    "relacions": [
+      {
+        "empresa": "XIMÉNEZ CATALUNYA S.L.",
+        "import_empresa": 543221.25,
+        "carrecs": [
+          "APODERADO"
+        ]
+      }
+    ]
+  },
+  {
     "nom": "ARRANZ TORRES ANGELA",
     "total_adjudicat": 533214.86,
     "relacions": [
@@ -20631,72 +20710,6 @@
     ]
   },
   {
-    "nom": "CHUECO SANTOS MARIA LUISA",
-    "total_adjudicat": 374070.78,
-    "relacions": [
-      {
-        "empresa": "XIMÉNEZ CATALUNYA S.L.",
-        "import_empresa": 374070.78,
-        "carrecs": [
-          "APODERAD.SOL"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "DEL REY BARBA ALBERTO",
-    "total_adjudicat": 374070.78,
-    "relacions": [
-      {
-        "empresa": "XIMÉNEZ CATALUNYA S.L.",
-        "import_empresa": 374070.78,
-        "carrecs": [
-          "APODERAD.SOL"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "JIMENEZ JIMENEZ MIGUEL MARIANO",
-    "total_adjudicat": 374070.78,
-    "relacions": [
-      {
-        "empresa": "XIMÉNEZ CATALUNYA S.L.",
-        "import_empresa": 374070.78,
-        "carrecs": [
-          "REPR.143 RRM",
-          "APODERADO"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "JIMENEZ ROSALES FRANCISCO LEANDRO",
-    "total_adjudicat": 374070.78,
-    "relacions": [
-      {
-        "empresa": "XIMÉNEZ CATALUNYA S.L.",
-        "import_empresa": 374070.78,
-        "carrecs": [
-          "APODERAD.SOL"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "JIMENEZ ROSALES FRANCISCO JOSE",
-    "total_adjudicat": 374070.78,
-    "relacions": [
-      {
-        "empresa": "XIMÉNEZ CATALUNYA S.L.",
-        "import_empresa": 374070.78,
-        "carrecs": [
-          "APODERADO"
-        ]
-      }
-    ]
-  },
-  {
     "nom": "CARO FERNANDEZ JOSE ANTONIO",
     "total_adjudicat": 354641.23,
     "relacions": [
@@ -21423,6 +21436,32 @@
     ]
   },
   {
+    "nom": "DONCEL AMADOR MARIA ISABEL",
+    "total_adjudicat": 321181.3,
+    "relacions": [
+      {
+        "empresa": "DONCEL OBRES I SERVEIS DE L'ANOIA, S.L.",
+        "import_empresa": 321181.3,
+        "carrecs": [
+          "APODERAD.SOL"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "DONCEL AMADOR FRANCISCO JAVIER",
+    "total_adjudicat": 321181.3,
+    "relacions": [
+      {
+        "empresa": "DONCEL OBRES I SERVEIS DE L'ANOIA, S.L.",
+        "import_empresa": 321181.3,
+        "carrecs": [
+          "ADM.UNICO"
+        ]
+      }
+    ]
+  },
+  {
     "nom": "BALSELLS SUDOL JORGE MIGUEL",
     "total_adjudicat": 316416.84,
     "relacions": [
@@ -21874,52 +21913,6 @@
     ]
   },
   {
-    "nom": "DONCEL AMADOR MARIA ISABEL",
-    "total_adjudicat": 282981.3,
-    "relacions": [
-      {
-        "empresa": "DONCEL OBRES I SERVEIS DE L'ANOIA, S.L.",
-        "import_empresa": 282981.3,
-        "carrecs": [
-          "APODERAD.SOL"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "DONCEL AMADOR FRANCISCO JAVIER",
-    "total_adjudicat": 282981.3,
-    "relacions": [
-      {
-        "empresa": "DONCEL OBRES I SERVEIS DE L'ANOIA, S.L.",
-        "import_empresa": 282981.3,
-        "carrecs": [
-          "ADM.UNICO"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "ORGA GAMEZ EVA",
-    "total_adjudicat": 276672.2,
-    "relacions": [
-      {
-        "empresa": "PETROMIRALLES, S.L.",
-        "import_empresa": 147936.2,
-        "carrecs": [
-          "APODERAD.SOL"
-        ]
-      },
-      {
-        "empresa": "MIRALLESTRES",
-        "import_empresa": 128736.0,
-        "carrecs": [
-          "APODERAD.SOL"
-        ]
-      }
-    ]
-  },
-  {
     "nom": "TORRENS FERRER JOSE MARIA",
     "total_adjudicat": 276672.2,
     "relacions": [
@@ -21947,8 +21940,7 @@
         "empresa": "PETROMIRALLES, S.L.",
         "import_empresa": 147936.2,
         "carrecs": [
-          "ADM.SOLIDAR.",
-          "APODERAD.SOL"
+          "ADM.SOLIDAR."
         ]
       },
       {
@@ -26255,12 +26247,12 @@
     ]
   },
   {
-    "nom": "ROS ISART MARCOS",
-    "total_adjudicat": 151956.0,
+    "nom": "FERNANDEZ PATIÑO JORDI",
+    "total_adjudicat": 152901.47,
     "relacions": [
       {
-        "empresa": "ESPAI I DIFUSIÓ S.L.",
-        "import_empresa": 151956.0,
+        "empresa": "GRUP SERVEIS 08700 IGUALADA SL",
+        "import_empresa": 152901.47,
         "carrecs": [
           "ADM.UNICO"
         ]
@@ -26268,12 +26260,12 @@
     ]
   },
   {
-    "nom": "FERNANDEZ PATIÑO JORDI",
-    "total_adjudicat": 150021.47,
+    "nom": "ROS ISART MARCOS",
+    "total_adjudicat": 151956.0,
     "relacions": [
       {
-        "empresa": "GRUP SERVEIS 08700 IGUALADA SL",
-        "import_empresa": 150021.47,
+        "empresa": "ESPAI I DIFUSIÓ S.L.",
+        "import_empresa": 151956.0,
         "carrecs": [
           "ADM.UNICO"
         ]
@@ -26623,6 +26615,32 @@
         "carrecs": [
           "APOD.SOL/MAN",
           "CONSEJERO"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "GARRIDO VALL SERAFIN",
+    "total_adjudicat": 139939.0,
+    "relacions": [
+      {
+        "empresa": "MALIV ELECTRIC",
+        "import_empresa": 139939.0,
+        "carrecs": [
+          "ADM.SOLIDAR."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "GAVIN MARIN ROBERTO",
+    "total_adjudicat": 139939.0,
+    "relacions": [
+      {
+        "empresa": "MALIV ELECTRIC",
+        "import_empresa": 139939.0,
+        "carrecs": [
+          "ADM.SOLIDAR."
         ]
       }
     ]
@@ -30900,6 +30918,32 @@
         "carrecs": [
           "Apoderado",
           "Representan"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "SALOM RIBA FERNANDO",
+    "total_adjudicat": 103496.57,
+    "relacions": [
+      {
+        "empresa": "EXCAVACIONS ANOIA SA",
+        "import_empresa": 103496.57,
+        "carrecs": [
+          "ADM.UNICO"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "SALOM AGUILERA PAU",
+    "total_adjudicat": 103496.57,
+    "relacions": [
+      {
+        "empresa": "EXCAVACIONS ANOIA SA",
+        "import_empresa": 103496.57,
+        "carrecs": [
+          "APODERAD.SOL"
         ]
       }
     ]
@@ -36607,6 +36651,19 @@
     ]
   },
   {
+    "nom": "MONLLAO ERREA MANUEL",
+    "total_adjudicat": 79130.0,
+    "relacions": [
+      {
+        "empresa": "Q14 SERVEIS D'ARQUITECTURA SLP",
+        "import_empresa": 79130.0,
+        "carrecs": [
+          "ADM.UNICO"
+        ]
+      }
+    ]
+  },
+  {
     "nom": "SOUSA CHECA JESUS MARIA",
     "total_adjudicat": 77837.76,
     "relacions": [
@@ -36773,19 +36830,6 @@
       {
         "empresa": "LA MARCA DE GRÀFIQUES VILANOVA, S.L.",
         "import_empresa": 72386.35,
-        "carrecs": [
-          "ADM.UNICO"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "MONLLAO ERREA MANUEL",
-    "total_adjudicat": 71930.0,
-    "relacions": [
-      {
-        "empresa": "Q14 SERVEIS D'ARQUITECTURA SLP",
-        "import_empresa": 71930.0,
         "carrecs": [
           "ADM.UNICO"
         ]
@@ -37183,32 +37227,6 @@
         "import_empresa": 9350.0,
         "carrecs": [
           "LIQUIDADOR"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "SALOM RIBA FERNANDO",
-    "total_adjudicat": 63878.81,
-    "relacions": [
-      {
-        "empresa": "EXCAVACIONS ANOIA SA",
-        "import_empresa": 63878.81,
-        "carrecs": [
-          "ADM.UNICO"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "SALOM AGUILERA PAU",
-    "total_adjudicat": 63878.81,
-    "relacions": [
-      {
-        "empresa": "EXCAVACIONS ANOIA SA",
-        "import_empresa": 63878.81,
-        "carrecs": [
-          "APODERAD.SOL"
         ]
       }
     ]
@@ -48919,6 +48937,19 @@
       {
         "empresa": "ANOIA AUTOMOCIÓ, SL",
         "import_empresa": 25554.94,
+        "carrecs": [
+          "REPR.143 RRM"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "MONTFERRI BERNADET VICENTE",
+    "total_adjudicat": 25059.55,
+    "relacions": [
+      {
+        "empresa": "MONTFERRI HERMANOS, SOCIEDAD LIMITADA",
+        "import_empresa": 25059.55,
         "carrecs": [
           "REPR.143 RRM"
         ]
@@ -63182,6 +63213,19 @@
     ]
   },
   {
+    "nom": "RISSO EDOUARD GEORGES PASCAL MARIE",
+    "total_adjudicat": 14362.12,
+    "relacions": [
+      {
+        "empresa": "ACVIL APARCAMIENTOS, SL",
+        "import_empresa": 14362.12,
+        "carrecs": [
+          "Consejero"
+        ]
+      }
+    ]
+  },
+  {
     "nom": "BAUTISTA ALVAREZ EMILIO",
     "total_adjudicat": 14362.12,
     "relacions": [
@@ -63335,19 +63379,6 @@
         "carrecs": [
           "Consejero",
           "Con.Delegado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "BIMSON THOMAS JEAN Y",
-    "total_adjudicat": 14362.12,
-    "relacions": [
-      {
-        "empresa": "ACVIL APARCAMIENTOS, SL",
-        "import_empresa": 14362.12,
-        "carrecs": [
-          "Consejero"
         ]
       }
     ]
@@ -65206,6 +65237,19 @@
         "import_empresa": 12930.55,
         "carrecs": [
           "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "GUROK BARO SHA",
+    "total_adjudicat": 12912.83,
+    "relacions": [
+      {
+        "empresa": "MUSICSALES BARCELONA 2018 SL",
+        "import_empresa": 12912.83,
+        "carrecs": [
+          "ADM.UNICO"
         ]
       }
     ]
@@ -73134,66 +73178,6 @@
     ]
   },
   {
-    "nom": "RAMIREZ VEGA CINTHYA CAROLINA",
-    "total_adjudicat": 5150.5,
-    "relacions": [
-      {
-        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
-        "import_empresa": 3180.0,
-        "carrecs": [
-          "Apoderado"
-        ]
-      },
-      {
-        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
-        "import_empresa": 1970.5,
-        "carrecs": [
-          "APOD.SOL/MAN"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "SHEHADE GAMERO FATIMA JAMIL",
-    "total_adjudicat": 5150.5,
-    "relacions": [
-      {
-        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
-        "import_empresa": 3180.0,
-        "carrecs": [
-          "Apoderado"
-        ]
-      },
-      {
-        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
-        "import_empresa": 1970.5,
-        "carrecs": [
-          "APODERAD.SOL"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "PASCUAL VANDRIESSCHE ADRIANA",
-    "total_adjudicat": 5150.5,
-    "relacions": [
-      {
-        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
-        "import_empresa": 3180.0,
-        "carrecs": [
-          "Apoderado"
-        ]
-      },
-      {
-        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
-        "import_empresa": 1970.5,
-        "carrecs": [
-          "APODERAD.SOL"
-        ]
-      }
-    ]
-  },
-  {
     "nom": "PEREZ ANDRIOLI RAFAEL",
     "total_adjudicat": 5150.5,
     "relacions": [
@@ -73214,14 +73198,13 @@
     ]
   },
   {
-    "nom": "RODON NAVARRO TERESA",
+    "nom": "RAMIREZ VEGA CINTHYA CAROLINA",
     "total_adjudicat": 5150.5,
     "relacions": [
       {
         "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
         "import_empresa": 3180.0,
         "carrecs": [
-          "Adm. Unico",
           "Apoderado"
         ]
       },
@@ -73229,8 +73212,87 @@
         "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
         "import_empresa": 1970.5,
         "carrecs": [
-          "ADM.UNICO",
-          "APODERAD.SOL"
+          "APOD.SOL/MAN"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "RISUEÑO ALTIER JORGE FELIPE",
+    "total_adjudicat": 5150.5,
+    "relacions": [
+      {
+        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
+        "import_empresa": 3180.0,
+        "carrecs": [
+          "Apoderado"
+        ]
+      },
+      {
+        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
+        "import_empresa": 1970.5,
+        "carrecs": [
+          "APOD.MANCOMU"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "LOPEZ LATORRE JORGE",
+    "total_adjudicat": 5150.5,
+    "relacions": [
+      {
+        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
+        "import_empresa": 3180.0,
+        "carrecs": [
+          "Apoderado"
+        ]
+      },
+      {
+        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
+        "import_empresa": 1970.5,
+        "carrecs": [
+          "APOD.SOL/MAN"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "CASTAÑO SUBIRANA BEATRIZ",
+    "total_adjudicat": 5150.5,
+    "relacions": [
+      {
+        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
+        "import_empresa": 3180.0,
+        "carrecs": [
+          "Apoderado"
+        ]
+      },
+      {
+        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
+        "import_empresa": 1970.5,
+        "carrecs": [
+          "APOD.SOL/MAN"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "CASTILLO GILI TANIA",
+    "total_adjudicat": 5150.5,
+    "relacions": [
+      {
+        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
+        "import_empresa": 3180.0,
+        "carrecs": [
+          "Apoderado"
+        ]
+      },
+      {
+        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
+        "import_empresa": 1970.5,
+        "carrecs": [
+          "APOD.SOL/MAN"
         ]
       }
     ]
@@ -73276,7 +73338,7 @@
     ]
   },
   {
-    "nom": "CASTILLO GILI TANIA",
+    "nom": "PASCUAL VANDRIESSCHE ADRIANA",
     "total_adjudicat": 5150.5,
     "relacions": [
       {
@@ -73290,53 +73352,75 @@
         "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
         "import_empresa": 1970.5,
         "carrecs": [
-          "APOD.SOL/MAN"
+          "APODERAD.SOL"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "SHEHADE GAMERO FATIMA JAMIL",
+    "total_adjudicat": 5150.5,
+    "relacions": [
+      {
+        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
+        "import_empresa": 3180.0,
+        "carrecs": [
+          "Apoderado"
+        ]
+      },
+      {
+        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
+        "import_empresa": 1970.5,
+        "carrecs": [
+          "APODERAD.SOL"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "RODON NAVARRO TERESA",
+    "total_adjudicat": 5150.5,
+    "relacions": [
+      {
+        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
+        "import_empresa": 3180.0,
+        "carrecs": [
+          "Adm. Unico",
+          "Apoderado"
+        ]
+      },
+      {
+        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
+        "import_empresa": 1970.5,
+        "carrecs": [
+          "ADM.UNICO",
+          "APODERAD.SOL"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "VERDEJO CASARES LAURA",
+    "total_adjudicat": 5150.5,
+    "relacions": [
+      {
+        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
+        "import_empresa": 3180.0,
+        "carrecs": [
+          "Apoderado"
+        ]
+      },
+      {
+        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
+        "import_empresa": 1970.5,
+        "carrecs": [
+          "APODERAD.SOL"
         ]
       }
     ]
   },
   {
     "nom": "MORENO FERNANDEZ CAROLINA",
-    "total_adjudicat": 5150.5,
-    "relacions": [
-      {
-        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
-        "import_empresa": 3180.0,
-        "carrecs": [
-          "Apoderado"
-        ]
-      },
-      {
-        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
-        "import_empresa": 1970.5,
-        "carrecs": [
-          "APODERAD.SOL"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "ROURA SUÑER JOSEP",
-    "total_adjudicat": 5150.5,
-    "relacions": [
-      {
-        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
-        "import_empresa": 3180.0,
-        "carrecs": [
-          "Apoderado"
-        ]
-      },
-      {
-        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
-        "import_empresa": 1970.5,
-        "carrecs": [
-          "APODERAD.SOL"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "FERNANDEZ BARREDA ESTELA",
     "total_adjudicat": 5150.5,
     "relacions": [
       {
@@ -73376,6 +73460,46 @@
     ]
   },
   {
+    "nom": "FERNANDEZ BARREDA ESTELA",
+    "total_adjudicat": 5150.5,
+    "relacions": [
+      {
+        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
+        "import_empresa": 3180.0,
+        "carrecs": [
+          "Apoderado"
+        ]
+      },
+      {
+        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
+        "import_empresa": 1970.5,
+        "carrecs": [
+          "APODERAD.SOL"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "RUIZ CARRILLO ALMUDENA",
+    "total_adjudicat": 5150.5,
+    "relacions": [
+      {
+        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
+        "import_empresa": 3180.0,
+        "carrecs": [
+          "Apoderado"
+        ]
+      },
+      {
+        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
+        "import_empresa": 1970.5,
+        "carrecs": [
+          "APODERAD.SOL"
+        ]
+      }
+    ]
+  },
+  {
     "nom": "SAGREDO GARCIA RODRIGO",
     "total_adjudicat": 5150.5,
     "relacions": [
@@ -73391,6 +73515,26 @@
         "import_empresa": 1970.5,
         "carrecs": [
           "APODERAD.SOL"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "SOLER DEL RIO LLUIS",
+    "total_adjudicat": 5150.5,
+    "relacions": [
+      {
+        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
+        "import_empresa": 3180.0,
+        "carrecs": [
+          "Apo.Manc."
+        ]
+      },
+      {
+        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
+        "import_empresa": 1970.5,
+        "carrecs": [
+          "APOD.MANCOMU"
         ]
       }
     ]
@@ -73476,147 +73620,7 @@
     ]
   },
   {
-    "nom": "VERDEJO CASARES LAURA",
-    "total_adjudicat": 5150.5,
-    "relacions": [
-      {
-        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
-        "import_empresa": 3180.0,
-        "carrecs": [
-          "Apoderado"
-        ]
-      },
-      {
-        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
-        "import_empresa": 1970.5,
-        "carrecs": [
-          "APODERAD.SOL"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "CASTAÑO SUBIRANA BEATRIZ",
-    "total_adjudicat": 5150.5,
-    "relacions": [
-      {
-        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
-        "import_empresa": 3180.0,
-        "carrecs": [
-          "Apoderado"
-        ]
-      },
-      {
-        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
-        "import_empresa": 1970.5,
-        "carrecs": [
-          "APOD.SOL/MAN"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "RUIZ CARRILLO ALMUDENA",
-    "total_adjudicat": 5150.5,
-    "relacions": [
-      {
-        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
-        "import_empresa": 3180.0,
-        "carrecs": [
-          "Apoderado"
-        ]
-      },
-      {
-        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
-        "import_empresa": 1970.5,
-        "carrecs": [
-          "APODERAD.SOL"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "LOPEZ LATORRE JORGE",
-    "total_adjudicat": 5150.5,
-    "relacions": [
-      {
-        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
-        "import_empresa": 3180.0,
-        "carrecs": [
-          "Apoderado"
-        ]
-      },
-      {
-        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
-        "import_empresa": 1970.5,
-        "carrecs": [
-          "APOD.SOL/MAN"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "RISUEÑO ALTIER JORGE FELIPE",
-    "total_adjudicat": 5150.5,
-    "relacions": [
-      {
-        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
-        "import_empresa": 3180.0,
-        "carrecs": [
-          "Apoderado"
-        ]
-      },
-      {
-        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
-        "import_empresa": 1970.5,
-        "carrecs": [
-          "APOD.MANCOMU"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "PLANAS SACRISTAN ALFONSO",
-    "total_adjudicat": 5150.5,
-    "relacions": [
-      {
-        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
-        "import_empresa": 3180.0,
-        "carrecs": [
-          "Apoderado"
-        ]
-      },
-      {
-        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
-        "import_empresa": 1970.5,
-        "carrecs": [
-          "APOD.MANCOMU"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "SOLER DEL RIO LLUIS",
-    "total_adjudicat": 5150.5,
-    "relacions": [
-      {
-        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
-        "import_empresa": 3180.0,
-        "carrecs": [
-          "Apo.Manc."
-        ]
-      },
-      {
-        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
-        "import_empresa": 1970.5,
-        "carrecs": [
-          "APOD.MANCOMU"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "CARNACEA GUERRERO JOSE LUIS",
+    "nom": "CASAMAYOR TOLEDO ALICIA",
     "total_adjudicat": 5150.5,
     "relacions": [
       {
@@ -73656,7 +73660,7 @@
     ]
   },
   {
-    "nom": "CASAMAYOR TOLEDO ALICIA",
+    "nom": "CARNACEA GUERRERO JOSE LUIS",
     "total_adjudicat": 5150.5,
     "relacions": [
       {
@@ -73664,6 +73668,46 @@
         "import_empresa": 3180.0,
         "carrecs": [
           "Apo.Sol."
+        ]
+      },
+      {
+        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
+        "import_empresa": 1970.5,
+        "carrecs": [
+          "APODERAD.SOL"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "PLANAS SACRISTAN ALFONSO",
+    "total_adjudicat": 5150.5,
+    "relacions": [
+      {
+        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
+        "import_empresa": 3180.0,
+        "carrecs": [
+          "Apoderado"
+        ]
+      },
+      {
+        "empresa": "BUREAU VERITAS INSPECCIÓN Y TESTING SL UNIPERSONAL",
+        "import_empresa": 1970.5,
+        "carrecs": [
+          "APOD.MANCOMU"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "ROURA SUÑER JOSEP",
+    "total_adjudicat": 5150.5,
+    "relacions": [
+      {
+        "empresa": "BUREAU VERITAS IBERIA, S.A. SOCIEDAD UNIPERSONAL",
+        "import_empresa": 3180.0,
+        "carrecs": [
+          "Apoderado"
         ]
       },
       {
@@ -79753,206 +79797,6 @@
     ]
   },
   {
-    "nom": "GARCIA ALVAREZ ALEJANDRA",
-    "total_adjudicat": 2110.5,
-    "relacions": [
-      {
-        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
-        "import_empresa": 2110.5,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "MORER DE LLORENS IGNACIO",
-    "total_adjudicat": 2110.5,
-    "relacions": [
-      {
-        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
-        "import_empresa": 2110.5,
-        "carrecs": [
-          "Presidente",
-          "Consejero"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "RODRIGO GONZALEZ WURTH MARCELO",
-    "total_adjudicat": 2110.5,
-    "relacions": [
-      {
-        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
-        "import_empresa": 2110.5,
-        "carrecs": [
-          "Consejero",
-          "Vicesecret.",
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "DIAZ RODRIGUEZ GUSTAVO",
-    "total_adjudicat": 2110.5,
-    "relacions": [
-      {
-        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
-        "import_empresa": 2110.5,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "BEATRIZ IBERNON SANCHEZ",
-    "total_adjudicat": 2110.5,
-    "relacions": [
-      {
-        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
-        "import_empresa": 2110.5,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "GARCIA GOMEZ ENRIQUE",
-    "total_adjudicat": 2110.5,
-    "relacions": [
-      {
-        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
-        "import_empresa": 2110.5,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "GONZALEZ MELLADO SONIA",
-    "total_adjudicat": 2110.5,
-    "relacions": [
-      {
-        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
-        "import_empresa": 2110.5,
-        "carrecs": [
-          "Apo.Sol."
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "ESTEVAS-GUILMAIN ESCUDERO IGNACIO",
-    "total_adjudicat": 2110.5,
-    "relacions": [
-      {
-        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
-        "import_empresa": 2110.5,
-        "carrecs": [
-          "Vicepresid.",
-          "Consejero"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "RUBIO TEJEDOR MARIA JULIA",
-    "total_adjudicat": 2110.5,
-    "relacions": [
-      {
-        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
-        "import_empresa": 2110.5,
-        "carrecs": [
-          "Apoderado",
-          "SecreNoConsj"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "NAVARRO LLORENTE ABEL",
-    "total_adjudicat": 2110.5,
-    "relacions": [
-      {
-        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
-        "import_empresa": 2110.5,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "MAGRO CARO MARIA-TERESA",
-    "total_adjudicat": 2110.5,
-    "relacions": [
-      {
-        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
-        "import_empresa": 2110.5,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "ALONSO MARTINEZ MARIA ELENA",
-    "total_adjudicat": 2110.5,
-    "relacions": [
-      {
-        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
-        "import_empresa": 2110.5,
-        "carrecs": [
-          "Apo.Sol."
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "GARRIDO PUIG ROM",
-    "total_adjudicat": 2110.5,
-    "relacions": [
-      {
-        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
-        "import_empresa": 2110.5,
-        "carrecs": [
-          "Apo.Sol."
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "MIRO ESTRADA LAURA",
-    "total_adjudicat": 2110.5,
-    "relacions": [
-      {
-        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
-        "import_empresa": 2110.5,
-        "carrecs": [
-          "Apo.Sol."
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "GONZALEZ MORO DAVID",
-    "total_adjudicat": 2110.5,
-    "relacions": [
-      {
-        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
-        "import_empresa": 2110.5,
-        "carrecs": [
-          "Apo.Sol."
-        ]
-      }
-    ]
-  },
-  {
     "nom": "MARTINEZ GUTIERREZ SERGIO",
     "total_adjudicat": 2110.5,
     "relacions": [
@@ -79967,6 +79811,19 @@
   },
   {
     "nom": "ROMERA MIRAMON SUSANA",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "BEATRIZ IBERNON SANCHEZ",
     "total_adjudicat": 2110.5,
     "relacions": [
       {
@@ -80005,7 +79862,7 @@
     ]
   },
   {
-    "nom": "PEREZ-RIBAS GUERERO MARC",
+    "nom": "DIAZ RODRIGUEZ GUSTAVO",
     "total_adjudicat": 2110.5,
     "relacions": [
       {
@@ -80109,7 +79966,7 @@
     ]
   },
   {
-    "nom": "LOPEZ PONCE MARIA LUISA",
+    "nom": "LOPERA PONCE MARIA LUISA",
     "total_adjudicat": 2110.5,
     "relacions": [
       {
@@ -80149,6 +80006,284 @@
   },
   {
     "nom": "DELAMO JACINTO DEL CASTILLO JAVIER",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "FISAC RAMON LIDIA",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "LOPEZ VILLAR JESUS",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "SANZ SERRANO PILAR",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "ESCURIOLA LLORENS PALOMA",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "BURGOS LOPEZ JOSE",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "ALONSO MARTINEZ MARIA ELENA",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "JANE CAMPLLONCH MIREYA",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "GARCIA ALVAREZ ALEJANDRA",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "MORER DE LLORENS IGNACIO",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Presidente",
+          "Consejero"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "RODRIGO GONZALEZ WURTH MARCELO",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Consejero",
+          "Vicesecret.",
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "GARCIA GOMEZ ENRIQUE",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "GONZALEZ MELLADO SONIA",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "ESTEVAS-GUILMAIN ESCUDERO IGNACIO",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Vicepresid.",
+          "Consejero"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "RUBIO TEJEDOR MARIA JULIA",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apoderado",
+          "SecreNoConsj"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "NAVARRO LLORENTE ABEL",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "MAGRO CARO MARIA-TERESA",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "GARRIDO PUIG ROM",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "MIRO ESTRADA LAURA",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "GONZALEZ MORO DAVID",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "PEREZ-RIBAS GUERERO MARC",
+    "total_adjudicat": 2110.5,
+    "relacions": [
+      {
+        "empresa": "SOCIEDAD DE TASACIÓN, S.L.",
+        "import_empresa": 2110.5,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "LOPEZ PONCE MARIA LUISA",
     "total_adjudicat": 2110.5,
     "relacions": [
       {
@@ -81445,6 +81580,19 @@
         "import_empresa": 1865.0,
         "carrecs": [
           "Adm. Unico"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "ADRIA OLIVERAS DAVID",
+    "total_adjudicat": 1804.0,
+    "relacions": [
+      {
+        "empresa": "SCRUB DESIGNS, SL",
+        "import_empresa": 1804.0,
+        "carrecs": [
+          "ADM.UNICO"
         ]
       }
     ]
@@ -92183,6 +92331,72 @@
         "import_empresa": 892.28,
         "carrecs": [
           "ADM.UNICO"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "SANTOS VICENTE FERNANDO",
+    "total_adjudicat": 825.0,
+    "relacions": [
+      {
+        "empresa": "PRODUCCIONES MIC, S.L",
+        "import_empresa": 825.0,
+        "carrecs": [
+          "Adm. Solid.",
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "GARCIA-NIETO BONDIA MIGUEL",
+    "total_adjudicat": 825.0,
+    "relacions": [
+      {
+        "empresa": "PRODUCCIONES MIC, S.L",
+        "import_empresa": 825.0,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "MARTINEZ FERNANDEZ ANA-ISABEL",
+    "total_adjudicat": 825.0,
+    "relacions": [
+      {
+        "empresa": "PRODUCCIONES MIC, S.L",
+        "import_empresa": 825.0,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "GARCIA PABLO ESTER",
+    "total_adjudicat": 825.0,
+    "relacions": [
+      {
+        "empresa": "PRODUCCIONES MIC, S.L",
+        "import_empresa": 825.0,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "PEREZ DE LA CALZADA JOSE PABLO",
+    "total_adjudicat": 825.0,
+    "relacions": [
+      {
+        "empresa": "PRODUCCIONES MIC, S.L",
+        "import_empresa": 825.0,
+        "carrecs": [
+          "Apo.Sol."
         ]
       }
     ]
