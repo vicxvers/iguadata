@@ -816,8 +816,8 @@
   },
   {
     "nom": "VERSATIL GREEN, SL",
-    "num_contratos": 77,
-    "total_importe": 1692999.68,
+    "num_contratos": 78,
+    "total_importe": 1698371.58,
     "contratos": [
       32,
       396,
@@ -895,7 +895,8 @@
       6776,
       6879,
       7835,
-      7844
+      7844,
+      7856
     ],
     "sector": "Agricultura i Alimentació",
     "categoria": "Serveis agrícoles i forestals"
@@ -2453,6 +2454,47 @@
     "categoria": "Impresos i productes relacionats"
   },
   {
+    "nom": "BRAVO RAICH ANNA",
+    "num_contratos": 32,
+    "total_importe": 63104.44,
+    "contratos": [
+      110,
+      115,
+      129,
+      164,
+      205,
+      454,
+      456,
+      884,
+      965,
+      1179,
+      1192,
+      1349,
+      1548,
+      1812,
+      1909,
+      2605,
+      2640,
+      2791,
+      2996,
+      3346,
+      3425,
+      3835,
+      3864,
+      4362,
+      4398,
+      4502,
+      5129,
+      5420,
+      5640,
+      5760,
+      7704,
+      7854
+    ],
+    "sector": "Tecnologia i Telecomunicacions",
+    "categoria": "Serveis postals i telecomunicacions"
+  },
+  {
     "nom": "HAPPYLUDIC PLAYGROUND AND URBAN EQUIPMENT SL",
     "num_contratos": 31,
     "total_importe": 572558.5,
@@ -2491,46 +2533,6 @@
     ],
     "sector": "Béns de Consum i Comerç",
     "categoria": "Mobiliari i equipament"
-  },
-  {
-    "nom": "BRAVO RAICH ANNA",
-    "num_contratos": 31,
-    "total_importe": 62304.44,
-    "contratos": [
-      110,
-      115,
-      129,
-      164,
-      205,
-      454,
-      456,
-      884,
-      965,
-      1179,
-      1192,
-      1349,
-      1548,
-      1812,
-      1909,
-      2605,
-      2640,
-      2791,
-      2996,
-      3346,
-      3425,
-      3835,
-      3864,
-      4362,
-      4398,
-      4502,
-      5129,
-      5420,
-      5640,
-      5760,
-      7704
-    ],
-    "sector": "Tecnologia i Telecomunicacions",
-    "categoria": "Serveis postals i telecomunicacions"
   },
   {
     "nom": "LA MARCA DE GRÀFIQUES VILANOVA, S.L.",
@@ -5707,6 +5709,24 @@
     "categoria": "Maquinària d'oficina i informàtica"
   },
   {
+    "nom": "ROS ROCA, SA",
+    "num_contratos": 9,
+    "total_importe": 702469.94,
+    "contratos": [
+      356,
+      1002,
+      1811,
+      2281,
+      3674,
+      4078,
+      4549,
+      7590,
+      7857
+    ],
+    "sector": "Béns de Consum i Comerç",
+    "categoria": "Mobiliari i equipament"
+  },
+  {
     "nom": "FUNDACIÓ CATALANA DE L'ESPLAI",
     "num_contratos": 9,
     "total_importe": 98383.14,
@@ -6118,23 +6138,6 @@
     ],
     "sector": "Construcció i Infraestructures",
     "categoria": "Obres de construcció"
-  },
-  {
-    "nom": "ROS ROCA, SA",
-    "num_contratos": 8,
-    "total_importe": 276375.94,
-    "contratos": [
-      356,
-      1002,
-      1811,
-      2281,
-      3674,
-      4078,
-      4549,
-      7590
-    ],
-    "sector": "Béns de Consum i Comerç",
-    "categoria": "Mobiliari i equipament"
   },
   {
     "nom": "ANTONIO COMPTE POSADA (COSANTEX)",
@@ -12290,6 +12293,17 @@
     "categoria": "Serveis d'ensenyament i formació"
   },
   {
+    "nom": "MIREIA GUILELLA PALLAROLS",
+    "num_contratos": 2,
+    "total_importe": 2001.45,
+    "contratos": [
+      1429,
+      7855
+    ],
+    "sector": "Cultura, Oci i Esport",
+    "categoria": "Serveis recreatius i culturals"
+  },
+  {
     "nom": "NUMTA CONSTRUCTORA, S.L.",
     "num_contratos": 2,
     "total_importe": 218593.02,
@@ -13322,17 +13336,6 @@
     ],
     "sector": "Construcció i Infraestructures",
     "categoria": "Serveis d'instal·lació"
-  },
-  {
-    "nom": "AVIVA",
-    "num_contratos": 2,
-    "total_importe": 2781.8,
-    "contratos": [
-      917,
-      6560
-    ],
-    "sector": "Serveis Professionals i Corporatius",
-    "categoria": "Serveis financers i d'assegurances"
   },
   {
     "nom": "EL CAFE DE L'ATENEU,SL",
@@ -16382,6 +16385,16 @@
     "categoria": ""
   },
   {
+    "nom": "ZOELLER EQUIPOS URBANOS, SA",
+    "num_contratos": 1,
+    "total_importe": 595000.0,
+    "contratos": [
+      7858
+    ],
+    "sector": "",
+    "categoria": ""
+  },
+  {
     "nom": "QUODLIBET SL",
     "num_contratos": 1,
     "total_importe": 10350.0,
@@ -17102,6 +17115,16 @@
     "categoria": "Serveis recreatius i culturals"
   },
   {
+    "nom": "AVIVA",
+    "num_contratos": 1,
+    "total_importe": 1235.67,
+    "contratos": [
+      917
+    ],
+    "sector": "Serveis Professionals i Corporatius",
+    "categoria": "Serveis financers i d'assegurances"
+  },
+  {
     "nom": "SIDASTUDI",
     "num_contratos": 1,
     "total_importe": 2625.0,
@@ -17610,16 +17633,6 @@
     ],
     "sector": "Béns de Consum i Comerç",
     "categoria": "Roba i calçat"
-  },
-  {
-    "nom": "MIREIA GUILELLA PALLAROLS",
-    "num_contratos": 1,
-    "total_importe": 1175.0,
-    "contratos": [
-      1429
-    ],
-    "sector": "Cultura, Oci i Esport",
-    "categoria": "Serveis recreatius i culturals"
   },
   {
     "nom": "TUBINSE EURO SL",

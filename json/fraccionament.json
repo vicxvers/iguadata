@@ -1,6 +1,6 @@
 {
   "metodologia": "fraccionament_v2",
-  "generat_a": "2026-12-07",
+  "generat_a": "2026-12-14",
   "total_alertes": 992,
   "alertes": [
     {
@@ -13762,9 +13762,9 @@
           "tipo": "5. SERVEIS",
           "procedimiento": "Menor",
           "cpv": "80510000-2",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-14",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         }
@@ -30433,9 +30433,9 @@
           "tipo": "1. OBRES",
           "procedimiento": "Menor",
           "cpv": "45233340-4",
-          "estat_font": "actiu_socrata",
-          "preservat_iguadata": false,
-          "primera_absencia_detectada": "",
+          "estat_font": "preservat_desaparegut_socrata",
+          "preservat_iguadata": true,
+          "primera_absencia_detectada": "2026-12-14",
           "font_preservacio": "",
           "primer_snapshot_iguadata": ""
         },

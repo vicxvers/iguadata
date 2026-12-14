@@ -8467,11 +8467,11 @@
   },
   {
     "nom": "CALSINA GASSO MIGUEL",
-    "total_adjudicat": 1778325.75,
+    "total_adjudicat": 1783697.65,
     "relacions": [
       {
         "empresa": "VERSATIL GREEN, SL",
-        "import_empresa": 1692999.68,
+        "import_empresa": 1698371.58,
         "carrecs": [
           "ADM.UNICO"
         ]
@@ -8683,11 +8683,11 @@
   },
   {
     "nom": "GASSO SOUBEYRE ROSA",
-    "total_adjudicat": 1692999.68,
+    "total_adjudicat": 1698371.58,
     "relacions": [
       {
         "empresa": "VERSATIL GREEN, SL",
-        "import_empresa": 1692999.68,
+        "import_empresa": 1698371.58,
         "carrecs": [
           "APODERADO"
         ]
@@ -16580,6 +16580,176 @@
     ]
   },
   {
+    "nom": "TERBERG ENVIRONMENTAL HOLDING BV",
+    "total_adjudicat": 702469.94,
+    "relacions": [
+      {
+        "empresa": "ROS ROCA, SA",
+        "import_empresa": 702469.94,
+        "carrecs": [
+          "Adm. Mancom."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "PETIT OLIVER PERE",
+    "total_adjudicat": 702469.94,
+    "relacions": [
+      {
+        "empresa": "ROS ROCA, SA",
+        "import_empresa": 702469.94,
+        "carrecs": [
+          "Adm. Mancom.",
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "SOL FARRENY ANNA MARIA",
+    "total_adjudicat": 702469.94,
+    "relacions": [
+      {
+        "empresa": "ROS ROCA, SA",
+        "import_empresa": 702469.94,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "PORTILLO SILVESTRE ROGER",
+    "total_adjudicat": 702469.94,
+    "relacions": [
+      {
+        "empresa": "ROS ROCA, SA",
+        "import_empresa": 702469.94,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "COLLADO HERNANDEZ JESUS DAMIAN",
+    "total_adjudicat": 702469.94,
+    "relacions": [
+      {
+        "empresa": "ROS ROCA, SA",
+        "import_empresa": 702469.94,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "OLMO ARCOS GOTXON",
+    "total_adjudicat": 702469.94,
+    "relacions": [
+      {
+        "empresa": "ROS ROCA, SA",
+        "import_empresa": 702469.94,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "BERGADA VIDAL JOAN",
+    "total_adjudicat": 702469.94,
+    "relacions": [
+      {
+        "empresa": "ROS ROCA, SA",
+        "import_empresa": 702469.94,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "TORRE ALVAREZ ROBERTO",
+    "total_adjudicat": 702469.94,
+    "relacions": [
+      {
+        "empresa": "ROS ROCA, SA",
+        "import_empresa": 702469.94,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "PEDRA QUERALT JOSE",
+    "total_adjudicat": 702469.94,
+    "relacions": [
+      {
+        "empresa": "ROS ROCA, SA",
+        "import_empresa": 702469.94,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "BOLDU PAGES JAUME",
+    "total_adjudicat": 702469.94,
+    "relacions": [
+      {
+        "empresa": "ROS ROCA, SA",
+        "import_empresa": 702469.94,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "CARULLA PRAT RAMON",
+    "total_adjudicat": 702469.94,
+    "relacions": [
+      {
+        "empresa": "ROS ROCA, SA",
+        "import_empresa": 702469.94,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "TERBERG ROSROCA GROUP LIMITED",
+    "total_adjudicat": 702469.94,
+    "relacions": [
+      {
+        "empresa": "ROS ROCA, SA",
+        "import_empresa": 702469.94,
+        "carrecs": [
+          "Adm. Unico"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "MAYENCH FRANCH JOSE",
+    "total_adjudicat": 702469.94,
+    "relacions": [
+      {
+        "empresa": "ROS ROCA, SA",
+        "import_empresa": 702469.94,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
     "nom": "DE LA IGLESIA OLMEDILLA JESUS",
     "total_adjudicat": 661326.0,
     "relacions": [
@@ -19520,6 +19690,139 @@
     ]
   },
   {
+    "nom": "MARCO ORECCHIA",
+    "total_adjudicat": 595000.0,
+    "relacions": [
+      {
+        "empresa": "ZOELLER EQUIPOS URBANOS, SA",
+        "import_empresa": 595000.0,
+        "carrecs": [
+          "PRESIDENTE",
+          "CONSEJERO"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "DON TIM COLLET",
+    "total_adjudicat": 595000.0,
+    "relacions": [
+      {
+        "empresa": "ZOELLER EQUIPOS URBANOS, SA",
+        "import_empresa": 595000.0,
+        "carrecs": [
+          "CONSEJERO"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "MANUEL COURNOT",
+    "total_adjudicat": 595000.0,
+    "relacions": [
+      {
+        "empresa": "ZOELLER EQUIPOS URBANOS, SA",
+        "import_empresa": 595000.0,
+        "carrecs": [
+          "CONSEJERO"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "ANTONIO MARIMON PRATS",
+    "total_adjudicat": 595000.0,
+    "relacions": [
+      {
+        "empresa": "ZOELLER EQUIPOS URBANOS, SA",
+        "import_empresa": 595000.0,
+        "carrecs": [
+          "SECR.NO CONS"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "ROSELL TRALLERO JOHNNY",
+    "total_adjudicat": 595000.0,
+    "relacions": [
+      {
+        "empresa": "ZOELLER EQUIPOS URBANOS, SA",
+        "import_empresa": 595000.0,
+        "carrecs": [
+          "Apo.Sol.",
+          "Adm. Mancom."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "CARPENTIER PHILIPPE",
+    "total_adjudicat": 595000.0,
+    "relacions": [
+      {
+        "empresa": "ZOELLER EQUIPOS URBANOS, SA",
+        "import_empresa": 595000.0,
+        "carrecs": [
+          "Apo.Sol.",
+          "Adm. Mancom."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "AVIGNON CAROLINE",
+    "total_adjudicat": 595000.0,
+    "relacions": [
+      {
+        "empresa": "ZOELLER EQUIPOS URBANOS, SA",
+        "import_empresa": 595000.0,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "MARIMON PRATS ANTONIO",
+    "total_adjudicat": 595000.0,
+    "relacions": [
+      {
+        "empresa": "ZOELLER EQUIPOS URBANOS, SA",
+        "import_empresa": 595000.0,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "ANDREVA DE BARRIO MAITE",
+    "total_adjudicat": 595000.0,
+    "relacions": [
+      {
+        "empresa": "ZOELLER EQUIPOS URBANOS, SA",
+        "import_empresa": 595000.0,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "NAVAS TRAVER ESTHER",
+    "total_adjudicat": 595000.0,
+    "relacions": [
+      {
+        "empresa": "ZOELLER EQUIPOS URBANOS, SA",
+        "import_empresa": 595000.0,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
     "nom": "MOLHA AMADOR RAUL SIMON",
     "total_adjudicat": 574767.87,
     "relacions": [
@@ -20276,6 +20579,20 @@
     ]
   },
   {
+    "nom": "PLANAS MARTINEZ ENRIC",
+    "total_adjudicat": 437506.54,
+    "relacions": [
+      {
+        "empresa": "CATALANA D'OBRES DEL PENEDÈS,S.A",
+        "import_empresa": 437506.54,
+        "carrecs": [
+          "CONSEJERO",
+          "VICEPRESIDEN"
+        ]
+      }
+    ]
+  },
+  {
     "nom": "CHAMIZO CARMONA JOSE",
     "total_adjudicat": 437506.54,
     "relacions": [
@@ -20291,29 +20608,40 @@
     ]
   },
   {
-    "nom": "PLANAS MARTINEZ ENRIC",
+    "nom": "GARCIA REVILLA OSCAR",
     "total_adjudicat": 437506.54,
     "relacions": [
       {
         "empresa": "CATALANA D'OBRES DEL PENEDÈS,S.A",
         "import_empresa": 437506.54,
         "carrecs": [
-          "CONSEJERO",
-          "VICEPRESIDEN",
           "APOD.SOL/MAN"
         ]
       }
     ]
   },
   {
-    "nom": "CAMEO BEL JOSE JAVIER",
+    "nom": "PLANAS GODAYOL ELISABET",
     "total_adjudicat": 437506.54,
     "relacions": [
       {
         "empresa": "CATALANA D'OBRES DEL PENEDÈS,S.A",
         "import_empresa": 437506.54,
         "carrecs": [
-          "APODERAD.SOL"
+          "APOD.SOL/MAN"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "CORNUDELLA FARRE RAMON JOAN",
+    "total_adjudicat": 437506.54,
+    "relacions": [
+      {
+        "empresa": "CATALANA D'OBRES DEL PENEDÈS,S.A",
+        "import_empresa": 437506.54,
+        "carrecs": [
+          "APOD.SOL/MAN"
         ]
       }
     ]
@@ -21948,176 +22276,6 @@
         "import_empresa": 128736.0,
         "carrecs": [
           "ADM.SOLIDAR."
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "TERBERG ENVIRONMENTAL HOLDING BV",
-    "total_adjudicat": 276375.94,
-    "relacions": [
-      {
-        "empresa": "ROS ROCA, SA",
-        "import_empresa": 276375.94,
-        "carrecs": [
-          "Adm. Mancom."
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "PETIT OLIVER PERE",
-    "total_adjudicat": 276375.94,
-    "relacions": [
-      {
-        "empresa": "ROS ROCA, SA",
-        "import_empresa": 276375.94,
-        "carrecs": [
-          "Adm. Mancom.",
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "SOL FARRENY ANNA MARIA",
-    "total_adjudicat": 276375.94,
-    "relacions": [
-      {
-        "empresa": "ROS ROCA, SA",
-        "import_empresa": 276375.94,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "PORTILLO SILVESTRE ROGER",
-    "total_adjudicat": 276375.94,
-    "relacions": [
-      {
-        "empresa": "ROS ROCA, SA",
-        "import_empresa": 276375.94,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "COLLADO HERNANDEZ JESUS DAMIAN",
-    "total_adjudicat": 276375.94,
-    "relacions": [
-      {
-        "empresa": "ROS ROCA, SA",
-        "import_empresa": 276375.94,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "OLMO ARCOS GOTXON",
-    "total_adjudicat": 276375.94,
-    "relacions": [
-      {
-        "empresa": "ROS ROCA, SA",
-        "import_empresa": 276375.94,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "BERGADA VIDAL JOAN",
-    "total_adjudicat": 276375.94,
-    "relacions": [
-      {
-        "empresa": "ROS ROCA, SA",
-        "import_empresa": 276375.94,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "TORRE ALVAREZ ROBERTO",
-    "total_adjudicat": 276375.94,
-    "relacions": [
-      {
-        "empresa": "ROS ROCA, SA",
-        "import_empresa": 276375.94,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "PEDRA QUERALT JOSE",
-    "total_adjudicat": 276375.94,
-    "relacions": [
-      {
-        "empresa": "ROS ROCA, SA",
-        "import_empresa": 276375.94,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "BOLDU PAGES JAUME",
-    "total_adjudicat": 276375.94,
-    "relacions": [
-      {
-        "empresa": "ROS ROCA, SA",
-        "import_empresa": 276375.94,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "CARULLA PRAT RAMON",
-    "total_adjudicat": 276375.94,
-    "relacions": [
-      {
-        "empresa": "ROS ROCA, SA",
-        "import_empresa": 276375.94,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "TERBERG ROSROCA GROUP LIMITED",
-    "total_adjudicat": 276375.94,
-    "relacions": [
-      {
-        "empresa": "ROS ROCA, SA",
-        "import_empresa": 276375.94,
-        "carrecs": [
-          "Adm. Unico"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "MAYENCH FRANCH JOSE",
-    "total_adjudicat": 276375.94,
-    "relacions": [
-      {
-        "empresa": "ROS ROCA, SA",
-        "import_empresa": 276375.94,
-        "carrecs": [
-          "Apoderado"
         ]
       }
     ]
@@ -26910,6 +27068,45 @@
     ]
   },
   {
+    "nom": "MARSCHOLLEK ANNETT",
+    "total_adjudicat": 134985.56,
+    "relacions": [
+      {
+        "empresa": "W.R. BERKLEY EUROPE AG, SUCURSAL EN ESPAÑA",
+        "import_empresa": 134985.56,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "HOLTE PHILIP",
+    "total_adjudicat": 134985.56,
+    "relacions": [
+      {
+        "empresa": "W.R. BERKLEY EUROPE AG, SUCURSAL EN ESPAÑA",
+        "import_empresa": 134985.56,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "BORGONOVO BARRANCOS GABRIELA",
+    "total_adjudicat": 134985.56,
+    "relacions": [
+      {
+        "empresa": "W.R. BERKLEY EUROPE AG, SUCURSAL EN ESPAÑA",
+        "import_empresa": 134985.56,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
     "nom": "HIRZEL BARBARA",
     "total_adjudicat": 134985.56,
     "relacions": [
@@ -27068,19 +27265,6 @@
   },
   {
     "nom": "LOZANO MUÑOZ JAVIER",
-    "total_adjudicat": 134985.56,
-    "relacions": [
-      {
-        "empresa": "W.R. BERKLEY EUROPE AG, SUCURSAL EN ESPAÑA",
-        "import_empresa": 134985.56,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "POLO LOPEZ OLAYA",
     "total_adjudicat": 134985.56,
     "relacions": [
       {
@@ -27700,6 +27884,32 @@
     ]
   },
   {
+    "nom": "ISABEL MARIA VERA BAENA",
+    "total_adjudicat": 114131.46,
+    "relacions": [
+      {
+        "empresa": "VITALY HEALTH SERVICES, S.L.",
+        "import_empresa": 114131.46,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "ANA MARIA MATEO AIBAR",
+    "total_adjudicat": 114131.46,
+    "relacions": [
+      {
+        "empresa": "VITALY HEALTH SERVICES, S.L.",
+        "import_empresa": 114131.46,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
     "nom": "ANGEL LUIS OLABUENAGA BURON",
     "total_adjudicat": 114131.46,
     "relacions": [
@@ -28027,20 +28237,6 @@
     ]
   },
   {
-    "nom": "JAVIER BALLESTAR GIL",
-    "total_adjudicat": 114131.46,
-    "relacions": [
-      {
-        "empresa": "VITALY HEALTH SERVICES, S.L.",
-        "import_empresa": 114131.46,
-        "carrecs": [
-          "Apo.Sol.",
-          "Apo.Manc."
-        ]
-      }
-    ]
-  },
-  {
     "nom": "ANTONIO JOSE BLANCO LEON",
     "total_adjudicat": 114131.46,
     "relacions": [
@@ -28134,32 +28330,6 @@
   },
   {
     "nom": "AMAIA GOMEZ DE SEGURA CORCUERA",
-    "total_adjudicat": 114131.46,
-    "relacions": [
-      {
-        "empresa": "VITALY HEALTH SERVICES, S.L.",
-        "import_empresa": 114131.46,
-        "carrecs": [
-          "Apo.Sol."
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "MARGARITA LUZ HERNANDEZ PINO",
-    "total_adjudicat": 114131.46,
-    "relacions": [
-      {
-        "empresa": "VITALY HEALTH SERVICES, S.L.",
-        "import_empresa": 114131.46,
-        "carrecs": [
-          "Apo.Sol."
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "RAMON HERVAS FERNANDEZ",
     "total_adjudicat": 114131.46,
     "relacions": [
       {
@@ -28304,19 +28474,6 @@
   },
   {
     "nom": "AMPARO MARIA FUENTES MATEOS",
-    "total_adjudicat": 114131.46,
-    "relacions": [
-      {
-        "empresa": "VITALY HEALTH SERVICES, S.L.",
-        "import_empresa": 114131.46,
-        "carrecs": [
-          "Apo.Sol."
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "LAURA DE DIEGO EGIDO",
     "total_adjudicat": 114131.46,
     "relacions": [
       {
@@ -28851,6 +29008,19 @@
     ]
   },
   {
+    "nom": "RAMON HERVAS FERNANDEZ",
+    "total_adjudicat": 114131.46,
+    "relacions": [
+      {
+        "empresa": "VITALY HEALTH SERVICES, S.L.",
+        "import_empresa": 114131.46,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
     "nom": "JOSE TOMAS SOTO ALONSO",
     "total_adjudicat": 114131.46,
     "relacions": [
@@ -28872,6 +29042,32 @@
         "import_empresa": 114131.46,
         "carrecs": [
           "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "MARGARITA LUZ HERNANDEZ PINO",
+    "total_adjudicat": 114131.46,
+    "relacions": [
+      {
+        "empresa": "VITALY HEALTH SERVICES, S.L.",
+        "import_empresa": 114131.46,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "JAVIER BALLESTAR GIL",
+    "total_adjudicat": 114131.46,
+    "relacions": [
+      {
+        "empresa": "VITALY HEALTH SERVICES, S.L.",
+        "import_empresa": 114131.46,
+        "carrecs": [
+          "Apo.Manc."
         ]
       }
     ]
@@ -36700,6 +36896,19 @@
         "import_empresa": 8195.78,
         "carrecs": [
           "APODERAD.SOL"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "DEBANT COLL SERGI",
+    "total_adjudicat": 77098.0,
+    "relacions": [
+      {
+        "empresa": "TAELUS,S.L.",
+        "import_empresa": 77098.0,
+        "carrecs": [
+          "ADM.UNICO"
         ]
       }
     ]
@@ -50811,19 +51020,6 @@
         "import_empresa": 21049.7,
         "carrecs": [
           "APOD.SOL/MAN"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "BARRIUSO ALIX MANUEL",
-    "total_adjudicat": 21049.7,
-    "relacions": [
-      {
-        "empresa": "SABA APARCAMIENTOS, SA",
-        "import_empresa": 21049.7,
-        "carrecs": [
-          "APODERAD.SOL"
         ]
       }
     ]
@@ -72045,6 +72241,19 @@
     ]
   },
   {
+    "nom": "DEBANT COLL FERRAN",
+    "total_adjudicat": 6000.0,
+    "relacions": [
+      {
+        "empresa": "STATEMENT CITY. SL.",
+        "import_empresa": 6000.0,
+        "carrecs": [
+          "ADM.UNICO"
+        ]
+      }
+    ]
+  },
+  {
     "nom": "LOPEZ VELAZQUEZ ALBERT",
     "total_adjudicat": 6000.0,
     "relacions": [
@@ -72115,19 +72324,6 @@
     "relacions": [
       {
         "empresa": "FRUITES GABARRO, S.L.",
-        "import_empresa": 6000.0,
-        "carrecs": [
-          "ADM.UNICO"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "RUIZ RUIZ MARIA DOLORES",
-    "total_adjudicat": 6000.0,
-    "relacions": [
-      {
-        "empresa": "STATEMENT CITY. SL.",
         "import_empresa": 6000.0,
         "carrecs": [
           "ADM.UNICO"
@@ -73953,7 +74149,20 @@
         "empresa": "CHECK & GO MANAGEMENT, SL",
         "import_empresa": 4800.0,
         "carrecs": [
-          "Adm. Unico"
+          "Adm. Solid."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "CARALT DEMESAS ESTHER",
+    "total_adjudicat": 4800.0,
+    "relacions": [
+      {
+        "empresa": "CHECK & GO MANAGEMENT, SL",
+        "import_empresa": 4800.0,
+        "carrecs": [
+          "Adm. Solid."
         ]
       }
     ]
@@ -74912,27 +75121,6 @@
         "import_empresa": 4263.97,
         "carrecs": [
           "ADM.UNICO"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "GARCIA PEREZ ANA MARIA",
-    "total_adjudicat": 4216.07,
-    "relacions": [
-      {
-        "empresa": "INFORMA D&B, SA",
-        "import_empresa": 3150.0,
-        "carrecs": [
-          "Apoderado"
-        ]
-      },
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Apo.Sol.",
-          "Apoderado"
         ]
       }
     ]
@@ -77380,45 +77568,6 @@
     ]
   },
   {
-    "nom": "SEISDEDOS CORTES JAVIER",
-    "total_adjudicat": 3150.0,
-    "relacions": [
-      {
-        "empresa": "INFORMA D&B, SA",
-        "import_empresa": 3150.0,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "ARCE HIDALGO VALENTIN",
-    "total_adjudicat": 3150.0,
-    "relacions": [
-      {
-        "empresa": "INFORMA D&B, SA",
-        "import_empresa": 3150.0,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "OLLERO SERRANO CARLOS",
-    "total_adjudicat": 3150.0,
-    "relacions": [
-      {
-        "empresa": "INFORMA D&B, SA",
-        "import_empresa": 3150.0,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
     "nom": "ALVAREZ CAPON ANGEL MANUEL",
     "total_adjudicat": 3150.0,
     "relacions": [
@@ -78902,7 +79051,7 @@
         "empresa": "MAPFRE",
         "import_empresa": 1282.11,
         "carrecs": [
-          "Apo.Manc."
+          "Apo.Man.Soli"
         ]
       },
       {
@@ -78922,7 +79071,67 @@
         "empresa": "MAPFRE",
         "import_empresa": 1282.11,
         "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
           "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "COSTILLA PRIETO RAUL",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "GURTUBAY FRANCIA JOSE-LUIS",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "TABOADA DIEZ CARLA",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
         ]
       },
       {
@@ -78955,6 +79164,148 @@
     ]
   },
   {
+    "nom": "ARROYO LOPEZ OLGA",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "HURTADO GANGO ADRIAN",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "MANZANO MARTIN PAOLA",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "MARTIN DEL PESO GONZALEZ CRISTINA",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "LLORENTE BALLESTEROS GUILLERMO",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "JIMENEZ GUAJARDO-FAJARDO JOSE LUIS",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli",
+          "Cons.Ejecuti"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Consejero",
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "BERNAL ARANDA JUAN",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
     "nom": "ARIAS BERMUDEZ JOSE ANTONIO",
     "total_adjudicat": 2348.18,
     "relacions": [
@@ -78962,7 +79313,7 @@
         "empresa": "MAPFRE",
         "import_empresa": 1282.11,
         "carrecs": [
-          "Apo.Manc."
+          "Apo.Man.Soli"
         ]
       },
       {
@@ -78975,7 +79326,72 @@
     ]
   },
   {
-    "nom": "DIAZ GRIDILLA CARLOS",
+    "nom": "SANCHEZ FRESCO BLANCA",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "PEDRAZA LAYNEZ JUAN JOSE",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "ALVAREZ DE LAS ASTURIAS BOHORQUES RUMEU JAIME",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli",
+          "VsecrNoConsj",
+          "ViceSec.C.Dl",
+          "Vsecr.Com.Au",
+          "Vsec.Com.Ej."
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Apo.Sol.",
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "INVERNON SACRISTAN ROBERTO",
     "total_adjudicat": 2348.18,
     "relacions": [
       {
@@ -79015,7 +79431,48 @@
     ]
   },
   {
-    "nom": "JIMENEZ GUAJARDO-FAJARDO JOSE LUIS",
+    "nom": "NEBOT MATEOS JUAN MANUEL",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Apo.Sol.",
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "FERNANZ LOBO JORGE",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "ALCOLEA CANTOS JOSE MIGUEL",
     "total_adjudicat": 2348.18,
     "relacions": [
       {
@@ -79023,52 +79480,60 @@
         "import_empresa": 1282.11,
         "carrecs": [
           "Apo.Sol.",
-          "Cons.Ejecuti"
+          "SecreNoConsj",
+          "Se.Com.AyR",
+          "Secr.Cte.NyR"
         ]
       },
       {
         "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
         "import_empresa": 1066.07,
         "carrecs": [
-          "Consejero",
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "SANZ ISLA MARIA ELENA",
-    "total_adjudicat": 2348.18,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apo.Manc.",
-          "Cons.Ejecuti"
-        ]
-      },
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Pres.Com.Del",
-          "Consejero",
-          "Vicepr.1",
-          "Con.Delegado",
           "Apo.Sol."
         ]
       }
     ]
   },
   {
-    "nom": "MIGUEL-ROMERO DE OLANO ANTONIO",
+    "nom": "INCHAUSTI PEREZ JOSE MANUEL",
     "total_adjudicat": 2348.18,
     "relacions": [
       {
         "empresa": "MAPFRE",
         "import_empresa": 1282.11,
         "carrecs": [
+          "Apo.Sol.",
+          "Vicepr.1",
+          "Mmbr.Com.Del",
+          "Vpre.Pres.Co",
+          "Cons.Ejecuti"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Con.Delegado",
+          "Vicepr.1",
+          "MiemComDirec",
+          "PresComDirec",
+          "Consejero"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "HUERTAS MEJIAS ANTONIO",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Sol.",
+          "Presidente",
+          "Cons.Ejecuti",
+          "Pres.Com.Del",
           "Consejero"
         ]
       },
@@ -79076,7 +79541,7 @@
         "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
         "import_empresa": 1066.07,
         "carrecs": [
-          "Pres.Com.Del"
+          "Apoderado"
         ]
       }
     ]
@@ -79111,49 +79576,46 @@
     ]
   },
   {
-    "nom": "ALCOLEA CANTOS JOSE MIGUEL",
+    "nom": "MARCO ORENES FRANCISCO JOSE",
     "total_adjudicat": 2348.18,
     "relacions": [
       {
         "empresa": "MAPFRE",
         "import_empresa": 1282.11,
         "carrecs": [
-          "Apo.Sol.",
-          "SecreNoConsj",
-          "Se.Com.AyR",
-          "Secr.Cte.NyR"
+          "Mbro.Cte.NyR",
+          "Consj.Domini",
+          "Miem.Com.Ri.",
+          "Mmbr.Com.Del"
         ]
       },
       {
         "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
         "import_empresa": 1066.07,
         "carrecs": [
-          "Apo.Sol."
+          "Apoderado"
         ]
       }
     ]
   },
   {
-    "nom": "ALVAREZ DE LAS ASTURIAS BOHORQUES RUMEU JAIME",
+    "nom": "PERELLI ALONSO JOSE LUIS",
     "total_adjudicat": 2348.18,
     "relacions": [
       {
         "empresa": "MAPFRE",
         "import_empresa": 1282.11,
         "carrecs": [
-          "Apo.Man.Soli",
-          "VsecrNoConsj",
-          "ViceSec.C.Dl",
-          "Vsecr.Com.Au",
-          "Vsec.Com.Ej."
+          "Con.Ind.",
+          "Miem.ComAyR.",
+          "Miem.Com.Ri."
         ]
       },
       {
         "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
         "import_empresa": 1066.07,
         "carrecs": [
-          "Apo.Sol.",
-          "Apoderado"
+          "Consejero"
         ]
       }
     ]
@@ -79183,23 +79645,46 @@
     ]
   },
   {
-    "nom": "MIÑARRO BRUGAROLAS CATALINA",
+    "nom": "DIAZ GRIDILLA CARLOS",
     "total_adjudicat": 2348.18,
     "relacions": [
       {
         "empresa": "MAPFRE",
         "import_empresa": 1282.11,
         "carrecs": [
-          "Mbro.Cte.NyR",
-          "Pdte.Cte.NyR",
-          "Consejero"
+          "Apo.Sol."
         ]
       },
       {
         "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
         "import_empresa": 1066.07,
         "carrecs": [
-          "Consejero"
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "SANZ ISLA MARIA ELENA",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Manc.",
+          "Cons.Ejecuti"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Pres.Com.Del",
+          "Consejero",
+          "Vicepr.1",
+          "Con.Delegado",
+          "Apo.Sol."
         ]
       }
     ]
@@ -79214,28 +79699,6 @@
         "carrecs": [
           "Con.Ind.",
           "Mbro.Cte.NyR"
-        ]
-      },
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Consejero"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "PERELLI ALONSO JOSE LUIS",
-    "total_adjudicat": 2348.18,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Con.Ind.",
-          "Miem.ComAyR.",
-          "Miem.Com.Ri."
         ]
       },
       {
@@ -79268,14 +79731,36 @@
     ]
   },
   {
-    "nom": "ARROYO LOPEZ OLGA",
+    "nom": "MIÑARRO BRUGAROLAS CATALINA",
     "total_adjudicat": 2348.18,
     "relacions": [
       {
         "empresa": "MAPFRE",
         "import_empresa": 1282.11,
         "carrecs": [
-          "Apo.Manc."
+          "Mbro.Cte.NyR",
+          "Pdte.Cte.NyR",
+          "Consejero"
+        ]
+      },
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Consejero"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "LEDESMA GARCIA JOSE ANTONIO",
+    "total_adjudicat": 2348.18,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apoderado"
         ]
       },
       {
@@ -79283,46 +79768,6 @@
         "import_empresa": 1066.07,
         "carrecs": [
           "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "SANCHEZ FRESCO BLANCA",
-    "total_adjudicat": 2348.18,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apo.Sol."
-        ]
-      },
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Apo.Sol."
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "PEDRAZA LAYNEZ JUAN JOSE",
-    "total_adjudicat": 2348.18,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apo.Man.Soli"
-        ]
-      },
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Apo.Sol."
         ]
       }
     ]
@@ -79349,122 +79794,21 @@
     ]
   },
   {
-    "nom": "FERNANZ LOBO JORGE GASPAR",
+    "nom": "MIGUEL-ROMERO DE OLANO ANTONIO",
     "total_adjudicat": 2348.18,
     "relacions": [
       {
         "empresa": "MAPFRE",
         "import_empresa": 1282.11,
         "carrecs": [
-          "Apoderado"
+          "Consejero"
         ]
       },
       {
         "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
         "import_empresa": 1066.07,
         "carrecs": [
-          "Apo.Sol."
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "NEBOT MATEOS JUAN MANUEL",
-    "total_adjudicat": 2348.18,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apo.Man.Soli"
-        ]
-      },
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Apo.Sol.",
-          "Apo.Man.Soli"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "LEDESMA GARCIA JOSE ANTONIO",
-    "total_adjudicat": 2348.18,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apoderado"
-        ]
-      },
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "INVERNON SACRISTAN ROBERTO",
-    "total_adjudicat": 2348.18,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apo.Sol."
-        ]
-      },
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Apo.Sol."
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "LLORENTE BALLESTEROS GUILLERMO",
-    "total_adjudicat": 2348.18,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apo.Sol."
-        ]
-      },
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "TABOADA DIEZ CARLA",
-    "total_adjudicat": 2348.18,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apoderado"
-        ]
-      },
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Apoderado"
+          "Pres.Com.Del"
         ]
       }
     ]
@@ -79493,72 +79837,21 @@
     ]
   },
   {
-    "nom": "INCHAUSTI PEREZ JOSE MANUEL",
+    "nom": "FERNANZ LOBO JORGE GASPAR",
     "total_adjudicat": 2348.18,
     "relacions": [
       {
         "empresa": "MAPFRE",
         "import_empresa": 1282.11,
-        "carrecs": [
-          "Apo.Sol.",
-          "Vicepr.1",
-          "Mmbr.Com.Del",
-          "Vpre.Pres.Co",
-          "Cons.Ejecuti"
-        ]
-      },
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Con.Delegado",
-          "Vicepr.1",
-          "MiemComDirec",
-          "PresComDirec",
-          "Consejero"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "MARCO ORENES FRANCISCO JOSE",
-    "total_adjudicat": 2348.18,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Mbro.Cte.NyR",
-          "Consj.Domini",
-          "Miem.Com.Ri.",
-          "Mmbr.Com.Del"
-        ]
-      },
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
         "carrecs": [
           "Apoderado"
         ]
-      }
-    ]
-  },
-  {
-    "nom": "FERNANZ LOBO JORGE",
-    "total_adjudicat": 2348.18,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apo.Man.Soli"
-        ]
       },
       {
         "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
         "import_empresa": 1066.07,
         "carrecs": [
-          "Apo.Man.Soli"
+          "Apo.Sol."
         ]
       }
     ]
@@ -79572,50 +79865,6 @@
         "import_empresa": 1282.11,
         "carrecs": [
           "Sec.Com.Del"
-        ]
-      },
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "COSTILLA PRIETO RAUL",
-    "total_adjudicat": 2348.18,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apo.Manc."
-        ]
-      },
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "HUERTAS MEJIAS ANTONIO",
-    "total_adjudicat": 2348.18,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apo.Sol.",
-          "Presidente",
-          "Cons.Ejecuti",
-          "Pres.Com.Del",
-          "Consejero"
         ]
       },
       {
@@ -82570,19 +82819,6 @@
     ]
   },
   {
-    "nom": "TORBISCO CASALS MIGUEL",
-    "total_adjudicat": 1380.6,
-    "relacions": [
-      {
-        "empresa": "EXCAVACIONS, GRUES I FORMIGONS VILANOVA SL",
-        "import_empresa": 1380.6,
-        "carrecs": [
-          "ADM.CONJUNTO"
-        ]
-      }
-    ]
-  },
-  {
     "nom": "TORBISCO CASALS ANGEL",
     "total_adjudicat": 1380.6,
     "relacions": [
@@ -82590,6 +82826,21 @@
         "empresa": "EXCAVACIONS, GRUES I FORMIGONS VILANOVA SL",
         "import_empresa": 1380.6,
         "carrecs": [
+          "ADM.SOLIDAR.",
+          "ADM.CONJUNTO"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "TORBISCO CASALS MIGUEL",
+    "total_adjudicat": 1380.6,
+    "relacions": [
+      {
+        "empresa": "EXCAVACIONS, GRUES I FORMIGONS VILANOVA SL",
+        "import_empresa": 1380.6,
+        "carrecs": [
+          "ADM.SOLIDAR.",
           "ADM.CONJUNTO"
         ]
       }
@@ -82756,6 +83007,214 @@
     ]
   },
   {
+    "nom": "ESCRIVA GARCIA VANESSA",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "PIERA ROJO EVA",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "GARCIA MARCH MARCOS",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "JIMENEZ AYESA LEIRE",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "DE LAS PEÑAS QUINTANA ANASTASIA PENELOPE",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "SANCHEZ PORTILLO BASILIO LUIS",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "NAVARRO IBAÑEZ DE ALDECOA MARIA",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "NAVARRO LOPEZ DE CHICHERI FELIPE",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "SERRANO LOREDO MIGUEL",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "APONTE HERNANDEZ CARLA MILAGROS",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "TEZANOS MORENO CRISTINA",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "GARCIA GONZALEZ JOSE MARIA",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "GARCIA RUIZ JUAN JOSE",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "SANCHEZ DELGADO EDUARDO",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "AGUNDEZ AGUNDEZ ELENA",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Man.Soli"
+        ]
+      }
+    ]
+  },
+  {
+    "nom": "CARRASCO BAHAMONDE RAMON JESUS",
+    "total_adjudicat": 1282.11,
+    "relacions": [
+      {
+        "empresa": "MAPFRE",
+        "import_empresa": 1282.11,
+        "carrecs": [
+          "Apo.Sol."
+        ]
+      }
+    ]
+  },
+  {
     "nom": "CORRAL ZABALA MARIA NAGORE",
     "total_adjudicat": 1282.11,
     "relacions": [
@@ -82847,19 +83306,6 @@
     ]
   },
   {
-    "nom": "SERRANO LOREDO MIGUEL",
-    "total_adjudicat": 1282.11,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apo.Man.Soli"
-        ]
-      }
-    ]
-  },
-  {
     "nom": "SANTAMARIA MARTIN ANGELES",
     "total_adjudicat": 1282.11,
     "relacions": [
@@ -82907,32 +83353,6 @@
     ]
   },
   {
-    "nom": "ESCRIVA GARCIA VANESSA",
-    "total_adjudicat": 1282.11,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apo.Man.Soli"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "NAVARRO IBAÑEZ DE ALDECOA MARIA",
-    "total_adjudicat": 1282.11,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
     "nom": "MARTIN-PORTUGUES GONZALEZ SARA",
     "total_adjudicat": 1282.11,
     "relacions": [
@@ -82972,32 +83392,6 @@
     ]
   },
   {
-    "nom": "DE LAS PEÑAS QUINTANA ANASTASIA PENELOPE",
-    "total_adjudicat": 1282.11,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "JIMENEZ AYESA LEIRE",
-    "total_adjudicat": 1282.11,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apo.Sol."
-        ]
-      }
-    ]
-  },
-  {
     "nom": "PEREZ DE LEMA HOLWEG EDUARDO",
     "total_adjudicat": 1282.11,
     "relacions": [
@@ -83007,19 +83401,6 @@
         "carrecs": [
           "Apo.Manc.",
           "Cons.Ejecuti"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "PIERA ROJO EVA",
-    "total_adjudicat": 1282.11,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apo.Manc."
         ]
       }
     ]
@@ -83051,19 +83432,6 @@
     ]
   },
   {
-    "nom": "NAVARRO LOPEZ DE CHICHERI FELIPE",
-    "total_adjudicat": 1282.11,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apo.Manc."
-        ]
-      }
-    ]
-  },
-  {
     "nom": "PEDRAZA LAYNEZ JUAN",
     "total_adjudicat": 1282.11,
     "relacions": [
@@ -83072,19 +83440,6 @@
         "import_empresa": 1282.11,
         "carrecs": [
           "Apo.Manc."
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "CARRASCO BAHAMONDE RAMON JESUS",
-    "total_adjudicat": 1282.11,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apoderado"
         ]
       }
     ]
@@ -83138,58 +83493,6 @@
         "carrecs": [
           "Mbro.Cte.NyR",
           "Con.Ind."
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "TEZANOS MORENO CRISTINA",
-    "total_adjudicat": 1282.11,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "GARCIA GONZALEZ JOSE MARIA",
-    "total_adjudicat": 1282.11,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "SANCHEZ DELGADO EDUARDO",
-    "total_adjudicat": 1282.11,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "GARCIA MARCH MARCOS",
-    "total_adjudicat": 1282.11,
-    "relacions": [
-      {
-        "empresa": "MAPFRE",
-        "import_empresa": 1282.11,
-        "carrecs": [
-          "Apoderado"
         ]
       }
     ]
@@ -86794,32 +87097,6 @@
     ]
   },
   {
-    "nom": "MARTIN DEL PESO GONZALEZ CRISTINA",
-    "total_adjudicat": 1066.07,
-    "relacions": [
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "MANZANO MARTIN PAOLA",
-    "total_adjudicat": 1066.07,
-    "relacions": [
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
     "nom": "ARAGONES FERNANDEZ ROCIO",
     "total_adjudicat": 1066.07,
     "relacions": [
@@ -86900,19 +87177,6 @@
   },
   {
     "nom": "GONZALEZ MARTINEZ ELENA",
-    "total_adjudicat": 1066.07,
-    "relacions": [
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "HURTADO GANGO ADRIAN",
     "total_adjudicat": 1066.07,
     "relacions": [
       {
@@ -87908,19 +88172,6 @@
     ]
   },
   {
-    "nom": "BERNAL ARANDA JUAN",
-    "total_adjudicat": 1066.07,
-    "relacions": [
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
     "nom": "GARRIDO TOME FERNANDO",
     "total_adjudicat": 1066.07,
     "relacions": [
@@ -88889,6 +89140,20 @@
     ]
   },
   {
+    "nom": "GARCIA PEREZ ANA MARIA",
+    "total_adjudicat": 1066.07,
+    "relacions": [
+      {
+        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
+        "import_empresa": 1066.07,
+        "carrecs": [
+          "Apo.Sol.",
+          "Apoderado"
+        ]
+      }
+    ]
+  },
+  {
     "nom": "ADDING CONSULTORES SOLUCIONES INNOVADORAS Y SERVIC",
     "total_adjudicat": 1066.07,
     "relacions": [
@@ -89493,19 +89758,6 @@
   },
   {
     "nom": "SAMPER RAMIREZ JOSE ANTONIO",
-    "total_adjudicat": 1066.07,
-    "relacions": [
-      {
-        "empresa": "MAPFRE ESPAÑA COMPAÑÍA DE SEGUROS Y REASEGUROS SA",
-        "import_empresa": 1066.07,
-        "carrecs": [
-          "Apoderado"
-        ]
-      }
-    ]
-  },
-  {
-    "nom": "GURTUBAY FRANCIA JOSE-LUIS",
     "total_adjudicat": 1066.07,
     "relacions": [
       {

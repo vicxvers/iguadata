@@ -53753,5 +53753,263 @@
     ],
     "investigacions_afectades": [],
     "impacte_calculat": true
+  },
+  {
+    "id": "CANVI-19B10AD653AB1A25",
+    "tipus_canvi": "desaparegut",
+    "detectat_a": "2026-12-14",
+    "contracte_anterior": {
+      "id": 6562,
+      "codigo": "2021.2.0034603.000",
+      "organismo": "Ajuntament d'Igualada",
+      "tipo": "5. SERVEIS",
+      "procedimiento": "Contractes d'emergències",
+      "descripcion": "OBRES D'EMERGÈNCIA INSTAL·LACIONS DE CTTV EN LA PISCINA COBERTA DE LES COMES.",
+      "importe": 5687.2,
+      "adjudicatario": "TECNO-SEGURETAT ANOIA SL",
+      "fecha": "2021-12-02",
+      "año": 2021,
+      "mes": 12,
+      "cpv": "45212290-5",
+      "numero_lot": "1",
+      "contracte_origen": "OBRES D'EMERGÈNCIA INSTAL·LACIONS DE CTTV EN LA PISCINA COBERTA DE LES COMES.",
+      "id_socrata": "row-6vjv-an8y_t679",
+      "estat_font": "actiu_socrata",
+      "preservat_iguadata": false,
+      "exclos_analisis": false,
+      "ultima_presencia_socrata": "2026-12-07"
+    },
+    "contracte_nou": null,
+    "camps_modificats": [],
+    "alertes_afectades": [],
+    "investigacions_afectades": [],
+    "impacte_calculat": true
+  },
+  {
+    "id": "CANVI-3498994A2860435D",
+    "tipus_canvi": "desaparegut",
+    "detectat_a": "2026-12-14",
+    "contracte_anterior": {
+      "id": 6563,
+      "codigo": "76/2021 CMO",
+      "organismo": "Ajuntament d'Igualada",
+      "tipo": "1. OBRES",
+      "procedimiento": "Menor",
+      "descripcion": "Obres per a l'adequació de l'accés 01 a la pastilla 3 de l'Avinguda Catalunya.",
+      "importe": 17160.29,
+      "adjudicatario": "COVAN OBRES PÚBLIQUES, SL",
+      "fecha": "2021-12-02",
+      "año": 2021,
+      "mes": 12,
+      "cpv": "45233340-4",
+      "numero_lot": "1",
+      "contracte_origen": "Obres per a l'adequació de l'accés 01 a la pastilla 3 de l'Avinguda Catalunya.",
+      "id_socrata": "row-azbh~mgiu.47mz",
+      "estat_font": "actiu_socrata",
+      "preservat_iguadata": false,
+      "exclos_analisis": false,
+      "ultima_presencia_socrata": "2026-12-07"
+    },
+    "contracte_nou": null,
+    "camps_modificats": [],
+    "alertes_afectades": [
+      {
+        "analisi": "fraccionament",
+        "alerta": {
+          "id": "FR-C6D5390FF4",
+          "tipus_alerta": "fraccionament",
+          "risc": 61,
+          "nivell": "OBSERVACIO",
+          "contractes_count": 2,
+          "empreses": [
+            "COVAN OBRES PÚBLIQUES, SL"
+          ],
+          "administradors_comuns": [],
+          "import_total": 22366.96,
+          "limit_legal": 40000,
+          "tipus_limit": "obres",
+          "dies_entre_primer_i_ultim": 57,
+          "similitud_objecte": 0.507,
+          "cpv_compartit": true,
+          "data_inici": "2021-12-02",
+          "data_fi": "2022-01-28",
+          "motius": [
+            "Contractes menors amb la mateixa empresa adjudicatària",
+            "Objectes contractuals compatibles",
+            "Proximitat temporal inferior a 90 dies",
+            "Mateixa divisió CPV",
+            "Mateixa empresa adjudicatària",
+            "Objecte compatible o parcialment similar",
+            "Adjudicacions en menys de 90 dies"
+          ],
+          "contractes": [
+            {
+              "id": 6563,
+              "codigo": "76/2021 CMO",
+              "descripcion": "Obres per a l'adequació de l'accés 01 a la pastilla 3 de l'Avinguda Catalunya.",
+              "adjudicatario": "COVAN OBRES PÚBLIQUES, SL",
+              "importe": 17160.29,
+              "fecha": "2021-12-02",
+              "tipo": "1. OBRES",
+              "procedimiento": "Menor",
+              "cpv": "45233340-4",
+              "estat_font": "actiu_socrata",
+              "preservat_iguadata": false,
+              "primera_absencia_detectada": "",
+              "font_preservacio": "",
+              "primer_snapshot_iguadata": ""
+            },
+            {
+              "id": 6290,
+              "codigo": "2022.2.0002742.000",
+              "descripcion": "FORMACIÓ D¿UN ACCÉS A LA PASTILLA 3 DE L¿AV. CATALUNYA DES DEL CARRER FRANÇA.",
+              "adjudicatario": "COVAN OBRES PÚBLIQUES, SL",
+              "importe": 5206.67,
+              "fecha": "2022-01-28",
+              "tipo": "1. OBRES",
+              "procedimiento": "Menor",
+              "cpv": "45200000-9",
+              "estat_font": "actiu_socrata",
+              "preservat_iguadata": false,
+              "primera_absencia_detectada": "",
+              "font_preservacio": "",
+              "primer_snapshot_iguadata": ""
+            }
+          ]
+        }
+      }
+    ],
+    "investigacions_afectades": [],
+    "impacte_calculat": true
+  },
+  {
+    "id": "CANVI-554329729C64D8C1",
+    "tipus_canvi": "desaparegut",
+    "detectat_a": "2026-12-14",
+    "contracte_anterior": {
+      "id": 6561,
+      "codigo": "2021.2.0001156.000",
+      "organismo": "Organisme Autònom Municipal d'Ensenyaments Artístics d'Igualada",
+      "tipo": "5. SERVEIS",
+      "procedimiento": "Menor",
+      "descripcion": "Realització de classes d¿ensenyaments reglats a l¿Escola Municipal d¿Art i Disseny La Gaspar Cicle formatiu de grau superior Gràfica Publicitària Cicle formatiu de grau superior Gràfica Audiovisual OCTUBRE A DESEMBRE 2021",
+      "importe": 7222.71,
+      "adjudicatario": "RUBI ROMERO, MARC",
+      "fecha": "2021-12-02",
+      "año": 2021,
+      "mes": 12,
+      "cpv": "80510000-2",
+      "numero_lot": "1",
+      "contracte_origen": "Realització de classes d¿ensenyaments reglats a l¿Escola Municipal d¿Art i Disseny La Gaspar Cicle formatiu de grau superior Gràfica Publicitària Cicle formatiu de grau superior Gràfica Audiovisual OCTUBRE A DESEMBRE 2021",
+      "id_socrata": "row-v35q-pi5c-gq5g",
+      "estat_font": "actiu_socrata",
+      "preservat_iguadata": false,
+      "exclos_analisis": false,
+      "ultima_presencia_socrata": "2026-12-07"
+    },
+    "contracte_nou": null,
+    "camps_modificats": [],
+    "alertes_afectades": [
+      {
+        "analisi": "fraccionament",
+        "alerta": {
+          "id": "FR-BB67228AB1",
+          "tipus_alerta": "fraccionament",
+          "risc": 76,
+          "nivell": "ALT",
+          "contractes_count": 2,
+          "empreses": [
+            "RUBI ROMERO, MARC"
+          ],
+          "administradors_comuns": [],
+          "import_total": 9630.28,
+          "limit_legal": 15000,
+          "tipus_limit": "serveis",
+          "dies_entre_primer_i_ultim": 38,
+          "similitud_objecte": 0.904,
+          "cpv_compartit": false,
+          "data_inici": "2021-10-25",
+          "data_fi": "2021-12-02",
+          "motius": [
+            "Contractes menors amb la mateixa empresa adjudicatària",
+            "Objectes contractuals amb similitud mitjana molt alta",
+            "Proximitat temporal inferior a 90 dies",
+            "Mateixa divisió CPV",
+            "Mateixa empresa adjudicatària",
+            "Objecte amb similitud molt alta",
+            "Adjudicacions en menys de 90 dies"
+          ],
+          "contractes": [
+            {
+              "id": 6717,
+              "codigo": "2021.2.0000971.000",
+              "descripcion": "Realització de classes d¿ensenyaments reglats a l¿Escola Municipal d¿Art i Disseny La Gaspar Cicle formatiu de grau superior Gràfica Publicitària Cicle formatiu de grau superior Gràfica Audiovisual SETEMBRE 2021",
+              "adjudicatario": "RUBI ROMERO, MARC",
+              "importe": 2407.57,
+              "fecha": "2021-10-25",
+              "tipo": "5. SERVEIS",
+              "procedimiento": "Menor",
+              "cpv": "",
+              "estat_font": "preservat_desaparegut_socrata",
+              "preservat_iguadata": true,
+              "primera_absencia_detectada": "2026-11-16",
+              "font_preservacio": "",
+              "primer_snapshot_iguadata": ""
+            },
+            {
+              "id": 6561,
+              "codigo": "2021.2.0001156.000",
+              "descripcion": "Realització de classes d¿ensenyaments reglats a l¿Escola Municipal d¿Art i Disseny La Gaspar Cicle formatiu de grau superior Gràfica Publicitària Cicle formatiu de grau superior Gràfica Audiovisual OCTUBRE A DESEMBRE 2021",
+              "adjudicatario": "RUBI ROMERO, MARC",
+              "importe": 7222.71,
+              "fecha": "2021-12-02",
+              "tipo": "5. SERVEIS",
+              "procedimiento": "Menor",
+              "cpv": "80510000-2",
+              "estat_font": "actiu_socrata",
+              "preservat_iguadata": false,
+              "primera_absencia_detectada": "",
+              "font_preservacio": "",
+              "primer_snapshot_iguadata": ""
+            }
+          ]
+        }
+      }
+    ],
+    "investigacions_afectades": [
+      "la-gaspar"
+    ],
+    "impacte_calculat": true
+  },
+  {
+    "id": "CANVI-A6F71D3B9BE49E5D",
+    "tipus_canvi": "desaparegut",
+    "detectat_a": "2026-12-14",
+    "contracte_anterior": {
+      "id": 6560,
+      "codigo": "44508946",
+      "organismo": "Consorci Sociosanitari d'Igualada",
+      "tipo": "5. SERVEIS",
+      "procedimiento": "Menor",
+      "descripcion": "Assegurança vida Col·lectiu",
+      "importe": 1546.13,
+      "adjudicatario": "AVIVA",
+      "fecha": "2021-12-03",
+      "año": 2021,
+      "mes": 12,
+      "cpv": "",
+      "numero_lot": "1",
+      "contracte_origen": "Assegurança vida Col·lectiu",
+      "id_socrata": "row-f9a9~dwpr-d52z",
+      "estat_font": "actiu_socrata",
+      "preservat_iguadata": false,
+      "exclos_analisis": false,
+      "ultima_presencia_socrata": "2026-12-07"
+    },
+    "contracte_nou": null,
+    "camps_modificats": [],
+    "alertes_afectades": [],
+    "investigacions_afectades": [],
+    "impacte_calculat": true
   }
 ]
